@@ -479,6 +479,8 @@ def render_range(r):
             f'<p class="sub">{n} models compared side by side</p>'
             + intro + f'<h2 class="sec">All {esc(lab)} models</h2>' + table +
             f'<p style="margin-top:14px"><a class="cta" href="{BASE_URL}/?q={esc(urllib.parse.quote(lab))}">Compare these in the interactive database &rarr;</a></p>'
+            f'<p style="margin-top:10px">See how the {esc(lab)} stacks up: <a href="{BASE_URL}/heat-pump-comparison/">compare heat pumps side by side</a>'
+            + (f' or work out <a href="{BASE_URL}/heat-pump-size-calculator/">what size heat pump you need</a>' if resid else '') + '.</p>'
             + faq_html + others_html +
             f'<p style="margin-top:20px"><a href="{BASE_URL}/manufacturers/{mslug}/">All {esc(mfr)} heat pumps &rarr;</a> &middot; '
             f'<a href="{BASE_URL}/manufacturers/">All heat pump manufacturers &rarr;</a></p>'
@@ -989,7 +991,7 @@ table.spec tr:last-child th,table.spec tr:last-child td{border-bottom:none}
 .news-row-thumb img{width:100%;height:100%;object-fit:cover;display:block}
 .news-row-thumb.placeholder{color:#5A6A65;font-size:13px;text-align:center;padding:0 16px}
 .news-row-body{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:center}
-.news-row h3{font-size:20px;margin:8px 0 8px;color:#083F35;letter-spacing:-.01em}
+.news-row h3,.news-row h2{font-size:20px;margin:8px 0 8px;color:#083F35;letter-spacing:-.01em}
 .news-row p{font-size:14.5px;color:#5A6A65;line-height:1.65;margin:0}
 @media (max-width:640px){.news-row{flex-direction:column}.news-row-thumb{width:100%;flex-basis:auto;height:180px}}
 .notes h2{font-size:15px;margin-bottom:6px;color:#083F35}
@@ -1112,7 +1114,7 @@ def burger_menu(active=None):
         f'<div class="burger-subgroup{c_open}" id="c-group">'
         + it("Compare Selected", f"{BASE_URL}/#compare", "compare", sub=True)
         + it("Visualise", f"{BASE_URL}/#analytics", "analytics", sub=True)
-        + it("Market Comparison", f"{BASE_URL}/heat-pump-comparison/", "comparison", sub=True)
+        + it("Compare Heat Pumps", f"{BASE_URL}/heat-pump-comparison/", "comparison", sub=True)
         + '</div>'
     )
     return (
@@ -3331,6 +3333,9 @@ def render_product(p, by_mfr, by_type):
             f'{rel}'
             f'<h2 class="sec">Compare with other products</h2>'
             f'<p><a class="cta" href="{BASE_URL}/">Open the interactive database &rarr;</a></p>'
+            f'<p style="margin-top:10px"><a href="{BASE_URL}/heat-pump-comparison/">Compare heat pumps side by side</a> by type, size and refrigerant'
+            + (f' &middot; not sure {esc(cap_str(p) or "this size")} is right? Use the <a href="{BASE_URL}/heat-pump-size-calculator/">heat pump size calculator</a>'
+               if p.get("type") == "Residential" else '') + '.</p>'
             f'<p class="trademark-note">The {esc(mfr)} name and logo are trademarks of their respective owner '
             f'and are used here for identification purposes only.</p>')
 
@@ -3943,6 +3948,38 @@ def render_manufacturers_index(by_mfr):
                 f"ground and water source specialists — {len(all_products):,} models.", url, body,
                 [list_ld, faq_ld, breadcrumb_jsonld(crumb_items, url)], active="manufacturers", og_image=get_og_image(), wide=True)
 
+def type_table(products):
+    """Type-page table (Nov 2026). Products that belong to a model range are
+    collapsed into one row linking to the range page (which lists every size),
+    so big type pages (e.g. air source: 3,400+ links, ~840 KB) stay light and
+    pass link value to the range pages. Products not in a range keep their own row."""
+    head = ("<tr><th>Model</th><th>Sizes</th><th>Type</th><th>Capacity</th><th>COP</th>"
+            "<th>SCOP</th><th>Refrigerant</th></tr>")
+    seen, rows = set(), ""
+    for p in products:
+        r = RANGE_BY_PID.get(p.get("id"))
+        members = [x for x in products if r is not None and RANGE_BY_PID.get(x.get("id")) is r]
+        if r is not None and len(members) >= 2:
+            if r["slug"] in seen:
+                continue
+            seen.add(r["slug"])
+            caps = _rng([x.get("cap_max") for x in members], " kW")
+            cops = _rng([x.get("cop") for x in members])
+            scops = _rng([x.get("scop") for x in members])
+            refs = ", ".join(sorted({str(x.get("refrigerant")) for x in members if x.get("refrigerant")}))
+            types = ", ".join(sorted({str(x.get("hp_type")) for x in members if x.get("hp_type")}))
+            rows += (f'<tr><td><a href="{range_url(r)}">{esc(r["name"])} range</a></td>'
+                     f'<td>{len(members)}</td><td>{esc(types)}</td><td>{esc(caps or "")}</td>'
+                     f'<td>{esc(cops or "")}</td><td>{esc(scops or "")}</td><td>{esc(refs)}</td></tr>')
+        else:
+            rows += (f'<tr><td><a href="{BASE_URL}/products/{p["_slug"]}/">{esc(p.get("model") or "")}</a></td>'
+                     f'<td>1</td><td>{esc(p.get("hp_type") or "")}</td>'
+                     f'<td>{esc(cap_str(p) or "")}</td>'
+                     f'<td>{esc(num(p["cop"]) if p.get("cop") is not None else "")}</td>'
+                     f'<td>{esc(num(p["scop"]) if p.get("scop") is not None else "")}</td>'
+                     f'<td>{esc(p.get("refrigerant") or "")}</td></tr>')
+    return f'<div style="overflow-x:auto"><table class="list">{head}{rows}</table></div>'
+
 def render_type(slug, heading, desc, products):
     url = f"{BASE_URL}/types/{slug}/"
     # group by manufacturer for readability
@@ -3952,7 +3989,7 @@ def render_type(slug, heading, desc, products):
     sections = ""
     for m in sorted(by_m):
         sections += (f'<h2 class="sec">{esc(m)}</h2>' +
-                     list_table(sorted(by_m[m], key=lambda x: x.get("cap_max") or 0)))
+                     type_table(sorted(by_m[m], key=lambda x: x.get("cap_max") or 0)))
     crumb_items = [("Home", f"{BASE_URL}/"), (heading, None)]
     body = (crumbs([("Home", f"{BASE_URL}/"), (heading, None)]) +
             f"<h1>{esc(heading)}</h1>"
@@ -4445,7 +4482,9 @@ def render_best_single_page(composite, sections):
             f'follow the link for the full top 10.</p>'
             f'<div class="best-toc">{toc}</div>'
             + section_html + howto_html + faq_html +
-            f'<p style="margin-top:20px"><a class="cta" href="{BASE_URL}/#compare">Compare selected products side-by-side &rarr;</a></p>')
+            f'<p style="margin-top:20px"><a class="cta" href="{BASE_URL}/#compare">Compare selected products side-by-side &rarr;</a></p>'
+            f'<p style="margin-top:10px">Not sure what size you need? Use the <a href="{BASE_URL}/heat-pump-size-calculator/">heat pump size calculator</a>, '
+            f'or <a href="{BASE_URL}/heat-pump-comparison/">compare heat pumps side by side</a> by type, size and refrigerant.</p>')
 
     desc = (f"The best heat pumps in the UK for {yr}, ranked on real data: SCOP, noise, UK price and capacity. "
             f"See which top models are MCS-listed and BUS grant eligible.")
@@ -4494,7 +4533,9 @@ def render_best_category_page(cfg, ranked, pool_size, sections):
             + winner_html + table_html + _cat_faq_html +
             f'<h2 class="sec" style="margin-top:32px">More heat pump rankings</h2>'
             f'<div class="best-toc"><a href="{BASE_URL}/best/">All rankings</a>{others}</div>'
-            f'<p style="margin-top:20px"><a class="cta" href="{BASE_URL}/#compare">Compare selected products side-by-side &rarr;</a></p>')
+            f'<p style="margin-top:20px"><a class="cta" href="{BASE_URL}/#compare">Compare selected products side-by-side &rarr;</a></p>'
+            f'<p style="margin-top:10px">Not sure what size you need? Use the <a href="{BASE_URL}/heat-pump-size-calculator/">heat pump size calculator</a>, '
+            f'or <a href="{BASE_URL}/heat-pump-comparison/">compare heat pumps side by side</a> by type, size and refrigerant.</p>')
     item_ld = {"@context": "https://schema.org", "@type": "ItemList", "name": cfg["title"], "numberOfItems": n,
                "itemListElement": [{"@type": "ListItem", "position": i + 1,
                                     "url": f"{BASE_URL}/products/{p['_slug']}/",
@@ -4544,7 +4585,7 @@ def _cmp_stat_table(head, rows):
 
 def render_comparison_page(products):
     url = f"{BASE_URL}/heat-pump-comparison/"
-    crumb_items = [("Home", f"{BASE_URL}/"), ("Market Comparison", None)]
+    crumb_items = [("Home", f"{BASE_URL}/"), ("Compare Heat Pumps", None)]
     total = len(products)
     mfr_count = len({p.get("manufacturer") for p in products if p.get("manufacturer")})
 
@@ -4875,7 +4916,7 @@ def _news_row(article):
             f'{thumb}'
             f'<div class="news-row-body">'
             f'{_news_cat_badge(article)}'
-            f'<h3>{esc(article["title"])}</h3>'
+            f'<h2>{esc(article["title"])}</h2>'
             f'<p>{esc(article.get("summary", ""))}</p>'
             f'<div class="article-meta" style="margin-top:10px">{esc(_news_date_str(article.get("date")))}</div>'
             f'</div>'
@@ -5285,7 +5326,7 @@ def render_size_calculator_page():
 </div>
 <script src="/demand-calc.js" defer></script>
 """
-    return page(title, desc, canonical, body, jsonld, active="size-calc")
+    return page(title, desc, canonical, body, jsonld, active="size-calc", og_image=get_og_image())
 
 NOISE_CSS = """
 .nc-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
@@ -5562,7 +5603,7 @@ def render_finder_page(n_products):
 <p>Prefer our fixed rankings? See the <a href="{BASE_URL}/best/">best heat pumps of the year</a>, or check a shortlist against the <a href="{BASE_URL}/heat-pump-noise-calculator/">37&nbsp;dB noise limit</a>.</p>
 <script>{FINDER_JS}</script>
 """
-    return page(title, desc, canonical, body, jsonld, active="finder")
+    return page(title, desc, canonical, body, jsonld, active="finder", og_image=get_og_image())
 
 SMART_TARIFF_CSS = """
 .st-card{background:#fff;border:1px solid #E3EDE8;border-radius:14px;padding:18px 20px;margin:0 0 18px}
@@ -5845,7 +5886,7 @@ def render_noise_calculator_page(n_products):
 </div>
 <script src="/noise-calc.js?v=4" defer></script>
 """
-    return page(title, desc, canonical, body, jsonld, active="noise-calc")
+    return page(title, desc, canonical, body, jsonld, active="noise-calc", og_image=get_og_image())
 
 def refresh_home_page(products, by_mfr):
     """Keep the app's <head> counts and the crawlable 'Browse the database' link
