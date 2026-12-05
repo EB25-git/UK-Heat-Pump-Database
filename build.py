@@ -2589,6 +2589,49 @@ PRODUCT_IMAGE_BY_ID = {
     2730: "baxi-hp40-monobloc.webp",  # Baxi HP50 Monobloc (same casing as HP40)
     4716: "baxi-auriga-hp-plus-20-30.webp",  # Baxi Auriga HP+
     4717: "baxi-auriga-hp-plus-20-30.webp",  # Baxi Auriga HP+
+    # ── Added 4 Dec 2026 - Sabroe images supplied in the Images folder (one photo per range) ──
+    2771: "sabroe-hitemhp.webp",  # Sabroe HitemHP 104 S
+    2772: "sabroe-hitemhp.webp",  # Sabroe HitemHP 104 L
+    2773: "sabroe-hitemhp.webp",  # Sabroe HitemHP 106 S
+    2774: "sabroe-hitemhp.webp",  # Sabroe HitemHP 106 L
+    2775: "sabroe-hitemhp.webp",  # Sabroe HitemHP 108 S
+    2776: "sabroe-hitemhp.webp",  # Sabroe HitemHP 108 L
+    2777: "sabroe-hitemhp.webp",  # Sabroe HitemHP 112 S
+    2778: "sabroe-hitemhp.webp",  # Sabroe HitemHP 112 L
+    2779: "sabroe-hitemhp.webp",  # Sabroe HitemHP 116 S
+    2780: "sabroe-hitemhp.webp",  # Sabroe HitemHP 116 L
+    2781: "sabroe-dualpac.webp",  # Sabroe DualPAC 24-W
+    2782: "sabroe-dualpac.webp",  # Sabroe DualPAC 26-W
+    2783: "sabroe-dualpac.webp",  # Sabroe DualPAC 28-W
+    2784: "sabroe-dualpac.webp",  # Sabroe DualPAC 104-W
+    2785: "sabroe-dualpac.webp",  # Sabroe DualPAC 106-W
+    2786: "sabroe-dualpac.webp",  # Sabroe DualPAC 108-W
+    2787: "sabroe-dualpac.webp",  # Sabroe DualPAC 112-W
+    2788: "sabroe-dualpac.webp",  # Sabroe DualPAC 116-W
+    2789: "sabroe-dualpac.webp",  # Sabroe DualPAC 704-W
+    2790: "sabroe-dualpac.webp",  # Sabroe DualPAC 706-W
+    2791: "sabroe-dualpac.webp",  # Sabroe DualPAC 708-W
+    2792: "sabroe-dualpac.webp",  # Sabroe DualPAC 712-W
+    2793: "sabroe-dualpac.webp",  # Sabroe DualPAC 716-W
+    2794: "sabroe-heatpac.webp",  # Sabroe HeatPAC 24-W
+    2795: "sabroe-heatpac.webp",  # Sabroe HeatPAC 26-W
+    2796: "sabroe-heatpac.webp",  # Sabroe HeatPAC 28-W
+    2797: "sabroe-heatpac.webp",  # Sabroe HeatPAC 104-W
+    2798: "sabroe-heatpac.webp",  # Sabroe HeatPAC 106-W
+    2799: "sabroe-heatpac.webp",  # Sabroe HeatPAC 108-W
+    2800: "sabroe-heatpac.webp",  # Sabroe HeatPAC 112-W
+    2801: "sabroe-heatpac.webp",  # Sabroe HeatPAC 116-W
+    2802: "sabroe-heatpac.webp",  # Sabroe HeatPAC 704-W
+    2803: "sabroe-heatpac.webp",  # Sabroe HeatPAC 706-W
+    2804: "sabroe-heatpac.webp",  # Sabroe HeatPAC 708-W
+    2805: "sabroe-heatpac.webp",  # Sabroe HeatPAC 712-W
+    2806: "sabroe-heatpac.webp",  # Sabroe HeatPAC 716-W
+    2807: "sabroe-hicahp.webp",  # Sabroe HicaHP 193S-W
+    2808: "sabroe-hicahp.webp",  # Sabroe HicaHP 233S-W
+    2809: "sabroe-hicahp.webp",  # Sabroe HicaHP 273S-W
+    2810: "sabroe-hicahp.webp",  # Sabroe HicaHP 273L-W
+    2811: "sabroe-hicahp.webp",  # Sabroe HicaHP 273S/283L-W
+    2812: "sabroe-hicahp.webp",  # Sabroe HicaHP 273L/355S
 }
 # Cylinder / tank photos (Nov 2026), keyed by cylinders.json id. Sizes in one range
 # share a photo; a few sizes without their own photo reuse a sibling's (noted).
