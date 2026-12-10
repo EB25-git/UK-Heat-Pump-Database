@@ -9,7 +9,9 @@ import json, os, re, subprocess, sys, time, urllib.request, urllib.error
 
 HOST = "www.heatpumpdatabase.com"
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-ENDPOINT = "https://api.indexnow.org/indexnow"
+ENDPOINTS = ["https://api.indexnow.org/indexnow", "https://www.bing.com/indexnow"]
+UA = "heatpumpdatabase-indexnow/1.1 (+https://www.heatpumpdatabase.com/)"
+BATCH = 1000
 DRY = "--dry-run" in sys.argv
 
 
@@ -37,7 +39,7 @@ def wait_for_key(k, minutes=12):
     deadline = time.time() + minutes * 60
     while time.time() < deadline:
         try:
-            with urllib.request.urlopen(url, timeout=20) as r:
+            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=20) as r:
                 if r.read().decode().strip() == k:
                     print(f"Key file is live: {url}")
                     return True
@@ -71,18 +73,44 @@ def main():
     time.sleep(int(os.environ.get("INITIAL_WAIT", "90")))  # let GitHub Pages finish deploying
     if not wait_for_key(k):
         sys.exit("Key file never became reachable - is the site deployed?")
-    for i in range(0, len(urls), 10000):
+    failures = 0
+    for i in range(0, len(urls), BATCH):
+        batch = urls[i:i + BATCH]
         body = json.dumps({"host": HOST, "key": k, "keyLocation": f"https://{HOST}/{k}.txt",
-                           "urlList": urls[i:i + 10000]}).encode()
-        req = urllib.request.Request(ENDPOINT, data=body, method="POST",
-                                     headers={"Content-Type": "application/json; charset=utf-8"})
-        try:
-            with urllib.request.urlopen(req, timeout=60) as r:
-                print(f"Batch {i // 10000 + 1}: HTTP {r.status} ({len(urls[i:i + 10000])} URLs)")
-        except urllib.error.HTTPError as e:
-            # 200/202 = accepted; 400 bad request; 403 key not valid; 422 URLs not on host; 429 too many requests
-            sys.exit(f"IndexNow rejected the batch: HTTP {e.code} {e.read()[:300]!r}")
+                           "urlList": batch}).encode()
+        if not submit(body, i // BATCH + 1, len(batch)):
+            failures += 1
+        time.sleep(2)
+    if failures:
+        sys.exit(f"{failures} batch(es) were rejected by every IndexNow endpoint - see the messages above.")
+    print("Done: all batches accepted.")
 
+
+MEANING = {400: "bad request (invalid format)", 403: "key not valid (key file missing or content does not match)",
+           422: "URLs do not belong to the host, or key/host mismatch", 429: "too many requests (rate limited)"}
+
+
+def submit(body, n, size):
+    """Try each endpoint; retry rate limits and server errors. Returns True if accepted."""
+    for ep in ENDPOINTS:
+        for attempt in range(1, 4):
+            req = urllib.request.Request(ep, data=body, method="POST",
+                                         headers={"Content-Type": "application/json; charset=utf-8", "User-Agent": UA})
+            try:
+                with urllib.request.urlopen(req, timeout=60) as r:
+                    print(f"Batch {n} ({size} URLs) -> {ep}: HTTP {r.status} accepted")
+                    return True
+            except urllib.error.HTTPError as e:
+                detail = e.read()[:400].decode("utf-8", "replace")
+                print(f"Batch {n} -> {ep}: HTTP {e.code} {MEANING.get(e.code, '')} {detail}")
+                if e.code in (429, 500, 502, 503, 504):
+                    time.sleep(20 * attempt)
+                    continue
+                break
+            except Exception as e:  # network error / timeout
+                print(f"Batch {n} -> {ep}: {type(e).__name__}: {e}")
+                time.sleep(10 * attempt)
+    return False
 
 if __name__ == "__main__":
     main()

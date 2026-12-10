@@ -38,7 +38,7 @@ TODAY     = datetime.date.today().isoformat()
 # IndexNow (Bing, Yandex, Seznam, Naver...): the key file must sit at the site
 # root as /<key>.txt containing the key. Submissions are made after each upload by
 # .github/workflows/indexnow.yml (see .github/scripts/indexnow.py).
-INDEXNOW_KEY = "85c11ed1771d08c91874c561fa8c7083"
+INDEXNOW_KEY = "e51767874fe84e3b933f7c749336a42d"
 GENERATED_DIRS = ["heat-pump-gallery", "cylinders", "products", "manufacturers", "types", "knowledge", "best", "heat-pump-comparison", "heat-pump-size-calculator", "heat-pump-noise-calculator", "news"]
 
 TYPE_LABEL = {"ASHP": "Air Source (ASHP)", "GSHP": "Ground Source (GSHP)",
