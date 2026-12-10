@@ -1,0 +1,27 @@
+# Tells Bing (and other IndexNow search engines) about new or updated pages
+# every time a new version of the site is pushed. Runs on GitHub's servers.
+name: IndexNow
+
+on:
+  push:
+    paths:
+      - "sitemap.xml"
+  workflow_dispatch:
+    inputs:
+      submit_all:
+        description: "Submit every URL in the sitemap (use once for the first run)"
+        type: boolean
+        default: false
+
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Submit changed URLs to IndexNow
+        env:
+          BEFORE: ${{ github.event.before }}
+          MODE: ${{ inputs.submit_all && 'all' || 'diff' }}
+        run: python3 .github/scripts/indexnow.py

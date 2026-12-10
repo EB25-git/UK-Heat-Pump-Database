@@ -35,6 +35,10 @@ DATA      = os.path.join(ROOT, "products.json")
 NEWS_DATA = os.path.join(ROOT, "news.json")
 TODAY     = datetime.date.today().isoformat()
 
+# IndexNow (Bing, Yandex, Seznam, Naver...): the key file must sit at the site
+# root as /<key>.txt containing the key. Submissions are made after each upload by
+# .github/workflows/indexnow.yml (see .github/scripts/indexnow.py).
+INDEXNOW_KEY = "85c11ed1771d08c91874c561fa8c7083"
 GENERATED_DIRS = ["heat-pump-gallery", "cylinders", "products", "manufacturers", "types", "knowledge", "best", "heat-pump-comparison", "heat-pump-size-calculator", "heat-pump-noise-calculator", "news"]
 
 TYPE_LABEL = {"ASHP": "Air Source (ASHP)", "GSHP": "Ground Source (GSHP)",
@@ -6645,6 +6649,7 @@ def main():
           f"{len(type_pages)} category pages, {kg_count} knowledge pages, "
           f"{len(best_sections)} best-of ranking sections (1 page), "
           f"{len(news_articles)} news articles.")
+    write(os.path.join(ROOT, f"{INDEXNOW_KEY}.txt"), INDEXNOW_KEY)
     print(f"sitemap.xml lists {len(urls)} URLs.")
     print(f"Wrote {redirect_count} redirect stub(s) for retired product slugs.")
     print(f"Wrote {legacy_product_redirects} legacy product redirect stub(s) and 404.html.")
