@@ -491,7 +491,7 @@ MFR_FILTER_CSS = """
 .mfr-filter-bar{background:#fff;border:1px solid #E3EDE8;border-radius:12px;padding:16px 18px;margin-bottom:20px}
 .mfr-filter-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
 .mfr-filter-col label.filter-label{display:block;font-size:10.5px;text-transform:uppercase;letter-spacing:.06em;color:#5A6A65;font-weight:600;margin-bottom:5px}
-.mfr-filter-col select.filt{width:100%;padding:9px 12px;border:1px solid #E3EDE8;border-radius:8px;font-size:13px;font-family:'Inter',sans-serif;background:#fff;color:#083F35;cursor:pointer;appearance:auto}
+.mfr-filter-col select.filt{width:100%;padding:9px 12px;border:1px solid #E3EDE8;border-radius:8px;font-size:13px;font-family:Instrument Sans,system-ui,-apple-system,Segoe UI,sans-serif;background:#fff;color:#083F35;cursor:pointer;appearance:auto}
 .mfr-filter-col select.filt:focus{border-color:#22C79A;outline:none}
 .f-slider-val{font-size:11px;color:#0B6656;font-weight:600;float:right;text-transform:none;letter-spacing:0}
 .range-wrap{position:relative;height:30px;margin-top:2px}
@@ -504,11 +504,11 @@ MFR_FILTER_CSS = """
 .range-wrap input[type=range]::-moz-range-thumb{width:24px;height:30px;pointer-events:auto;cursor:pointer;border:none;background:transparent}
 .mfr-filter-footer{display:flex;align-items:center;justify-content:space-between;margin-top:14px;padding-top:12px;border-top:1px solid #EEF4F1}
 #mf-count{font-size:12.5px;color:#5A6A65}
-.mf-clear-btn{background:none;border:1px solid #E3EDE8;color:#3B4D47;font-size:12.5px;padding:6px 12px;border-radius:7px;cursor:pointer;font-family:'Inter',sans-serif}
+.mf-clear-btn{background:none;border:1px solid #E3EDE8;color:#3B4D47;font-size:12.5px;padding:6px 12px;border-radius:7px;cursor:pointer;font-family:Instrument Sans,system-ui,-apple-system,Segoe UI,sans-serif}
 .mf-clear-btn:hover{border-color:#22C79A;color:#0B6656}
 .mfr-empty{display:none;color:#5A6A65;font-size:14px;padding:32px 0;text-align:center}
 .news-filter{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 22px}
-.news-chip{background:#fff;border:1px solid #E3EDE8;color:#3B4D47;font-family:'Inter',sans-serif;font-size:13px;font-weight:600;padding:7px 15px;border-radius:20px;cursor:pointer;transition:all .15s}
+.news-chip{background:#fff;border:1px solid #E3EDE8;color:#3B4D47;font-family:Instrument Sans,system-ui,-apple-system,Segoe UI,sans-serif;font-size:13px;font-weight:600;padding:7px 15px;border-radius:20px;cursor:pointer;transition:all .15s}
 .news-chip:hover{border-color:#22C79A;color:#0B6656}
 .news-chip.active{background:#0B6656;border-color:#0B6656;color:#fff}
 .news-chip .nf-n{font-weight:500;opacity:.65;margin-left:6px}
@@ -603,11 +603,11 @@ MFR_FILTER_JS = """
 CALC_CSS = """
 /* ── Heat pump size calculator ── */
 .dm-tabs{display:flex;gap:8px;margin:18px 0 22px;border-bottom:1px solid #E3EDE8}
-.dm-tab{background:none;border:none;padding:10px 4px;margin-right:22px;font-size:14.5px;font-weight:600;color:#5A6A65;cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-1px;font-family:'Inter',sans-serif}
+.dm-tab{background:none;border:none;padding:10px 4px;margin-right:22px;font-size:14.5px;font-weight:600;color:#5A6A65;cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-1px;font-family:Instrument Sans,system-ui,-apple-system,Segoe UI,sans-serif}
 .dm-tab.active{color:#0B6656;border-bottom-color:#0B6656}
 .dm-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px;margin-bottom:8px}
 .dm-field label{display:block;font-size:12.5px;font-weight:600;color:#3B4D47;margin-bottom:6px}
-.dm-field input[type=number],.dm-field select{width:100%;height:40px;padding:9px 12px;border:1px solid #E3EDE8;border-radius:10px;font-size:13.5px;font-family:'Inter',sans-serif;background:#fff;color:#083F35;box-sizing:border-box;line-height:1.2;appearance:auto}
+.dm-field input[type=number],.dm-field select{width:100%;height:40px;padding:9px 12px;border:1px solid #E3EDE8;border-radius:10px;font-size:13.5px;font-family:Instrument Sans,system-ui,-apple-system,Segoe UI,sans-serif;background:#fff;color:#083F35;box-sizing:border-box;line-height:1.2;appearance:auto}
 .dm-check-row{display:flex;align-items:center;gap:8px;font-size:13.5px;color:#3B4D47;margin-top:10px}
 .dm-check-row input{width:16px;height:16px;flex:none}
 .dm-results{background:#083F35;color:#fff;border-radius:16px;padding:26px 28px;margin:26px 0}
@@ -673,7 +673,7 @@ td.rank{width:44px;text-align:center}
 .hub-leader{font-size:12.5px;color:#0B6656;margin-top:4px}
 
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:'Inter',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#083F35;background:#F6FAF8;line-height:1.6;-webkit-font-smoothing:antialiased}
+body{font-family:Instrument Sans,system-ui,-apple-system,Segoe UI,sans-serif;color:#083F35;background:#F6FAF8;line-height:1.6;-webkit-font-smoothing:antialiased}
 a{color:#0B6656;text-decoration:none}a:hover{text-decoration:underline}
 /* Bulleted/numbered content lists: one consistent indent so bullets sit just inside the text margin (never in it) */
 .wrap ul:not([class]),.wrap ol:not([class]),.article-body ul,.article-body ol,ul.cyl-hps,ul.st-list,.cyl-az ul,.nc-more ul,.hub-howto ul{padding-left:20px;margin-left:0}
@@ -681,7 +681,7 @@ a{color:#0B6656;text-decoration:none}a:hover{text-decoration:underline}
 .nc-more ul{margin:0 0 12px}ul.cyl-hps{margin:0 0 16px}
 header.site{background:#083F35;height:60px;display:flex;align-items:center}
 header.site .wrap{display:flex;align-items:center;width:100%}
-header.site .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:'Inter',system-ui,sans-serif;font-size:19px;letter-spacing:-.03em;margin-right:auto}
+header.site .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:Instrument Sans,system-ui,-apple-system,Segoe UI,sans-serif;font-size:19px;letter-spacing:-.03em;margin-right:auto}
 header.site .brand:hover{text-decoration:none}
 .wm-bold{color:#22C79A;font-weight:700}
 .wm-light{color:rgba(255,255,255,.55);font-weight:300;margin-left:2px}
@@ -692,7 +692,7 @@ header.site .brand:hover{text-decoration:none}
 .burger.open span:nth-child(3){transform:rotate(-45deg) translate(5px,-5px)}
 .burger-menu{position:fixed;top:60px;right:0;width:280px;background:#083F35;border-left:1px solid rgba(255,255,255,.08);box-shadow:-8px 0 40px rgba(0,0,0,.3);transform:translateX(100%);transition:transform .3s ease;z-index:51;display:flex;flex-direction:column;max-height:calc(100vh - 60px);overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
 .burger-menu.open{transform:translateX(0)}
-.burger-item{background:none;border:none;color:rgba(255,255,255,.6);font-size:15px;font-family:'Inter',sans-serif;font-weight:400;padding:16px 28px;text-align:left;transition:all .2s;border-bottom:1px solid rgba(255,255,255,.05);letter-spacing:.01em;width:100%;display:block;text-decoration:none;box-sizing:border-box}
+.burger-item{background:none;border:none;color:rgba(255,255,255,.6);font-size:15px;font-family:Instrument Sans,system-ui,-apple-system,Segoe UI,sans-serif;font-weight:400;padding:16px 28px;text-align:left;transition:all .2s;border-bottom:1px solid rgba(255,255,255,.05);letter-spacing:.01em;width:100%;display:block;text-decoration:none;box-sizing:border-box}
 .burger-item:hover{background:rgba(255,255,255,.05);color:#fff;text-decoration:none}
 .burger-item.active{color:#22C79A;font-weight:500}
 .burger-subitem{padding-left:50px;font-size:14px;position:relative}
@@ -1043,7 +1043,7 @@ def _badge_svg(name):
     label = esc(_badge_label(name))
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">'
             f'<rect width="64" height="64" rx="12" fill="{color}"/>'
-            f'<text x="32" y="40" font-family="Inter,Arial,sans-serif" font-size="22" '
+            f'<text x="32" y="40" font-family="Instrument Sans,system-ui,-apple-system,Segoe UI,sans-serif" font-size="22" '
             f'font-weight="700" fill="#fff" text-anchor="middle">{label}</text></svg>')
 
 _LOGO_CACHE = {}
@@ -3905,7 +3905,7 @@ def _render_composite_section(ranked, pool_size):
         '<style>'
         '.info-tip{position:relative;display:inline-flex;vertical-align:middle;margin-left:8px}'
         '.info-tip>button{width:22px;height:22px;border-radius:50%;border:1.5px solid #0B6656;background:#fff;color:#0B6656;'
-        'font:700 13px/1 Georgia,serif;font-style:italic;cursor:pointer;padding:0;display:inline-flex;align-items:center;justify-content:center}'
+        'font:700 13px/1 Instrument Sans,system-ui,-apple-system,Segoe UI,sans-serif;font-style:italic;cursor:pointer;padding:0;display:inline-flex;align-items:center;justify-content:center}'
         '.info-tip>button:hover,.info-tip>button:focus-visible,.info-tip.open>button{background:#0B6656;color:#fff;outline:none}'
         '.info-tip .tip-pop{display:none;position:absolute;z-index:50;top:30px;left:-12px;width:min(440px,86vw);background:#fff;'
         'border:1px solid #BFE3D2;border-left:4px solid #0B6656;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.14);'
@@ -4593,7 +4593,7 @@ def _news_row(article):
 NEWS_FILTER_CSS = ("<style>"
     ".news-filter{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 22px}"
     "html body .news-chip{display:inline-flex;align-items:center;background:#fff;border:1px solid #CFDDD7;color:#3B4D47;"
-    "font:600 13px/1 'Instrument Sans',system-ui,-apple-system,'Segoe UI',sans-serif;padding:8px 15px;border-radius:20px;cursor:pointer;transition:all .15s}"
+    "font:600 13px/1 Instrument Sans,system-ui,-apple-system,Segoe UI,sans-serif;padding:8px 15px;border-radius:20px;cursor:pointer;transition:all .15s}"
     "html body .news-chip:hover{border-color:#22C79A;color:#0B6656}"
     "html body .news-chip.active{background:#0B6656;border-color:#0B6656;color:#fff}"
     "html body .news-chip .nf-n{font-weight:500;opacity:.7;margin-left:6px}"
@@ -4988,7 +4988,7 @@ NOISE_CSS = """
 .nc-verdict.pass{background:#E4F6EC;color:#0B6656}.nc-verdict.fail{background:#FBE6E6;color:#B02A2A}
 .nc-v-num{font-size:20px;font-weight:700}.nc-v-txt{font-size:13px;font-weight:600}
 .nc-v-work{margin-left:auto}
-.nc-work{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;color:#3B4D47;margin:3px 0}
+.nc-work{font-family:Instrument Sans,system-ui,-apple-system,Segoe UI,sans-serif;font-variant-numeric:tabular-nums;font-size:12px;color:#3B4D47;margin:3px 0}
 .nc-help{font-size:12.5px;color:#3B4D47;background:#FFF7E6;border:1px solid #F3DDB0;border-radius:8px;padding:7px 12px;margin-top:6px;line-height:1.5}
 .nc-summary{background:#083F35;color:#fff;border-radius:14px;padding:16px 20px;margin:4px 0 16px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
 .nc-summary.pass{background:#0B6656}.nc-summary.fail{background:#8E2525}
@@ -4997,7 +4997,7 @@ NOISE_CSS = """
 .nc-sum-sub{font-size:12.5px;opacity:.85}
 .nc-actions{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 22px}
 /* info icons with hover / tap tooltips */
-.nc-i{position:relative;display:inline-flex;align-items:center;justify-content:center;width:17px;height:17px;border-radius:50%;background:#E4F6EC;color:#0B6656;font:700 11px/1 Georgia,serif;font-style:italic;cursor:help;flex:none;vertical-align:middle;outline:none}
+.nc-i{position:relative;display:inline-flex;align-items:center;justify-content:center;width:17px;height:17px;border-radius:50%;background:#E4F6EC;color:#0B6656;font:700 11px/1 Instrument Sans,system-ui,-apple-system,Segoe UI,sans-serif;font-style:italic;cursor:help;flex:none;vertical-align:middle;outline:none}
 .nc-i:hover,.nc-i:focus{background:#0B6656;color:#fff}
 .nc-i .nc-tip{display:none;position:absolute;left:50%;top:calc(100% + 8px);transform:translateX(-50%);width:max-content;max-width:min(280px,78vw);background:#083F35;color:#fff;font:400 12.5px/1.5 'Instrument Sans',system-ui,sans-serif;font-style:normal;text-align:left;padding:9px 12px;border-radius:9px;box-shadow:0 10px 26px rgba(8,63,53,.3);z-index:40;white-space:normal;text-transform:none;letter-spacing:0}
 .nc-i .nc-tip::before{content:"";position:absolute;top:-5px;left:50%;margin-left:-5px;border:5px solid transparent;border-top:0;border-bottom-color:#083F35}
@@ -5481,7 +5481,7 @@ def render_noise_calculator_page(n_products):
 </div>
 
 <details class="nc-more nc-noprint"><summary>How the calculation works</summary>
-<p style="font-family:ui-monospace,Menlo,Consolas,monospace;background:#F6FAF8;border-radius:8px;padding:10px 14px">L<sub>p</sub> = L<sub>W</sub> + 10&middot;log<sub>10</sub>( Q &divide; 4&pi;r&sup2; ) &minus; A<sub>B</sub></p>
+<p style="font-family:Instrument Sans,system-ui,-apple-system,Segoe UI,sans-serif;font-variant-numeric:tabular-nums;background:#F6FAF8;border-radius:8px;padding:10px 14px">L<sub>p</sub> = L<sub>W</sub> + 10&middot;log<sub>10</sub>( Q &divide; 4&pi;r&sup2; ) &minus; A<sub>B</sub></p>
 <table class="nc-table"><tr><th>Barrier</th><th>No view</th><th>Partial</th><th>Full view</th></tr>
 <tr><td>Masonry wall / solid fence &ge;18&nbsp;mm</td><td>10 dB</td><td>5 dB</td><td>0</td></tr>
 <tr><td>Solid fence &lt;18&nbsp;mm</td><td>5 dB</td><td>2.5 dB</td><td>0</td></tr>
@@ -5886,7 +5886,7 @@ def render_cylinders_index(cyls):
     sel = lambda i, first, extra="": f'<select class="filt" id="{i}"><option value="">{first}</option>{extra}</select>'
     az = "".join(f'<li><a href="{_cyl_url(c)}">{esc(c.get("manufacturer",""))} {esc(c.get("model",""))}</a></li>' for c in cyls)
     crumb_items = [("Home", f"{BASE_URL}/"), ("Cylinders & Tanks", None)]
-    body = f"""<link rel="stylesheet" href="/browse-shared.css?v=1">
+    body = f"""<link rel="stylesheet" href="/browse-shared.css?v=2">
 <style>
 html body main>.wrap{{max-width:none;padding:0}}
 html body main{{padding:0}}
