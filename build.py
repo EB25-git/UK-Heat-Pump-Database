@@ -6819,6 +6819,9 @@ def main():
           f"{len(news_articles)} news articles.")
     write(os.path.join(ROOT, f"{INDEXNOW_KEY}.txt"), INDEXNOW_KEY)
     apply_ads_to_html()
+    # .nojekyll: serve the files exactly as built (no Jekyll step on GitHub Pages - faster,
+    # and avoids Jekyll build failures/timeouts on a 12,000-file static site).
+    write(os.path.join(ROOT, ".nojekyll"), "")
     print(f"sitemap.xml lists {len(urls)} URLs.")
     print(f"Wrote {redirect_count} redirect stub(s) for retired product slugs.")
     print(f"Wrote {legacy_product_redirects} legacy product redirect stub(s) and 404.html.")
