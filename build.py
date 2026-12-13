@@ -39,7 +39,7 @@ TODAY     = datetime.date.today().isoformat()
 # root as /<key>.txt containing the key. Submissions are made after each upload by
 # .github/workflows/indexnow.yml (see .github/scripts/indexnow.py).
 INDEXNOW_KEY = "e51767874fe84e3b933f7c749336a42d"
-GENERATED_DIRS = ["heat-pump-gallery", "cylinders", "products", "manufacturers", "types", "knowledge", "best", "heat-pump-comparison", "heat-pump-size-calculator", "heat-pump-noise-calculator", "news"]
+GENERATED_DIRS = ["about", "contact", "terms", "privacy-policy", "heat-pump-gallery", "cylinders", "products", "manufacturers", "types", "knowledge", "best", "heat-pump-comparison", "heat-pump-size-calculator", "heat-pump-noise-calculator", "news"]
 
 TYPE_LABEL = {"ASHP": "Air Source (ASHP)", "GSHP": "Ground Source (GSHP)",
               "WSHP": "Water Source (WSHP)"}
@@ -880,8 +880,8 @@ def burger_menu(active=None):
         + calc_block
         + knowledge_block
         + it("News &amp; Insight", f"{BASE_URL}/news/", "news")
-        + it("About &amp; Contact us", f"{BASE_URL}/#contact", "contact")
-        + it("Terms of Use", f"{BASE_URL}/#terms", "terms",
+        + it("About &amp; Contact us", f"{BASE_URL}/about/", "contact")
+        + it("Terms of Use", f"{BASE_URL}/terms/", "terms",
              extra=' style="margin-top:auto;border-top:1px solid rgba(255,255,255,.08);font-size:12px;color:rgba(255,255,255,.35)"')
     )
 
@@ -947,6 +947,7 @@ function loadGA(){{
 if(localStorage.getItem('cookie_consent')==='accepted')loadGA();
 function acceptCookies(){{localStorage.setItem('cookie_consent','accepted');var b=document.getElementById('cookie-banner');if(b)b.style.display='none';loadGA();}}
 function declineCookies(){{localStorage.setItem('cookie_consent','declined');var b=document.getElementById('cookie-banner');if(b)b.style.display='none';}}
+function cookieSettings(){{localStorage.removeItem('cookie_consent');var b=document.getElementById('cookie-banner');if(b)b.style.display='block';}}
 function trackOut(){{
   if(typeof window.gtag!=='function'||localStorage.getItem('cookie_consent')!=='accepted')return;
   var a=Array.prototype.slice.call(arguments);
@@ -968,10 +969,11 @@ function trackOut(){{
 <footer class="site"><div class="wrap">
 <p>{SITE_NAME} &middot; A free, searchable database of UK heat pumps \u2014 no subscription. Always confirm specifications with the manufacturer before purchase.</p>
 <p style="margin-top:6px"><a href="{BASE_URL}/">Search the full database</a> &middot; <a href="{BASE_URL}/manufacturers/">All manufacturers</a> &middot; <a href="{BASE_URL}/knowledge/what-is-a-heat-pump/">What is a heat pump?</a> &middot; <a href="{BASE_URL}/knowledge/installation-costs/">Installation costs</a> &middot; <a href="{BASE_URL}/knowledge/refrigerants/">Refrigerant guide</a> &middot; <a href="{BASE_URL}/knowledge/cop-scop/">COP &amp; SCOP</a> &middot; <a href="{BASE_URL}/knowledge/flow-temperature/">Flow temperature</a> &middot; <a href="{BASE_URL}/knowledge/smart-tariffs/">Smart tariffs</a> &middot; <a href="{BASE_URL}/heat-pump-size-calculator/">Size calculator</a> &middot; <a href="{BASE_URL}/heat-pump-noise-calculator/">Noise calculator</a> &middot; <a href="{BASE_URL}/news/">News &amp; Insight</a></p>
+<p style="margin-top:6px"><a href="{BASE_URL}/about/">About</a> &middot; <a href="{BASE_URL}/contact/">Contact</a> &middot; <a href="{BASE_URL}/privacy-policy/">Privacy policy</a> &middot; <a href="{BASE_URL}/terms/">Terms of use</a> &middot; <a href="#" onclick="cookieSettings();return false">Cookie settings</a></p>
 </div></footer>
 <div id="cookie-banner" style="display:none;position:fixed;bottom:0;left:0;right:0;background:#083F35;color:#fff;padding:14px 24px;z-index:200;font-size:13px;line-height:1.5">
 <div class="wrap" style="display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap">
-<span>This site uses cookies to help us understand how visitors use the site. No personal data is shared with third parties.</span>
+<span>We use cookies for analytics only if you accept, to see how the site is used. See our <a href="{BASE_URL}/privacy-policy/" style="color:#22C79A">privacy policy</a>.</span>
 <span style="display:flex;gap:8px;flex-shrink:0">
 <button onclick="acceptCookies()" style="background:#22C79A;color:#083F35;border:none;padding:8px 16px;border-radius:6px;font-weight:600;cursor:pointer">Accept</button>
 <button onclick="declineCookies()" style="background:transparent;color:#fff;border:1px solid #3B4D47;padding:8px 16px;border-radius:6px;cursor:pointer">Decline</button>
@@ -6061,6 +6063,165 @@ def render_gallery_page(products, data):
                 url, body, [breadcrumb_jsonld(crumb_items, url), ld], og_image=get_og_image(), active="gallery", wide=True)
 
 
+
+# ─── Site information pages (Dec 2026): own URLs for About, Contact, Terms and Privacy ───
+# These were previously hash-only views inside the homepage app (/#contact, /#terms).
+SITE_EMAIL = "info@heatpumpdatabase.com"
+SITE_INFO_UPDATED = "December 2026"
+
+def _info_page(slug, title, h1, desc, body_html, crumb_label):
+    url = f"{BASE_URL}/{slug}/"
+    crumb_items = [("Home", f"{BASE_URL}/"), (crumb_label, None)]
+    body = (crumbs(crumb_items) + f'<div class="article-body info-page"><h1>{h1}</h1>{body_html}</div>')
+    ld = {"@context": "https://schema.org", "@type": "WebPage", "name": h1, "url": url, "description": desc,
+          "isPartOf": {"@type": "WebSite", "name": SITE_NAME, "url": f"{BASE_URL}/"}}
+    return url, page(f"{title} | {SITE_NAME}", desc, url, body, [breadcrumb_jsonld(crumb_items, url), ld])
+
+def render_about_page():
+    ads_line = ("The site carries display advertising, served by our ad partner, to help cover running costs. "
+                if ADS_PROVIDER else
+                "To help cover running costs the site may carry display advertising from a third-party ad partner. ")
+    body = f'''
+<p class="sub">An independent, free database of heat pumps, built so that every manufacturer is presented the same way.</p>
+<h2>Who runs it</h2>
+<p>Heat Pump Database is built and maintained by Euan Brownlie, a chartered engineer who works in the energy decarbonisation industry with a particular focus on the design of district heating and cooling systems.</p>
+<p>The site is run in a personal capacity. It does not represent the views of, or have the endorsement of, his employer or any affiliated organisation.</p>
+<h2>Why it exists</h2>
+<p>Heating is one of the hardest parts of decarbonisation to get right, and the choices put in front of homeowners and specifiers are rarely presented fairly. Comparisons are often shaped by whoever is paying for the placement, and the figures that matter most are buried in a datasheet or left out altogether.</p>
+<p>This site puts the same specifications, presented the same way, for every manufacturer. It is free to use and will stay that way.</p>
+<h2>How the data is checked</h2>
+<p>Specifications are taken from manufacturer datasheets and published technical documentation, and <strong>every data point is checked by a person</strong> before it goes live. Each listing records its source, and where a manufacturer quotes performance at non-standard test conditions, those conditions are stored with the figure so you can compare like with like.</p>
+<p>Datasheets get revised and mistakes happen, so every product page has a &ldquo;Suggest a correction&rdquo; link. Corrections are welcome.</p>
+<h2>Independence and advertising</h2>
+<p>{ads_line}Advertising never affects which products are listed, how they are ranked, or what data is shown. Rankings on the <a href="{BASE_URL}/best/">best heat pumps</a> pages are calculated from published specifications only, and nobody can pay to be included or to move up. Some links to retailers may earn a small commission; they are marked as sponsored links and do not affect rankings either.</p>
+<p>How we handle cookies and personal data is set out in our <a href="{BASE_URL}/privacy-policy/">privacy policy</a>.</p>
+<h2>Get in touch</h2>
+<p>For data submissions, corrections or anything else, see the <a href="{BASE_URL}/contact/">contact page</a> or email <a href="mailto:{SITE_EMAIL}">{SITE_EMAIL}</a>.</p>'''
+    return _info_page("about", "About Us", "About Heat Pump Database",
+                      "Who runs Heat Pump Database, why it exists, how every specification is checked, and how the site stays independent of manufacturers and advertisers.",
+                      body, "About")
+
+def render_contact_page():
+    body = f'''
+<p class="sub">We aim to reply within two working days.</p>
+<p><a class="cta" href="mailto:{SITE_EMAIL}">Email {SITE_EMAIL} &rarr;</a></p>
+<h2>Data submissions and manufacturer updates</h2>
+<p>If you are a heat pump manufacturer or distributor and would like your products included, or would like to verify and update existing listings, please get in touch. We welcome official datasheets, technical specifications and product catalogues.</p>
+<h2>Corrections</h2>
+<p>Spotted an error, updated specifications or a discontinued model? Tell us the product, the field that needs correcting and your source, and we will review and update it promptly. Every product page also has a &ldquo;Suggest a correction&rdquo; link that pre-fills these details.</p>
+<h2>General enquiries</h2>
+<p>For questions about using the database, partnerships, data access or anything else, email the address above.</p>
+<h2>Advertising and partnerships</h2>
+<p>Advertising enquiries are welcome, but adverts are always kept separate from the data: nobody can pay to be listed, ranked or described differently. See <a href="{BASE_URL}/about/">About</a> for how the site stays independent.</p>
+<p class="trademark-note">Heat Pump Database is operated in a personal capacity and does not represent the views of, or have the endorsement of, the operator&rsquo;s employer or any affiliated organisation.</p>'''
+    return _info_page("contact", "Contact Us", "Contact us",
+                      "Contact Heat Pump Database: submit manufacturer data, report a correction to a product listing, or ask a general question. We aim to reply within two working days.",
+                      body, "Contact")
+
+def render_terms_page():
+    sec = [
+        ("1. Overview", "This website provides a searchable database of heat pump products available in the UK market, alongside technical guidance and educational content. It is intended for informational and comparison purposes only."),
+        ("2. Informational use only", "All content, including product specifications, performance data and technical articles, is provided for general information purposes only. While reasonable efforts are made to ensure accuracy by sourcing data from manufacturer datasheets and official documentation, no guarantee is given regarding completeness, reliability or suitability for any particular technical, commercial or operational use."),
+        ("3. No professional advice", "The information on this website does not constitute engineering, installation, commercial, legal or regulatory advice. Product specifications should always be verified directly with the manufacturer before making purchasing or design decisions. Users should seek appropriate professional guidance, including MCS-certified installers and qualified engineers, before specifying, purchasing or installing heat pump equipment."),
+        ("4. Data sources and accuracy", "Product data is compiled from publicly available manufacturer datasheets, product information sheets and official brochures. Specifications including COP, capacity, noise levels, dimensions and other performance metrics are reproduced as published by manufacturers at their stated test conditions. Actual installed performance will vary depending on site conditions, system design and operating parameters. No warranty is given as to data accuracy, completeness or currency; manufacturers may update specifications without notice."),
+        ("5. Acceptable use", "Users of this website agree to the following conditions: no misuse or misrepresentation of data presented on this site; no scraping, harvesting or automated extraction of data for commercial redistribution; no interference with site functionality or security; and retention of attribution and disclaimers when sharing or referencing content from this site."),
+        ("6. Intellectual property", "The design, layout, code and editorial content of this website are owned by the site operator unless otherwise stated. Product names, model numbers and manufacturer trademarks remain the property of their respective owners. Product specification data is sourced from manufacturer publications and remains subject to the original rights and licences of those manufacturers. Product photographs are used with permission or under the manufacturer&rsquo;s terms and remain their property."),
+        ("7. Third-party links and advertising", "This website contains links to third-party websites and resources, and may display adverts served by third parties. These are provided for convenience or to fund the site and do not imply endorsement. Some retailer links may earn a commission and are marked as sponsored. We have no control over the content, availability or privacy practices of linked or advertised sites and accept no responsibility for them. Advertising never influences listings, rankings or data."),
+        ("8. Limitation of liability", "The operators of this website accept no liability for any loss, damage or expense arising from the use of, or reliance upon, any information provided on this site. This includes but is not limited to errors or omissions in product data, decisions made based on comparison results, or any consequential losses arising from equipment selection or installation. Use of this website is entirely at your own risk."),
+        ("9. Privacy and cookies", f'How we use cookies and handle personal data is explained in our <a href="{BASE_URL}/privacy-policy/">privacy policy</a>. Non-essential cookies are only set after you give consent, and you can change your choice at any time.'),
+        ("10. Changes to these terms", "These terms may be updated from time to time. Continued use of this website following any changes constitutes acceptance of the revised terms. The date of the most recent update is shown below."),
+        ("11. Contact", f'For queries about these terms, or to report inaccurate product data, contact <a href="mailto:{SITE_EMAIL}">{SITE_EMAIL}</a>.'),
+    ]
+    body = "".join(f"<h2>{h}</h2><p>{t}</p>" for h, t in sec) + f'<p class="trademark-note">Heat Pump Database &middot; Terms of use &middot; Last updated {SITE_INFO_UPDATED}</p>'
+    return _info_page("terms", "Terms of Use", "Terms of use",
+                      "Terms of use for Heat Pump Database: informational use only, data sources and accuracy, acceptable use, intellectual property, advertising, liability and privacy.",
+                      body, "Terms of use")
+
+def render_privacy_page():
+    if ADS_PROVIDER:
+        ads = (f'<p>We show adverts provided by {esc(ADS_PROVIDER)} and its advertising partners. With your consent, they use cookies and similar technologies to show adverts that may be relevant to you, measure how adverts perform and prevent fraud. If you do not consent, you may still see adverts, but they will not be personalised using cookies. You can change your choice at any time with the <a href="#" onclick="cookieSettings();return false">cookie settings</a> link.</p>'
+               f'<p>{esc(ADS_PROVIDER)} acts as an independent controller for the data it processes. '
+               + (f'<a href="{ADS_PROVIDER_POLICY_URL}" rel="nofollow noopener" target="_blank">How Google uses data from sites that use its advertising services</a> explains this in more detail and how to opt out.</p>' if "Google" in ADS_PROVIDER else 'Its own privacy policy explains how it uses personal data and how to opt out.</p>'))
+    else:
+        ads = ('<p>We do not currently show adverts. If we start to show adverts from an ad partner, this policy will be updated before they go live to explain which partner is used, what cookies they set and how to opt out, and adverts that use cookies will only be personalised if you give consent.</p>')
+    body = f'''
+<p class="sub">This policy explains what personal data Heat Pump Database collects, why, and the choices you have. Last updated {SITE_INFO_UPDATED}.</p>
+<h2>Who we are</h2>
+<p>Heat Pump Database (heatpumpdatabase.com) is operated by Euan Brownlie in a personal capacity, based in the United Kingdom. For anything relating to your data, contact <a href="mailto:{SITE_EMAIL}">{SITE_EMAIL}</a>.</p>
+<h2>The short version</h2>
+<ul>
+<li>There are no accounts, sign-ups or forms that collect your details on this site.</li>
+<li>Analytics cookies are only set if you click &ldquo;Accept&rdquo; on the cookie banner.</li>
+<li>Your comparisons, filters and unit choices are stored only in your own browser.</li>
+<li>We never sell your personal data.</li>
+</ul>
+<h2>What we collect and why</h2>
+<p><strong>Analytics (only with your consent).</strong> If you accept cookies, we use Google Analytics 4 to understand how the site is used: which pages are visited, how people arrive, roughly where they are (country or city level), the type of device and browser, and which links are clicked, including links to manufacturers and retailers. This helps us improve the site. Google Analytics does not give us your name or contact details. Lawful basis: your consent.</p>
+<p><strong>Information stored in your browser.</strong> The site saves some settings in your browser&rsquo;s local storage so they work as you expect: your cookie choice, your unit preference (metric or imperial), products you add to compare, and filter settings. This information stays on your device and is not sent to us. Lawful basis: it is strictly necessary to provide features you ask for.</p>
+<p><strong>Hosting.</strong> The site is hosted on GitHub Pages. Like any web host, GitHub processes technical data such as your IP address to deliver pages and keep the service secure. Lawful basis: our legitimate interest in running a secure, working website.</p>
+<p><strong>Emails.</strong> If you email us, we use your email address and message only to reply and, where relevant, to update listings. We keep correspondence only as long as needed for that purpose.</p>
+<h2>Advertising</h2>
+{ads}
+<h2>Cookies we use</h2>
+<table><thead><tr><th>Name</th><th>Provider</th><th>Purpose</th><th>Duration</th></tr></thead><tbody>
+<tr><td>cookie_consent (local storage)</td><td>Heat Pump Database</td><td>Remembers your cookie choice</td><td>Until you clear it</td></tr>
+<tr><td>Unit, compare and filter settings (local storage)</td><td>Heat Pump Database</td><td>Remember your preferences</td><td>Until you clear them</td></tr>
+<tr><td>_ga, _ga_*</td><td>Google Analytics</td><td>Distinguish visitors and sessions (only after consent)</td><td>Up to 2 years</td></tr>
+</tbody></table>
+<h2>Sharing and international transfers</h2>
+<p>We share data only with the service providers named in this policy. Google may process analytics data outside the UK, including in the United States, under safeguards recognised by UK data protection law. We do not sell personal data.</p>
+<h2>How long data is kept</h2>
+<p>Google Analytics data is kept for the retention period set in our account and is then deleted automatically. Information in your browser stays until you clear it.</p>
+<h2>Your rights</h2>
+<p>Under UK data protection law you have the right to access, correct or delete your personal data, to object to or restrict its use, and to withdraw consent at any time. To exercise these rights, email <a href="mailto:{SITE_EMAIL}">{SITE_EMAIL}</a>. If you are unhappy with how we handle your data, you can complain to the Information Commissioner&rsquo;s Office at <a href="https://ico.org.uk/make-a-complaint/" rel="nofollow noopener" target="_blank">ico.org.uk</a>.</p>
+<h2>Changing your cookie choice</h2>
+<p>You can change or withdraw your consent at any time: <a href="#" onclick="cookieSettings();return false">open cookie settings</a>. This clears your saved choice and shows the cookie banner again.</p>
+<h2>Children</h2>
+<p>This site is intended for adults researching heating systems and is not directed at children.</p>
+<h2>Changes to this policy</h2>
+<p>We will update this page if our use of personal data changes, for example if we add advertising or new tools, and change the date at the top.</p>'''
+    return _info_page("privacy-policy", "Privacy Policy", "Privacy policy",
+                      "How Heat Pump Database uses cookies and personal data: consent-based analytics, settings stored in your browser, hosting, advertising and your rights under UK data protection law.",
+                      body, "Privacy policy")
+
+# ─── Advertising set-up (Dec 2026) ───
+# Ads are switched on by setting ADS_PROVIDER and pasting the script from the ad
+# partner's dashboard into ADS_HEAD_SNIPPET; the build then adds it to the <head>
+# of every page except those whose path starts with an entry in ADS_EXCLUDE_PATHS.
+# ADS_TXT_LINES is written to /ads.txt (one entry per line) when not empty.
+# Switching ads off again: set ADS_PROVIDER = None and rebuild.
+ADS_PROVIDER = "Google AdSense"  # set to None to switch ads off
+ADS_HEAD_SNIPPET = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3304219927558845" crossorigin="anonymous"></script>'
+ADS_EXCLUDE_PATHS = ["*/data-sheet/"]  # path prefixes with no ads; "*text" = any path containing text (printable data sheets excluded)
+ADS_TXT_LINES = ["google.com, pub-3304219927558845, DIRECT, f08c47fec0942fa0"]
+ADS_PROVIDER_POLICY_URL = "https://policies.google.com/technologies/ads"  # partner's own ads privacy page
+ADS_MARK_START, ADS_MARK_END = "<!-- ads:start -->", "<!-- ads:end -->"
+
+def apply_ads_to_html():
+    """Add (or remove) the ad partner's script on every built HTML page, idempotently.
+    Runs over the whole output, including the hand-maintained index.html."""
+    on = bool(ADS_PROVIDER and ADS_HEAD_SNIPPET.strip())
+    pat = re.compile(re.escape(ADS_MARK_START) + r".*?" + re.escape(ADS_MARK_END) + r"\n?", re.S)
+    changed = 0
+    for dirpath, dirnames, files in os.walk(ROOT):
+        dirnames[:] = [d for d in dirnames if not d.startswith(".") and d not in ("app-sections", "product-images", "news-images", "logos", "images")]
+        for fn in files:
+            if not fn.endswith(".html"):
+                continue
+            fp = os.path.join(dirpath, fn)
+            rel = "/" + os.path.relpath(fp, ROOT).replace(os.sep, "/")
+            path = rel[: -len("index.html")] if rel.endswith("/index.html") else rel
+            html = open(fp, encoding="utf-8").read()
+            new = pat.sub("", html)
+            if on and 'http-equiv="refresh"' not in new and not any((x[1:] in path) if x.startswith('*') else path.startswith(x) for x in ADS_EXCLUDE_PATHS) and "</head>" in new:
+                new = new.replace("</head>", f"{ADS_MARK_START}\n{ADS_HEAD_SNIPPET.strip()}\n{ADS_MARK_END}\n</head>", 1)
+            if new != html:
+                open(fp, "w", encoding="utf-8").write(new); changed += 1
+    ads_txt = os.path.join(ROOT, "ads.txt")
+    if ADS_TXT_LINES:
+        write(ads_txt, "\n".join(ADS_TXT_LINES).strip() + "\n")
+    print(f"Ads: {'ON (' + ADS_PROVIDER + ')' if on else 'off'}; {changed} HTML file(s) updated; ads.txt {'written' if ADS_TXT_LINES else 'not configured'}.")
+
 def main():
     with open(DATA, encoding="utf-8") as f:
         products = json.load(f)
@@ -6266,6 +6427,13 @@ def main():
         url = f"{BASE_URL}/cylinders/"
         urls.append(url)
         _lastmod_for(url, _lastmod_hash(sorted(c["_slug"] for c in cylinders)))
+
+    # site information pages
+    for _r in (render_about_page, render_contact_page, render_terms_page, render_privacy_page):
+        _u, _html = _r()
+        write(os.path.join(ROOT, _u.replace(BASE_URL, "").strip("/"), "index.html"), _html)
+        urls.append(_u)
+        _lastmod_for(_u, _lastmod_hash(_html))
 
     # /heat-pump-gallery/ (own URL for the photo gallery)
     _gal = gallery_data(products)
@@ -6650,6 +6818,7 @@ def main():
           f"{len(best_sections)} best-of ranking sections (1 page), "
           f"{len(news_articles)} news articles.")
     write(os.path.join(ROOT, f"{INDEXNOW_KEY}.txt"), INDEXNOW_KEY)
+    apply_ads_to_html()
     print(f"sitemap.xml lists {len(urls)} URLs.")
     print(f"Wrote {redirect_count} redirect stub(s) for retired product slugs.")
     print(f"Wrote {legacy_product_redirects} legacy product redirect stub(s) and 404.html.")

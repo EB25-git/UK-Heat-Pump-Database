@@ -1,7 +1,11 @@
 {
   "https://www.heatpumpdatabase.com/": {
-    "date": "2026-12-05",
-    "hash": "7c38758b90e1e5b3"
+    "date": "2026-12-13",
+    "hash": "037ee6f4180c8494"
+  },
+  "https://www.heatpumpdatabase.com/about/": {
+    "date": "2026-12-13",
+    "hash": "f3f5311ba8283f69"
   },
   "https://www.heatpumpdatabase.com/best/": {
     "date": "2026-11-08",
@@ -42,6 +46,10 @@
   "https://www.heatpumpdatabase.com/best/quietest-air-source-heat-pumps/": {
     "date": "2026-10-07",
     "hash": "538da17b4b66a110"
+  },
+  "https://www.heatpumpdatabase.com/contact/": {
+    "date": "2026-12-12",
+    "hash": "81ec1a8b05c7d6a5"
   },
   "https://www.heatpumpdatabase.com/cylinders/": {
     "date": "2026-11-06",
@@ -3356,52 +3364,52 @@
     "hash": "a1ae85c481613be6"
   },
   "https://www.heatpumpdatabase.com/heat-pump-finder/": {
-    "date": "2026-12-05",
-    "hash": "8e2babdc6399e948"
+    "date": "2026-12-12",
+    "hash": "88aefc4809c9041b"
   },
   "https://www.heatpumpdatabase.com/heat-pump-gallery/": {
     "date": "2026-12-05",
     "hash": "25885812ba72d779"
   },
   "https://www.heatpumpdatabase.com/heat-pump-noise-calculator/": {
-    "date": "2026-12-05",
-    "hash": "ddee97094ed0eb3b"
+    "date": "2026-12-12",
+    "hash": "1afa07248180a508"
   },
   "https://www.heatpumpdatabase.com/heat-pump-size-calculator/": {
-    "date": "2026-11-16",
-    "hash": "34a065259f7d35ac"
+    "date": "2026-12-12",
+    "hash": "32e2761cd1f9ac95"
   },
   "https://www.heatpumpdatabase.com/knowledge/cop-scop/": {
-    "date": "2026-11-16",
-    "hash": "88f23a1fed8087f2"
+    "date": "2026-12-12",
+    "hash": "a19e8e5a08d5c7e3"
   },
   "https://www.heatpumpdatabase.com/knowledge/flow-temperature/": {
-    "date": "2026-11-16",
-    "hash": "cd009623f1bbd9e9"
+    "date": "2026-12-12",
+    "hash": "029021a102f12f72"
   },
   "https://www.heatpumpdatabase.com/knowledge/funding/": {
-    "date": "2026-11-16",
-    "hash": "24ff2a52b654ef72"
+    "date": "2026-12-12",
+    "hash": "83dfabf15c200fc9"
   },
   "https://www.heatpumpdatabase.com/knowledge/installation-costs/": {
-    "date": "2026-11-16",
-    "hash": "0260445c4b5591f8"
+    "date": "2026-12-12",
+    "hash": "def7d596c98dd69c"
   },
   "https://www.heatpumpdatabase.com/knowledge/planning-permission/": {
-    "date": "2026-11-16",
-    "hash": "b82e4f93f097fd2b"
+    "date": "2026-12-12",
+    "hash": "c5067af71b989087"
   },
   "https://www.heatpumpdatabase.com/knowledge/refrigerants/": {
-    "date": "2026-11-16",
-    "hash": "2a54e85b9fcf9640"
+    "date": "2026-12-12",
+    "hash": "e8526cd39a2352f1"
   },
   "https://www.heatpumpdatabase.com/knowledge/smart-tariffs/": {
-    "date": "2026-11-16",
-    "hash": "bb3de60b5e65a103"
+    "date": "2026-12-12",
+    "hash": "093fabbe8a665060"
   },
   "https://www.heatpumpdatabase.com/knowledge/what-is-a-heat-pump/": {
-    "date": "2026-11-16",
-    "hash": "58d7b6de337d1395"
+    "date": "2026-12-12",
+    "hash": "9b9180b55d7a7296"
   },
   "https://www.heatpumpdatabase.com/manufacturers/": {
     "date": "2026-11-10",
@@ -3848,56 +3856,60 @@
     "hash": "312506dd894b91c9"
   },
   "https://www.heatpumpdatabase.com/news/": {
-    "date": "2026-11-16",
-    "hash": "660e16f756ae2fe2"
+    "date": "2026-12-12",
+    "hash": "81b45af1ff9fb708"
   },
   "https://www.heatpumpdatabase.com/news/baxi-launches-high-output-auriga-hp-plus-air-source-heat-pumps/": {
-    "date": "2026-12-05",
-    "hash": "7471e395354093a3"
+    "date": "2026-12-12",
+    "hash": "79e7dba1773e2f74"
   },
   "https://www.heatpumpdatabase.com/news/carrier-aquaforce-61xwhvze-high-temperature-heat-pump/": {
-    "date": "2026-11-16",
-    "hash": "238e71d71cf2a84c"
+    "date": "2026-12-12",
+    "hash": "46398c1437b246a0"
   },
   "https://www.heatpumpdatabase.com/news/ferroli-omnia-life-m-r290-26t-35t/": {
-    "date": "2026-11-16",
-    "hash": "80978ee9ae6379d2"
+    "date": "2026-12-12",
+    "hash": "cc19321ade396ee7"
   },
   "https://www.heatpumpdatabase.com/news/mhi-hydrolution-ezy-r290-10kw-14kw-models/": {
-    "date": "2026-11-16",
-    "hash": "7756801304acf91d"
+    "date": "2026-12-12",
+    "hash": "138a14597f1f40f4"
   },
   "https://www.heatpumpdatabase.com/news/nibe-launches-next-generation-s2060-heat-pump/": {
-    "date": "2026-11-16",
-    "hash": "220737c304380272"
+    "date": "2026-12-12",
+    "hash": "89dfa6cfb02a3e6d"
   },
   "https://www.heatpumpdatabase.com/news/phnix-greentherm-one-all-in-one-r290-heat-pump/": {
-    "date": "2026-11-16",
-    "hash": "cc45b27575136686"
+    "date": "2026-12-12",
+    "hash": "a3eb10e2e751532e"
   },
   "https://www.heatpumpdatabase.com/news/r290-vs-r32-heat-pumps-what-the-data-shows/": {
-    "date": "2026-11-16",
-    "hash": "4b9680beac07003b"
+    "date": "2026-12-12",
+    "hash": "493023a353fbe204"
   },
   "https://www.heatpumpdatabase.com/news/stiebel-eltron-50-years-hpnext-2026-range/": {
-    "date": "2026-11-16",
-    "hash": "30c29b41d5c1d548"
+    "date": "2026-12-12",
+    "hash": "960da791f8b0dba3"
   },
   "https://www.heatpumpdatabase.com/news/vaillant-remastered-arotherm-plus-quiet-mark-7kw/": {
-    "date": "2026-11-16",
-    "hash": "9345f43b887e300a"
+    "date": "2026-12-12",
+    "hash": "cdb4d4572ebfa28f"
   },
   "https://www.heatpumpdatabase.com/news/viessmann-launches-vitocal-200-a-ie-heat-pump/": {
-    "date": "2026-11-16",
-    "hash": "96871e8da41eff7d"
+    "date": "2026-12-12",
+    "hash": "cf582ffab46474bd"
   },
   "https://www.heatpumpdatabase.com/news/who-owns-your-heat-pump-brand-parent-companies/": {
-    "date": "2026-11-16",
-    "hash": "348c919604ed3888"
+    "date": "2026-12-12",
+    "hash": "651ae9772f94b0e3"
   },
   "https://www.heatpumpdatabase.com/news/why-small-heat-pumps-beat-large-ones-on-scop/": {
-    "date": "2026-11-16",
-    "hash": "3d9c37c5af2dff68"
+    "date": "2026-12-12",
+    "hash": "a4d2390983bc20c9"
+  },
+  "https://www.heatpumpdatabase.com/privacy-policy/": {
+    "date": "2026-12-13",
+    "hash": "96cdc6f072142661"
   },
   "https://www.heatpumpdatabase.com/products/acond-aconomis-2294/": {
     "date": "2026-11-08",
@@ -24130,6 +24142,10 @@
   "https://www.heatpumpdatabase.com/products/zealux-zealux-inverboost/": {
     "date": "2026-10-11",
     "hash": "713598c73095f9ad"
+  },
+  "https://www.heatpumpdatabase.com/terms/": {
+    "date": "2026-12-12",
+    "hash": "5f9792633a7dcdb8"
   },
   "https://www.heatpumpdatabase.com/types/air-source-heat-pumps/": {
     "date": "2026-12-05",
