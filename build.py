@@ -1688,6 +1688,9 @@ PRODUCT_IMAGE_BY_CODE = {
 # Octopus Energy, Rhoss, Sabroe all have null product_code in the source
 # data) - keyed on the unique row "id" instead, same file-drop workflow.
 PRODUCT_IMAGE_BY_ID = {
+    # ── ES Heat Pumps (Dec 2026, supplied by ES) ──
+    4242: "es-heat-pumps-aw-45-evi-m.webp",  # ES AW 45-EVI-M
+    4243: "es-heat-pumps-aw-90-evi-m.webp",  # ES AW 90-EVI-M
     # ── Haier (permission granted Nov 2026; files named by product code; HPM photos by size) ──
     1677: ["haier-hpm06.webp", "haier-hpm06-2.webp"],  # Haier HPM 6kW HPM06-ND2-H
     1678: "haier-hpm06.webp",  # Haier HPM 8kW HPM08-ND2-H
@@ -2343,6 +2346,7 @@ PRODUCT_IMAGE_BY_ID = {
 # Cylinder / tank photos (Nov 2026), keyed by cylinders.json id. Sizes in one range
 # share a photo; a few sizes without their own photo reuse a sibling's (noted).
 CYL_IMAGE_BY_ID = {
+    249: "cyl-es-heat-pumps-mhb-r290-hydrobox.webp",  # ES Heat Pumps MHB Hydro Box (ES MHB R290, 120184)
     1: "cyl-adlar-fjord.webp",  # Adlar Fjord 120L hot water heat pump cylinder
     2: "cyl-adlar-fjord.webp",  # Adlar Fjord 200L hot water heat pump cylinder
     3: "cyl-adlar-fjord.webp",  # Adlar Fjord 300L hot water heat pump cylinder
