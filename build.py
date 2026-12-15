@@ -1688,6 +1688,71 @@ PRODUCT_IMAGE_BY_CODE = {
 # Octopus Energy, Rhoss, Sabroe all have null product_code in the source
 # data) - keyed on the unique row "id" instead, same file-drop workflow.
 PRODUCT_IMAGE_BY_ID = {
+    # ── Dimplex (Dec 2026; files named by product code, range photos for System C/M/S, SI TU, SIH 40TE, WI 10/14TU) ──
+    1958: "dimplex-system-m.webp",  # Dimplex System M System M Compact 6 kW - range photo (SYSTEM M)
+    1959: "dimplex-system-m.webp",  # Dimplex System M System M Compact Plus 4-6 kW - range photo (SYSTEM M)
+    1960: "dimplex-system-m.webp",  # Dimplex System M System M Comfort 9 kW - range photo (SYSTEM M)
+    1961: "dimplex-system-m.webp",  # Dimplex System M System M Comfort 12 kW - range photo (SYSTEM M)
+    1962: "dimplex-system-m.webp",  # Dimplex System M System M Comfort Cooling 9 kW - range photo (SYSTEM M)
+    1963: "dimplex-system-m.webp",  # Dimplex System M System M Comfort Cooling 12 kW - range photo (SYSTEM M)
+    1964: "dimplex-system-m.webp",  # Dimplex System M System M Comfort Plus 9-16 kW - range photo (SYSTEM M)
+    1965: "dimplex-system-m.webp",  # Dimplex System M System M Comfort Plus Cooling 9-16 kW - range photo (SYSTEM M)
+    1966: "dimplex-hpl-9s-tuw.webp",  # Dimplex HP Package HPL 9S-TUW
+    1967: "dimplex-hpl-12s-tuw.webp",  # Dimplex HP Package HPL 12S-TUW
+    1968: "dimplex-hpl-18s-tuw.webp",  # Dimplex HP Package HPL 18S-TUW
+    1969: "dimplex-la-0712bw.webp",  # Dimplex HP Package LA 0712BW
+    1970: "dimplex-la-1118bw.webp",  # Dimplex HP Package LA 1118BW
+    1971: "dimplex-hpl-9s-turw.webp",  # Dimplex HP Package HPL 9S-TURW
+    1972: "dimplex-hpl-12s-turw.webp",  # Dimplex HP Package HPL 12S-TURW
+    1973: "dimplex-hpl-18s-turw.webp",  # Dimplex HP Package HPL 18S-TURW
+    1974: "dimplex-la-1118bwc.webp",  # Dimplex HP Package LA 1118BWC
+    1975: "dimplex-la-1118bwcp.webp",  # Dimplex HP Package LA 1118BWCP
+    1976: "dimplex-la-9s-tur.webp",  # Dimplex LA S-TU/S-TUR LA 9S-TUR
+    1977: "dimplex-la-0712c.webp",  # Dimplex LA S-TU/S-TUR LA 0712C
+    1978: "dimplex-la-1118c.webp",  # Dimplex LA S-TU/S-TUR LA 1118C
+    1979: "dimplex-la-1118cp.webp",  # Dimplex LA S-TU/S-TUR LA 1118CP
+    1980: "dimplex-la-1422c.webp",  # Dimplex LA TU-2/ TBS LA 1422C
+    1981: "dimplex-la-33tpr.webp",  # Dimplex LA TU-2/ TBS LA 33TPR
+    1982: "dimplex-la-35tbs.webp",  # Dimplex LA TU-2/ TBS LA 35TBS
+    1983: "dimplex-la-25tu-2.webp",  # Dimplex LA TU-2/ TBS LA 25TU-2
+    1984: "dimplex-la-40tu-2.webp",  # Dimplex LA TU-2/ TBS LA 40TU-2
+    1985: "dimplex-la-3860.webp",  # Dimplex LA TU-2/ TBS LA 3860
+    1986: "dimplex-la-60s-tur.webp",  # Dimplex LA TU-2/ TBS LA 60S-TUR
+    1987: "dimplex-la-60p-tur.webp",  # Dimplex LA TU-2/ TBS LA 60P-TUR
+    1988: "dimplex-system-s.webp",  # Dimplex System S LIA 0608HXCF M - range photo (SYSTEM S)
+    1989: "dimplex-system-s.webp",  # Dimplex System S LIA 0911HXCF M - range photo (SYSTEM S)
+    1990: "dimplex-system-s.webp",  # Dimplex System S LIA 1316HXCF - range photo (SYSTEM S)
+    1991: "dimplex-system-s.webp",  # Dimplex System S LIA 1316HXCF M - range photo (SYSTEM S)
+    1992: "dimplex-system-s.webp",  # Dimplex System S LIA 0608HWCF MS - range photo (SYSTEM S)
+    1993: "dimplex-system-s.webp",  # Dimplex System S LIA 0911HWCF MS - range photo (SYSTEM S)
+    1994: "dimplex-system-s.webp",  # Dimplex System S LIA 0608BWCF M - range photo (SYSTEM S)
+    1995: "dimplex-system-s.webp",  # Dimplex System S LIA 0911BWCF M - range photo (SYSTEM S)
+    1996: "dimplex-system-s.webp",  # Dimplex System S LIA 1316BWCF M - range photo (SYSTEM S)
+    1997: "dimplex-system-s.webp",  # Dimplex System S LIA 1316BWCF - range photo (SYSTEM S)
+    1998: "dimplex-lik-8tes.webp",  # Dimplex LI LIK 8TES
+    1999: "dimplex-lik-12tu.webp",  # Dimplex LI LIK 12TU
+    2000: "dimplex-li-9tu.webp",  # Dimplex LI LI 9TU
+    2001: "dimplex-li-12tu.webp",  # Dimplex LI LI 12TU
+    2002: "dimplex-li-16i-tur.webp",  # Dimplex LI LI 16I-TUR
+    2003: "dimplex-li-1422c.webp",  # Dimplex LI LI 1422C
+    2004: "dimplex-li-1826c.webp",  # Dimplex LI LI 1826C
+    2009: "dimplex-si.webp",  # Dimplex SI SI 6TU - range photo (SI)
+    2010: "dimplex-si.webp",  # Dimplex SI SI 8TU - range photo (SI)
+    2011: "dimplex-si.webp",  # Dimplex SI SI 11TU - range photo (SI)
+    2012: "dimplex-si.webp",  # Dimplex SI SI 14TU - range photo (SI)
+    2013: "dimplex-si.webp",  # Dimplex SI SI 18TU - range photo (SI)
+    2015: "dimplex-si.webp",  # Dimplex SI SI 26TU - range photo (SI)
+    2016: "dimplex-si.webp",  # Dimplex SI SI 35TU - range photo (SI)
+    2017: "dimplex-si.webp",  # Dimplex SI SI 50TU - range photo (SI)
+    2018: "dimplex-si.webp",  # Dimplex SI SI 75TU - range photo (SI)
+    2019: "dimplex-si.webp",  # Dimplex SI SI 90TU - range photo (SI)
+    2020: "dimplex-si.webp",  # Dimplex SI SI 130TU - range photo (SI)
+    2025: "dimplex-wi.webp",  # Dimplex WI WI 10TU - range photo (WI)
+    2026: "dimplex-wi.webp",  # Dimplex WI WI 14TU - range photo (WI)
+    4566: "dimplex-system-c.webp",  # Dimplex System C LA 2030CP - range photo (SYSTEM C)
+    4567: "dimplex-system-c.webp",  # Dimplex System C LA 4060CP - range photo (SYSTEM C)
+    4570: "dimplex-si.webp",  # Dimplex SI brine-to-water SI 22TU - range photo (SI)
+    4571: "dimplex-sih.webp",  # Dimplex SIH high temperature SIH 40TE - range photo (SIH)
     # ── ES Heat Pumps (Dec 2026, supplied by ES) ──
     4242: "es-heat-pumps-aw-45-evi-m.webp",  # ES AW 45-EVI-M
     4243: "es-heat-pumps-aw-90-evi-m.webp",  # ES AW 90-EVI-M
