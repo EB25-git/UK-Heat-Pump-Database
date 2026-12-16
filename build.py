@@ -6123,7 +6123,7 @@ def render_gallery_page(products, data):
             + f'<div class="gal-grid" id="gal-grid">{tiles}</div>'
             + '<p class="gal-more" id="gal-more"></p>'
             + '<p class="trademark-note">Product photos are courtesy of each manufacturer and remain their property. Brand names are trademarks of their respective owners.</p>'
-            + '<script src="/gallery.js?v=1" defer></script>')
+            + '<script src="/gallery.js?v=2" defer></script>')
     ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": "Heat pump gallery", "url": url,
           "description": f"Photo gallery of {n_photo:,} heat pumps from {n_mfr_photo} manufacturers.",
           "isPartOf": {"@type": "WebSite", "name": SITE_NAME, "url": f"{BASE_URL}/"}}
@@ -6266,11 +6266,104 @@ ADS_TXT_LINES = ["google.com, pub-3304219927558845, DIRECT, f08c47fec0942fa0"]
 ADS_PROVIDER_POLICY_URL = "https://policies.google.com/technologies/ads"  # partner's own ads privacy page
 ADS_MARK_START, ADS_MARK_END = "<!-- ads:start -->", "<!-- ads:end -->"
 
+# Fixed ad placements (Dec 2026, "Option A" on every page type). Slot numbers come from
+# AdSense ad units; leave a slot "" to switch that placement off.
+AD_CLIENT = "ca-pub-3304219927558845"
+AD_SLOTS = {
+    "product":  "8092217080",   # HPD product - below spec   (product pages, after the spec table)
+    "home":     "7928565556",   # HPD home - results tile    (homepage results grid, position 7)
+    "article":  "1913821545",   # HPD article - mid          (knowledge guides and news articles)
+    "best":     "4312608384",   # HPD best - after winner    (best pages)
+    "gallery":  "8307693713",   # HPD gallery - grid tile    (gallery, after two rows)
+    "tools":    "4121036692",   # HPD tools - below results  (finder, size and noise calculators)
+    "listings": "8858503848",   # HPD listings - after first block (manufacturer, cylinder, type pages)
+}
+AD_SLOT_MARK = ("<!-- adslot:start -->", "<!-- adslot:end -->")
+AD_CSS = (".hpd-ad{margin:26px auto;max-width:970px;min-height:130px;text-align:center;clear:both}"
+          ".hpd-ad-label{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#7C8C87;margin:0 0 6px}"
+          ".hpd-ad ins{display:block}"
+          ".hpd-ad:has(ins[data-ad-status=unfilled]){display:none}"
+          ".hpd-ad-tile{margin:0;max-width:none;min-height:0;border:1px solid #E3EDE8;border-radius:12px;background:#fff;padding:10px;display:flex;flex-direction:column;justify-content:center}"
+          "@media(max-width:640px){.hpd-ad{min-height:280px}.hpd-ad-tile{min-height:0}}")
+AD_JS = """window.HPD_AD_CLIENT=%(client)s;window.HPD_AD_SLOTS=%(slots)s;
+window.hpdAdNode=function(key){var s=(window.HPD_AD_SLOTS||{})[key];if(!s)return null;window.__hpdAds=window.__hpdAds||{};
+if(!window.__hpdAds[key]){var d=document.createElement('div');d.className='hpd-ad hpd-ad-tile';d.id='hpd-ad-'+key;
+d.innerHTML='<div class="hpd-ad-label">Advertisement</div><ins class="adsbygoogle" style="display:block" data-ad-client="'+window.HPD_AD_CLIENT+'" data-ad-slot="'+s+'" data-ad-format="auto" data-full-width-responsive="true"></ins>';window.__hpdAds[key]=d;}
+return window.__hpdAds[key];};
+window.hpdAdPush=function(node){if(!node||node.__pushed||!node.offsetWidth)return;node.__pushed=true;try{(window.adsbygoogle=window.adsbygoogle||[]).push({});}catch(e){}};"""
+
+def ad_unit_html(key):
+    slot = AD_SLOTS.get(key)
+    if not slot:
+        return ""
+    return (f'{AD_SLOT_MARK[0]}<div class="hpd-ad"><div class="hpd-ad-label">Advertisement</div>'
+            f'<ins class="adsbygoogle" style="display:block" data-ad-client="{AD_CLIENT}" data-ad-slot="{slot}" '
+            f'data-ad-format="auto" data-full-width-responsive="true"></ins>'
+            f'<script>(adsbygoogle=window.adsbygoogle||[]).push({{}});</script></div>{AD_SLOT_MARK[1]}')
+
+def _insert_before(html, idx, block):
+    return html[:idx] + block + html[idx:] if idx >= 0 and block else html
+
+def place_ad_slots(path, html):
+    """Insert the fixed ad unit for this page type (Option A placements). Returns html."""
+    main_s = html.find("<main>"); main_e = html.find("</div></main>")
+    if main_s < 0 or main_e < 0:
+        return html
+    def h2s(cls=None, exclude=("Related news",)):
+        out = []
+        for m in re.finditer(r'<h2\b[^>]*>', html[main_s:main_e]):
+            tag = m.group(0); i = main_s + m.start()
+            if cls and cls not in tag:
+                continue
+            txt = re.sub(r"<[^>]+>", "", html[i:i + 200])[:40]
+            if any(txt.strip().startswith(x) for x in exclude):
+                continue
+            out.append(i)
+        return out
+    if re.fullmatch(r"/products/[^/]+/", path):
+        sp = html.find('class="spec"', main_s, main_e)
+        nxt = html.find('<h2 class="sec"', sp if sp > 0 else main_s, main_e)
+        return _insert_before(html, nxt if nxt > 0 else main_e, ad_unit_html("product"))
+    if path.startswith("/knowledge/") and path != "/knowledge/" or re.fullmatch(r"/news/[^/]+/", path):
+        hs = h2s()
+        if len(hs) >= 2:
+            return _insert_before(html, hs[len(hs) // 2], ad_unit_html("article"))
+        return _insert_before(html, main_e, ad_unit_html("article"))
+    if path == "/best/":
+        hs = h2s("sec")
+        return _insert_before(html, hs[1] if len(hs) > 1 else main_e, ad_unit_html("best"))
+    if re.fullmatch(r"/best/[^/]+/", path):
+        hs = h2s("sec")
+        return _insert_before(html, hs[0] if hs else main_e, ad_unit_html("best"))
+    if path in ("/heat-pump-finder/", "/heat-pump-size-calculator/", "/heat-pump-noise-calculator/", "/heat-pump-comparison/"):
+        return _insert_before(html, main_e, ad_unit_html("tools"))
+    if path.startswith(("/manufacturers/", "/types/", "/cylinders/")):
+        blk = ad_unit_html("listings")
+        if re.fullmatch(r"/cylinders/[^/]+/", path):          # single cylinder: after the spec table
+            sp = html.find('class="spec"', main_s, main_e)
+            nxt = html.find('<h2 class="sec"', sp if sp > 0 else main_s, main_e)
+            return _insert_before(html, nxt if nxt > 0 else main_e, blk)
+        if path == "/cylinders/":                                # browse page: below the results
+            az = html.find('<details class="cyl-az"', main_s, main_e)
+            return _insert_before(html, az if az > 0 else main_e, blk)
+        if path == "/manufacturers/":                            # after the manufacturer grid
+            g = html.find('id="mfr-grid"', main_s, main_e)
+            nxt = html.find('<h2 class="sec"', g if g > 0 else main_s, main_e)
+            return _insert_before(html, nxt if nxt > 0 else main_e, blk)
+        if re.fullmatch(r"/manufacturers/[^/]+/", path):       # after the model table
+            t = html.find('<table class="list"', main_s, main_e)
+            te = html.find('</table>', t, main_e) if t > 0 else -1
+            return _insert_before(html, te + len('</table>') if te > 0 else main_e, blk)
+        hs = h2s("sec")                                          # type pages: after the first manufacturer block
+        return _insert_before(html, hs[1] if len(hs) > 1 else main_e, blk)
+    return html
+
 def apply_ads_to_html():
     """Add (or remove) the ad partner's script on every built HTML page, idempotently.
     Runs over the whole output, including the hand-maintained index.html."""
     on = bool(ADS_PROVIDER and ADS_HEAD_SNIPPET.strip())
     pat = re.compile(re.escape(ADS_MARK_START) + r".*?" + re.escape(ADS_MARK_END) + r"\n?", re.S)
+    slot_pat = re.compile(re.escape(AD_SLOT_MARK[0]) + r".*?" + re.escape(AD_SLOT_MARK[1]), re.S)
     changed = 0
     for dirpath, dirnames, files in os.walk(ROOT):
         dirnames[:] = [d for d in dirnames if not d.startswith(".") and d not in ("app-sections", "product-images", "news-images", "logos", "images")]
@@ -6282,8 +6375,11 @@ def apply_ads_to_html():
             path = rel[: -len("index.html")] if rel.endswith("/index.html") else rel
             html = open(fp, encoding="utf-8").read()
             new = pat.sub("", html)
+            new = slot_pat.sub("", new)
             if on and 'http-equiv="refresh"' not in new and not any((x[1:] in path) if x.startswith('*') else path.startswith(x) for x in ADS_EXCLUDE_PATHS) and "</head>" in new:
-                new = new.replace("</head>", f"{ADS_MARK_START}\n{ADS_HEAD_SNIPPET.strip()}\n{ADS_MARK_END}\n</head>", 1)
+                extra = (f"\n<style>{AD_CSS}</style>\n<script>" + AD_JS % {"client": json.dumps(AD_CLIENT), "slots": json.dumps({k: v for k, v in AD_SLOTS.items() if v})} + "</script>")
+                new = new.replace("</head>", f"{ADS_MARK_START}\n{ADS_HEAD_SNIPPET.strip()}{extra}\n{ADS_MARK_END}\n</head>", 1)
+                new = place_ad_slots(path, new)
             if new != html:
                 open(fp, "w", encoding="utf-8").write(new); changed += 1
     ads_txt = os.path.join(ROOT, "ads.txt")

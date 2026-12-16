@@ -69,7 +69,21 @@
       var n = db.filter(match).length; $(IDS.photo).value = save;
       if (n) empty = '<p>No photos yet for this selection. <a href="#" id="gal-show-all">Show all ' + n.toLocaleString('en-GB') + ' matching products</a> (without photos).</p>';
     }
-    grid.innerHTML = shown.map(tile).join('') || empty;
+    // Ad tile after the first two rows (Option A). The ad node stays in the grid between
+    // renders so the ad isn't reloaded on every filter change.
+    var adNode = (typeof window.hpdAdNode === 'function') ? window.hpdAdNode('gallery') : null;
+    if (adNode && shown.length) {
+      [].slice.call(grid.children).forEach(function (c) { if (c !== adNode) grid.removeChild(c); });
+      if (adNode.parentNode !== grid) grid.appendChild(adNode);
+      var html = shown.map(tile), k = 8;
+      adNode.insertAdjacentHTML('beforebegin', html.slice(0, k).join(''));
+      adNode.insertAdjacentHTML('afterend', html.slice(k).join(''));
+      adNode.style.display = shown.length > k ? '' : 'none';
+      if (shown.length > k) window.hpdAdPush(adNode);
+    } else {
+      if (adNode && adNode.parentNode === grid) grid.removeChild(adNode);
+      grid.innerHTML = shown.map(tile).join('') || empty;
+    }
     cnt.innerHTML = '<strong>' + rows.length.toLocaleString('en-GB') + '</strong> matching product' + (rows.length === 1 ? '' : 's') +
       (v('photo') === 'yes' ? '' : ' &middot; <strong>' + withPhoto.toLocaleString('en-GB') + '</strong> with a photo') +
       (rows.length > shown.length ? ' &middot; showing ' + shown.length : '') +
