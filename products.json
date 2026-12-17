@@ -401,7 +401,7 @@
   },
   {
     "id": 148,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "NX-Q-G06",
     "product_code": "NX-Q-G06-0604",
     "hp_type": "ASHP",
@@ -447,11 +447,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 149,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "NX-Q-G06",
     "product_code": "NX-Q-G06-0704",
     "hp_type": "ASHP",
@@ -497,11 +498,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 150,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "NX-Q-G06",
     "product_code": "NX-Q-G06-0804",
     "hp_type": "ASHP",
@@ -547,11 +549,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 151,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "NX-Q-G06",
     "product_code": "NX-Q-G06-0904",
     "hp_type": "ASHP",
@@ -597,11 +600,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 152,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "NX-Q-G06",
     "product_code": "NX-Q-G06-1004",
     "hp_type": "ASHP",
@@ -647,11 +651,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 153,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "NX-Q-G06",
     "product_code": "NX-Q-G06-1104",
     "hp_type": "ASHP",
@@ -697,11 +702,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 154,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "NX-Q-G06",
     "product_code": "NX-Q-G06-1204",
     "hp_type": "ASHP",
@@ -747,11 +753,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 155,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "NX-Q-G06",
     "product_code": "NX-Q-G06-0604/LN",
     "hp_type": "ASHP",
@@ -797,11 +804,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 156,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "NX-Q-G06",
     "product_code": "NX-Q-G06-0704/LN",
     "hp_type": "ASHP",
@@ -847,11 +855,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 157,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "NX-Q-G06",
     "product_code": "NX-Q-G06-0804/LN",
     "hp_type": "ASHP",
@@ -897,11 +906,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 158,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "NX-Q-G06",
     "product_code": "NX-Q-G06-0904/LN",
     "hp_type": "ASHP",
@@ -947,11 +957,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 159,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "NX-Q-G06",
     "product_code": "NX-Q-G06-1004/LN",
     "hp_type": "ASHP",
@@ -997,11 +1008,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 160,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "NX-Q-G06",
     "product_code": "NX-Q-G06-1104/LN",
     "hp_type": "ASHP",
@@ -1047,11 +1059,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 161,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "NX-Q-G06",
     "product_code": "NX-Q-G06-1204/LN",
     "hp_type": "ASHP",
@@ -1097,11 +1110,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 162,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "NX-Q-G06",
     "product_code": "NX-Q-G06-0604/SL",
     "hp_type": "ASHP",
@@ -1147,11 +1161,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 163,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "NX-Q-G06",
     "product_code": "NX-Q-G06-0704/SL",
     "hp_type": "ASHP",
@@ -1197,11 +1212,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 164,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "NX-Q-G06",
     "product_code": "NX-Q-G06-0804/SL",
     "hp_type": "ASHP",
@@ -1247,11 +1263,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 165,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "NX-Q-G06",
     "product_code": "NX-Q-G06-0904/SL",
     "hp_type": "ASHP",
@@ -1297,11 +1314,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 166,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "NX-Q-G06",
     "product_code": "NX-Q-G06-1004/SL",
     "hp_type": "ASHP",
@@ -1347,11 +1365,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 167,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "NX-Q-G06",
     "product_code": "NX-Q-G06-1104/SL",
     "hp_type": "ASHP",
@@ -1397,11 +1416,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 168,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "NX-Q-G06",
     "product_code": "NX-Q-G06-1204/SL",
     "hp_type": "ASHP",
@@ -1447,11 +1467,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 169,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "QAHV",
     "product_code": "QAHV-N560YA-HPB",
     "hp_type": "ASHP",
@@ -1497,11 +1518,12 @@
     "price_min": 25260.0,
     "price_max": 25260.0,
     "price_check_date": "2026-07-18 00:00:00",
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 170,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "NX2-W-G06-H",
     "product_code": "NX2-W-G06-H-0042",
     "hp_type": "WSHP",
@@ -1547,11 +1569,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 171,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "NX2-W-G06-H",
     "product_code": "NX2-W-G06-H-0052",
     "hp_type": "WSHP",
@@ -1597,11 +1620,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 172,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "NX2-W-G06-H",
     "product_code": "NX2-W-G06-H-0062",
     "hp_type": "WSHP",
@@ -1647,11 +1671,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 173,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "NX2-W-G06-H",
     "product_code": "NX2-W-G06-H-0072",
     "hp_type": "WSHP",
@@ -1697,11 +1722,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 174,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "NX2-W-G06-H",
     "product_code": "NX2-W-G06-H-0082",
     "hp_type": "WSHP",
@@ -1747,11 +1773,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 175,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "NX2-W-G06-H",
     "product_code": "NX2-W-G06-H-0092",
     "hp_type": "WSHP",
@@ -1797,11 +1824,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 176,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "NX2-W-G06-H",
     "product_code": "NX2-W-G06-H-0112",
     "hp_type": "WSHP",
@@ -1847,11 +1875,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 177,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "NX2-W-G06-H",
     "product_code": "NX2-W-G06-H-0122",
     "hp_type": "WSHP",
@@ -1897,11 +1926,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 178,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "NX2-W-G06-H",
     "product_code": "NX2-W-G06-H-0142",
     "hp_type": "WSHP",
@@ -1947,11 +1977,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 179,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "NX2-W-G06-H",
     "product_code": "NX2-W-G06-H-0162",
     "hp_type": "WSHP",
@@ -1997,11 +2028,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 180,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "NX2-W-G06-H",
     "product_code": "NX2-W-G06-H-0182",
     "hp_type": "WSHP",
@@ -2047,11 +2079,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 181,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "NX2-W-G06-H",
     "product_code": "NX2-W-G06-H-0202",
     "hp_type": "WSHP",
@@ -2097,11 +2130,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 182,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "NX2-W-G06-H",
     "product_code": "NX2-W-G06-H-0222",
     "hp_type": "WSHP",
@@ -2147,11 +2181,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 183,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "NX2-W-G06-H",
     "product_code": "NX2-W-G06-H-0242",
     "hp_type": "WSHP",
@@ -2197,11 +2232,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 184,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "TX2-W-G04/H",
     "product_code": "TX2-W-G04/H-0251",
     "hp_type": "WSHP",
@@ -2247,11 +2283,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 185,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "TX2-W-G04/H",
     "product_code": "TX2-W-G04/H-0351",
     "hp_type": "WSHP",
@@ -2297,11 +2334,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 186,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "TX2-W-G04/H",
     "product_code": "TX2-W-G04/H-0551",
     "hp_type": "WSHP",
@@ -2347,11 +2385,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 187,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "TX2-W-G04/H",
     "product_code": "TX2-W-G04/H-0602",
     "hp_type": "WSHP",
@@ -2397,11 +2436,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 188,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "TX2-W-G04/H",
     "product_code": "TX2-W-G04/H-0702",
     "hp_type": "WSHP",
@@ -2447,11 +2487,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 189,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "TX2-W-G04/H",
     "product_code": "TX2-W-G04/H-0872",
     "hp_type": "WSHP",
@@ -2497,11 +2538,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 190,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "TX2-W-G04/H",
     "product_code": "TX2-W-G04/H-1022",
     "hp_type": "WSHP",
@@ -2547,11 +2589,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 191,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "TX2-W-G04/H",
     "product_code": "TX2-W-G04/H-1203",
     "hp_type": "WSHP",
@@ -2597,11 +2640,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 192,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "TX2-W-G04/H",
     "product_code": "TX2-W-G04/H-1314",
     "hp_type": "WSHP",
@@ -2647,11 +2691,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 193,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "TX2-W-G04/H",
     "product_code": "TX2-W-G04/H-1363",
     "hp_type": "WSHP",
@@ -2697,11 +2742,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 194,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "TX2-W-G04/H",
     "product_code": "TX2-W-G04/H-1404",
     "hp_type": "WSHP",
@@ -2747,11 +2793,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 195,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "TX2-W-G04/H",
     "product_code": "TX2-W-G04/H-1553",
     "hp_type": "WSHP",
@@ -2797,11 +2844,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 196,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "TX2-W-G04/H",
     "product_code": "TX2-W-G04/H-1584",
     "hp_type": "WSHP",
@@ -2847,11 +2895,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 197,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "TX2-W-G04/H",
     "product_code": "TX2-W-G04/H-1914",
     "hp_type": "WSHP",
@@ -2897,11 +2946,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 198,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "TX2-W-G04/H",
     "product_code": "TX2-W-G04/H-2064",
     "hp_type": "WSHP",
@@ -2947,11 +2997,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 199,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "Ecodan R32 Monobloc",
     "product_code": "PUZ-WM60VAA-BS",
     "hp_type": "ASHP",
@@ -3001,11 +3052,12 @@
     "price_max": 2578.8,
     "price_check_date": "28/08/2026",
     "heatpumpmonitor_url": "https://heatpumpmonitor.org/heatpump/view?id=23",
-    "price_source": "UK retailer survey (26 retailers)"
+    "price_source": "UK retailer survey (26 retailers)",
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 200,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "Ecodan R32 Monobloc",
     "product_code": "PUZ-HWM140VHA-BS",
     "hp_type": "ASHP",
@@ -3055,11 +3107,12 @@
     "price_max": 4458.33,
     "price_check_date": "28/08/2026",
     "heatpumpmonitor_url": "https://heatpumpmonitor.org/heatpump/view?id=69",
-    "price_source": "UK retailer survey (26 retailers)"
+    "price_source": "UK retailer survey (26 retailers)",
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 201,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "Ecodan CAHV",
     "product_code": "CAHV-R450YA-HPB",
     "hp_type": "ASHP",
@@ -3107,11 +3160,12 @@
     "mcs_cert": "037-0113-23",
     "price_min": 21278.0,
     "price_max": 21278.0,
-    "price_check_date": "2026-07-18 00:00:00"
+    "price_check_date": "2026-07-18 00:00:00",
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 202,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "Ecodan CAHV",
     "product_code": "CAHV-Z450YA-HPB",
     "hp_type": "ASHP",
@@ -3157,11 +3211,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 203,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "Hydrodan",
     "product_code": "EHWT17D-MHEDW",
     "hp_type": "WSHP",
@@ -3208,11 +3263,12 @@
     "price_max": 3583.33,
     "price_check_date": "28/08/2026",
     "mcs_listed": false,
-    "price_source": "UK retailer survey (26 retailers)"
+    "price_source": "UK retailer survey (26 retailers)",
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 204,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "EW-HT",
     "product_code": "EW-HT-0152",
     "hp_type": "WSHP",
@@ -3258,11 +3314,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 205,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "EW-HT-G05",
     "product_code": "EW-HT-G05-0182",
     "hp_type": "WSHP",
@@ -3308,11 +3365,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 208,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "EAHV e-Series",
     "product_code": "EAHV-M1500YCL-N",
     "hp_type": "ASHP",
@@ -3358,11 +3416,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 209,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "EAHV e-Series",
     "product_code": "EAHV-M1800YCL-N",
     "hp_type": "ASHP",
@@ -3408,11 +3467,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 210,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "EW-HT",
     "product_code": "EW-HT-0182",
     "hp_type": "WSHP",
@@ -3458,11 +3518,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 211,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "EW-HT",
     "product_code": "EW-HT-0202",
     "hp_type": "WSHP",
@@ -3508,11 +3569,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 212,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "EW-HT",
     "product_code": "EW-HT-0262",
     "hp_type": "WSHP",
@@ -3558,11 +3620,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 213,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "EW-HT",
     "product_code": "EW-HT-0302",
     "hp_type": "WSHP",
@@ -3608,11 +3671,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 214,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "EW-HT",
     "product_code": "EW-HT-0412",
     "hp_type": "WSHP",
@@ -3658,11 +3722,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 215,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "EW-HT",
     "product_code": "EW-HT-0512",
     "hp_type": "WSHP",
@@ -3708,11 +3773,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 216,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "EW-HT",
     "product_code": "EW-HT-0612",
     "hp_type": "WSHP",
@@ -3758,11 +3824,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 217,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "EW-HT-G05",
     "product_code": "EW-HT-G05-0202",
     "hp_type": "WSHP",
@@ -3808,11 +3875,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 218,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "EW-HT-G05",
     "product_code": "EW-HT-G05-0262",
     "hp_type": "WSHP",
@@ -3858,11 +3926,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 219,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "EW-HT-G05",
     "product_code": "EW-HT-G05-0302",
     "hp_type": "WSHP",
@@ -3908,11 +3977,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 220,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "i-FX-N-G05",
     "product_code": "i-FX-N-G05-0472/A",
     "hp_type": "ASHP",
@@ -3958,11 +4028,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 221,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "i-FX-N-G05",
     "product_code": "i-FX-N-G05-0512/A",
     "hp_type": "ASHP",
@@ -4008,11 +4079,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 222,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "i-FX-N-G05",
     "product_code": "i-FX-N-G05-0572/A",
     "hp_type": "ASHP",
@@ -4058,11 +4130,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 223,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "i-FX-N-G05",
     "product_code": "i-FX-N-G05-0602/A",
     "hp_type": "ASHP",
@@ -4108,11 +4181,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 224,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "i-FX-N-G05",
     "product_code": "i-FX-N-G05-0652/A",
     "hp_type": "ASHP",
@@ -4158,11 +4232,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 225,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "i-FX-N-G05",
     "product_code": "i-FX-N-G05-0772/A",
     "hp_type": "ASHP",
@@ -4208,11 +4283,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 226,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "i-FX-N-G05",
     "product_code": "i-FX-N-G05-0902/A",
     "hp_type": "ASHP",
@@ -4258,11 +4334,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 227,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "i-FX-N-G05",
     "product_code": "i-FX-N-G05-1002/A",
     "hp_type": "ASHP",
@@ -4308,11 +4385,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 228,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "i-FX-N-G05",
     "product_code": "i-FX-N-G05-1152/A",
     "hp_type": "ASHP",
@@ -4358,11 +4436,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 229,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "i-FX-N-G05",
     "product_code": "i-FX-N-G05-0472/SL-A",
     "hp_type": "ASHP",
@@ -4408,11 +4487,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 230,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "i-FX-N-G05",
     "product_code": "i-FX-N-G05-0512/SL-A",
     "hp_type": "ASHP",
@@ -4458,11 +4538,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 231,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "i-FX-N-G05",
     "product_code": "i-FX-N-G05-0572/SL-A",
     "hp_type": "ASHP",
@@ -4508,11 +4589,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 232,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "i-FX-N-G05",
     "product_code": "i-FX-N-G05-0602/SL-A",
     "hp_type": "ASHP",
@@ -4558,11 +4640,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 233,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "i-FX-N-G05",
     "product_code": "i-FX-N-G05-0652/SL-A",
     "hp_type": "ASHP",
@@ -4608,11 +4691,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 234,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "i-FX-N-G05",
     "product_code": "i-FX-N-G05-0772/SL-A",
     "hp_type": "ASHP",
@@ -4658,11 +4742,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 235,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "i-FX-N-G05",
     "product_code": "i-FX-N-G05-0902/SL-A",
     "hp_type": "ASHP",
@@ -4708,11 +4793,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 236,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "i-FX-N-G05",
     "product_code": "i-FX-N-G05-1002/SL-A",
     "hp_type": "ASHP",
@@ -4758,11 +4844,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 237,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "i-FX-N-G05",
     "product_code": "i-FX-N-G05-1152/SL-A",
     "hp_type": "ASHP",
@@ -4808,11 +4895,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 238,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "i-FX-Q2-G05",
     "product_code": "i-FX-Q2-G05-0502/CA",
     "hp_type": "ASHP",
@@ -4858,11 +4946,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 239,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "i-FX-Q2-G05",
     "product_code": "i-FX-Q2-G05-0532/CA",
     "hp_type": "ASHP",
@@ -4908,11 +4997,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 240,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "i-FX-Q2-G05",
     "product_code": "i-FX-Q2-G05-0602/CA",
     "hp_type": "ASHP",
@@ -4958,11 +5048,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 241,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "i-FX-Q2-G05",
     "product_code": "i-FX-Q2-G05-0652/CA",
     "hp_type": "ASHP",
@@ -5008,11 +5099,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 242,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "i-FX-Q2-G05",
     "product_code": "i-FX-Q2-G05-0702/CA",
     "hp_type": "ASHP",
@@ -5058,11 +5150,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 243,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "i-FX-Q2-G05",
     "product_code": "i-FX-Q2-G05-0802/CA",
     "hp_type": "ASHP",
@@ -5108,11 +5201,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 244,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "i-FX-Q2-G05",
     "product_code": "i-FX-Q2-G05-0902/CA",
     "hp_type": "ASHP",
@@ -5158,11 +5252,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 245,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "i-FX-Q2-G05",
     "product_code": "i-FX-Q2-G05-1002/CA",
     "hp_type": "ASHP",
@@ -5208,11 +5303,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 246,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "i-FX-Q2-G05",
     "product_code": "i-FX-Q2-G05-1102/CA",
     "hp_type": "ASHP",
@@ -5258,11 +5354,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 247,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "i-FX-Q2-G05",
     "product_code": "i-FX-Q2-G05-0502/SL-CA",
     "hp_type": "ASHP",
@@ -5308,11 +5405,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 248,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "i-FX-Q2-G05",
     "product_code": "i-FX-Q2-G05-0532/SL-CA",
     "hp_type": "ASHP",
@@ -5358,11 +5456,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 249,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "i-FX-Q2-G05",
     "product_code": "i-FX-Q2-G05-0602/SL-CA",
     "hp_type": "ASHP",
@@ -5408,11 +5507,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 250,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "i-FX-Q2-G05",
     "product_code": "i-FX-Q2-G05-0652/SL-CA",
     "hp_type": "ASHP",
@@ -5458,11 +5558,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 251,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "i-FX-Q2-G05",
     "product_code": "i-FX-Q2-G05-0702/SL-CA",
     "hp_type": "ASHP",
@@ -5508,11 +5609,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 252,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "i-FX-Q2-G05",
     "product_code": "i-FX-Q2-G05-0802/SL-CA",
     "hp_type": "ASHP",
@@ -5558,11 +5660,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 253,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "i-FX-Q2-G05",
     "product_code": "i-FX-Q2-G05-0902/SL-CA",
     "hp_type": "ASHP",
@@ -5608,11 +5711,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 254,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "i-FX-Q2-G05",
     "product_code": "i-FX-Q2-G05-1002/SL-CA",
     "hp_type": "ASHP",
@@ -5658,11 +5762,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 255,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "i-FX-Q2-G05",
     "product_code": "i-FX-Q2-G05-1102/SL-CA",
     "hp_type": "ASHP",
@@ -5708,11 +5813,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 256,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "i-FX-Q2-G05",
     "product_code": "i-FX-Q2-G05-0502/XL-CA",
     "hp_type": "ASHP",
@@ -5758,11 +5864,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 257,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "i-FX-Q2-G05",
     "product_code": "i-FX-Q2-G05-0532/XL-CA",
     "hp_type": "ASHP",
@@ -5808,11 +5915,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 258,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "i-FX-Q2-G05",
     "product_code": "i-FX-Q2-G05-0602/XL-CA",
     "hp_type": "ASHP",
@@ -5858,11 +5966,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 259,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "i-FX-Q2-G05",
     "product_code": "i-FX-Q2-G05-0652/XL-CA",
     "hp_type": "ASHP",
@@ -5908,11 +6017,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 260,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "i-FX-Q2-G05",
     "product_code": "i-FX-Q2-G05-0702/XL-CA",
     "hp_type": "ASHP",
@@ -5958,11 +6068,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 261,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "i-FX-Q2-G05",
     "product_code": "i-FX-Q2-G05-0802/XL-CA",
     "hp_type": "ASHP",
@@ -6008,11 +6119,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 262,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "i-FX-Q2-G05",
     "product_code": "i-FX-Q2-G05-0902/XL-CA",
     "hp_type": "ASHP",
@@ -6058,11 +6170,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 263,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "i-FX-Q2-G05",
     "product_code": "i-FX-Q2-G05-1002/XL-CA",
     "hp_type": "ASHP",
@@ -6108,7 +6221,8 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 278,
@@ -218749,7 +218863,7 @@
   },
   {
     "id": 4595,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "Ecodan Monobloc (R410A)",
     "product_code": "PUHZ-W85VAA",
     "hp_type": "ASHP",
@@ -218800,11 +218914,12 @@
     "aliases": [
       "PUHZ-W85VAA-BS"
     ],
-    "heatpumpmonitor_url": "https://heatpumpmonitor.org/heatpump/view?id=20"
+    "heatpumpmonitor_url": "https://heatpumpmonitor.org/heatpump/view?id=20",
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 4596,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "Ecodan Monobloc (R410A)",
     "product_code": "PUHZ-W85YAA",
     "hp_type": "ASHP",
@@ -218855,11 +218970,12 @@
     "aliases": [
       "PUHZ-W85YAA-BS"
     ],
-    "heatpumpmonitor_url": "https://heatpumpmonitor.org/heatpump/view?id=20"
+    "heatpumpmonitor_url": "https://heatpumpmonitor.org/heatpump/view?id=20",
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 4597,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "Ecodan Monobloc (R410A)",
     "product_code": "PUHZ-W112VAA",
     "hp_type": "ASHP",
@@ -218910,11 +219026,12 @@
     "aliases": [
       "PUHZ-W112VAA-BS"
     ],
-    "heatpumpmonitor_url": "https://heatpumpmonitor.org/heatpump/view?id=21"
+    "heatpumpmonitor_url": "https://heatpumpmonitor.org/heatpump/view?id=21",
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 4598,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "Ecodan Monobloc (R410A)",
     "product_code": "PUHZ-W112YAA",
     "hp_type": "ASHP",
@@ -218965,11 +219082,12 @@
     "aliases": [
       "PUHZ-W112YAA-BS"
     ],
-    "heatpumpmonitor_url": "https://heatpumpmonitor.org/heatpump/view?id=21"
+    "heatpumpmonitor_url": "https://heatpumpmonitor.org/heatpump/view?id=21",
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 4599,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "Ecodan R32 Monobloc",
     "product_code": "PUZ-WM85VAA",
     "hp_type": "ASHP",
@@ -219020,7 +219138,8 @@
     "aliases": [
       "PUZ-WM85VAA-BS"
     ],
-    "heatpumpmonitor_url": "https://heatpumpmonitor.org/heatpump/view?id=24"
+    "heatpumpmonitor_url": "https://heatpumpmonitor.org/heatpump/view?id=24",
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 4600,
@@ -219079,7 +219198,7 @@
   },
   {
     "id": 4601,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "Ecodan R32 Monobloc",
     "product_code": "PUZ-WM50VHA",
     "hp_type": "ASHP",
@@ -219130,11 +219249,12 @@
     "aliases": [
       "PUZ-WM50VHA-BS"
     ],
-    "heatpumpmonitor_url": "https://heatpumpmonitor.org/heatpump/view?id=22"
+    "heatpumpmonitor_url": "https://heatpumpmonitor.org/heatpump/view?id=22",
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 4602,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "Ecodan R32 Monobloc",
     "product_code": "PUZ-WM112VAA",
     "hp_type": "ASHP",
@@ -219185,11 +219305,12 @@
     "aliases": [
       "PUZ-WM112VAA-BS"
     ],
-    "heatpumpmonitor_url": "https://heatpumpmonitor.org/heatpump/view?id=25"
+    "heatpumpmonitor_url": "https://heatpumpmonitor.org/heatpump/view?id=25",
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 4603,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "Ecodan R32 Monobloc",
     "product_code": "PUZ-WM112YAA",
     "hp_type": "ASHP",
@@ -219240,11 +219361,12 @@
     "aliases": [
       "PUZ-WM112YAA-BS"
     ],
-    "heatpumpmonitor_url": "https://heatpumpmonitor.org/heatpump/view?id=25"
+    "heatpumpmonitor_url": "https://heatpumpmonitor.org/heatpump/view?id=25",
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 4604,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "Ecodan R32 Monobloc",
     "product_code": "PUZ-HWM140YHA",
     "hp_type": "ASHP",
@@ -219295,11 +219417,12 @@
     "aliases": [
       "PUZ-HWM140YHA-BS"
     ],
-    "heatpumpmonitor_url": "https://heatpumpmonitor.org/heatpump/view?id=69"
+    "heatpumpmonitor_url": "https://heatpumpmonitor.org/heatpump/view?id=69",
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 4605,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "Ecodan R290 Monobloc",
     "product_code": "PUZ-WZ50VAA",
     "hp_type": "ASHP",
@@ -219351,11 +219474,12 @@
       "PUZ-WZ50VAA-BS",
       "PUZ-WZ50VAA(-BS)"
     ],
-    "heatpumpmonitor_url": "https://heatpumpmonitor.org/heatpump/view?id=26"
+    "heatpumpmonitor_url": "https://heatpumpmonitor.org/heatpump/view?id=26",
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 4606,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "Ecodan R290 Monobloc",
     "product_code": "PUZ-WZ60VAA",
     "hp_type": "ASHP",
@@ -219407,11 +219531,12 @@
       "PUZ-WZ60VAA-BS",
       "PUZ-WZ60VAA(-BS)"
     ],
-    "heatpumpmonitor_url": "https://heatpumpmonitor.org/heatpump/view?id=27"
+    "heatpumpmonitor_url": "https://heatpumpmonitor.org/heatpump/view?id=27",
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 4607,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "Ecodan R290 Monobloc",
     "product_code": "PUZ-WZ80VAA",
     "hp_type": "ASHP",
@@ -219463,11 +219588,12 @@
       "PUZ-WZ80VAA-BS",
       "PUZ-WZ80VAA(-BS)"
     ],
-    "heatpumpmonitor_url": "https://heatpumpmonitor.org/heatpump/view?id=75"
+    "heatpumpmonitor_url": "https://heatpumpmonitor.org/heatpump/view?id=75",
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 4608,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "Ecodan R290 Monobloc",
     "product_code": "PUZ-WZ85VAA",
     "hp_type": "ASHP",
@@ -219519,11 +219645,12 @@
       "PUZ-WZ85VAA-BS",
       "PUZ-WZ85VAA(-BS)"
     ],
-    "heatpumpmonitor_url": "https://heatpumpmonitor.org/heatpump/view?id=28"
+    "heatpumpmonitor_url": "https://heatpumpmonitor.org/heatpump/view?id=28",
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 4609,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "Ecodan R290 Monobloc",
     "product_code": "PUZ-WZ85YAA",
     "hp_type": "ASHP",
@@ -219575,11 +219702,12 @@
       "PUZ-WZ85YAA-BS",
       "PUZ-WZ85YAA(-BS)"
     ],
-    "heatpumpmonitor_url": "https://heatpumpmonitor.org/heatpump/view?id=28"
+    "heatpumpmonitor_url": "https://heatpumpmonitor.org/heatpump/view?id=28",
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 4610,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "Ecodan R290 Monobloc",
     "product_code": "PUZ-WZ100VAA",
     "hp_type": "ASHP",
@@ -219631,11 +219759,12 @@
       "PUZ-WZ100VAA-BS",
       "PUZ-WZ100VAA(-BS)"
     ],
-    "heatpumpmonitor_url": "https://heatpumpmonitor.org/heatpump/view?id=29"
+    "heatpumpmonitor_url": "https://heatpumpmonitor.org/heatpump/view?id=29",
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 4611,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "Ecodan R290 Monobloc",
     "product_code": "PUZ-WZ100YAA",
     "hp_type": "ASHP",
@@ -219687,11 +219816,12 @@
       "PUZ-WZ100YAA-BS",
       "PUZ-WZ100YAA(-BS)"
     ],
-    "heatpumpmonitor_url": "https://heatpumpmonitor.org/heatpump/view?id=29"
+    "heatpumpmonitor_url": "https://heatpumpmonitor.org/heatpump/view?id=29",
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 4612,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "Ecodan R290 Monobloc",
     "product_code": "PUZ-WZ120VAA",
     "hp_type": "ASHP",
@@ -219743,11 +219873,12 @@
       "PUZ-WZ120VAA-BS",
       "PUZ-WZ120VAA(-BS)"
     ],
-    "heatpumpmonitor_url": "https://heatpumpmonitor.org/heatpump/view?id=30"
+    "heatpumpmonitor_url": "https://heatpumpmonitor.org/heatpump/view?id=30",
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 4613,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "Ecodan R290 Monobloc",
     "product_code": "PUZ-WZ120YAA",
     "hp_type": "ASHP",
@@ -219799,7 +219930,8 @@
       "PUZ-WZ120YAA-BS",
       "PUZ-WZ120YAA(-BS)"
     ],
-    "heatpumpmonitor_url": "https://heatpumpmonitor.org/heatpump/view?id=30"
+    "heatpumpmonitor_url": "https://heatpumpmonitor.org/heatpump/view?id=30",
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 4614,
@@ -225280,7 +225412,7 @@
   },
   {
     "id": 4718,
-    "manufacturer": "Mitsubishi Heavy Industries",
+    "manufacturer": "Mitsubishi",
     "model": "Hydrolution EZY",
     "product_code": "FDCM60VNX-P",
     "hp_type": "ASHP",
@@ -225326,11 +225458,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Heavy Industries"
   },
   {
     "id": 4719,
-    "manufacturer": "Mitsubishi Heavy Industries",
+    "manufacturer": "Mitsubishi",
     "model": "Hydrolution EZY",
     "product_code": "FDCM71VNX-P",
     "hp_type": "ASHP",
@@ -225376,11 +225509,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Heavy Industries"
   },
   {
     "id": 4720,
-    "manufacturer": "Mitsubishi Heavy Industries",
+    "manufacturer": "Mitsubishi",
     "model": "Hydrolution EZY",
     "product_code": "FDCM100VNX-P",
     "hp_type": "ASHP",
@@ -225426,11 +225560,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Heavy Industries"
   },
   {
     "id": 4721,
-    "manufacturer": "Mitsubishi Heavy Industries",
+    "manufacturer": "Mitsubishi",
     "model": "Hydrolution EZY",
     "product_code": "FDCM100VSX-P",
     "hp_type": "ASHP",
@@ -225476,11 +225611,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Heavy Industries"
   },
   {
     "id": 4722,
-    "manufacturer": "Mitsubishi Heavy Industries",
+    "manufacturer": "Mitsubishi",
     "model": "Hydrolution EZY",
     "product_code": "FDCM140VNX-P",
     "hp_type": "ASHP",
@@ -225526,11 +225662,12 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Heavy Industries"
   },
   {
     "id": 4723,
-    "manufacturer": "Mitsubishi Heavy Industries",
+    "manufacturer": "Mitsubishi",
     "model": "Hydrolution EZY",
     "product_code": "FDCM140VSX-P",
     "hp_type": "ASHP",
@@ -225576,7 +225713,8 @@
     "price_min": null,
     "price_max": null,
     "price_check_date": null,
-    "mcs_listed": false
+    "mcs_listed": false,
+    "manufacturer_company": "Mitsubishi Heavy Industries"
   },
   {
     "id": 4724,
@@ -234305,7 +234443,7 @@
   },
   {
     "id": 5756,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "Ecodan R32 Monobloc",
     "product_code": "PUZ-WM85YAA",
     "hp_type": "ASHP",
@@ -234356,11 +234494,12 @@
     "aliases": [
       "PUZ-WM85YAA-BS"
     ],
-    "heatpumpmonitor_url": "https://heatpumpmonitor.org/heatpump/view?id=24"
+    "heatpumpmonitor_url": "https://heatpumpmonitor.org/heatpump/view?id=24",
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 5757,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "Ecodan R32 Monobloc",
     "product_code": "PUZ-WM85YAA-BS",
     "hp_type": "ASHP",
@@ -234411,7 +234550,8 @@
     "aliases": [
       "PUZ-WM85YAA"
     ],
-    "heatpumpmonitor_url": "https://heatpumpmonitor.org/heatpump/view?id=24"
+    "heatpumpmonitor_url": "https://heatpumpmonitor.org/heatpump/view?id=24",
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 5784,
@@ -238711,7 +238851,7 @@
   },
   {
     "id": 6220,
-    "manufacturer": "Mitsubishi Heavy Industries",
+    "manufacturer": "Mitsubishi",
     "model": "Q-ton",
     "product_code": "ESA30EH2-25",
     "hp_type": "ASHP",
@@ -238758,7 +238898,8 @@
     "price_max": null,
     "price_check_date": null,
     "mcs_listed": true,
-    "mcs_cert": "MCS HP0230/03"
+    "mcs_cert": "MCS HP0230/03",
+    "manufacturer_company": "Mitsubishi Heavy Industries"
   },
   {
     "id": 4814,
@@ -258819,7 +258960,7 @@
   },
   {
     "id": 6620,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "Ecodan R290 Monobloc SUZ-WZ",
     "product_code": "SUZ-WZ40VNA",
     "hp_type": "ASHP",
@@ -258868,11 +259009,12 @@
     "mcs_listed": false,
     "aliases": [
       "SUZWZ40VNA"
-    ]
+    ],
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 6621,
-    "manufacturer": "Mitsubishi Electric",
+    "manufacturer": "Mitsubishi",
     "model": "Ecodan R290 Monobloc SUZ-WZ",
     "product_code": "SUZ-WZ60VNA",
     "hp_type": "ASHP",
@@ -258921,7 +259063,8 @@
     "mcs_listed": false,
     "aliases": [
       "SUZWZ60VNA"
-    ]
+    ],
+    "manufacturer_company": "Mitsubishi Electric"
   },
   {
     "id": 6622,

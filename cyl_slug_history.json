@@ -1,0 +1,2506 @@
+{
+ "1": [
+  "adlar-fjord-120l-hot-water-heat-pump-cylinder"
+ ],
+ "2": [
+  "adlar-fjord-200l-hot-water-heat-pump-cylinder"
+ ],
+ "3": [
+  "adlar-fjord-300l-hot-water-heat-pump-cylinder"
+ ],
+ "4": [
+  "aira-indoor-unit-250l"
+ ],
+ "5": [
+  "aira-indoor-unit-100l"
+ ],
+ "6": [
+  "aira-buffer-tank-100l"
+ ],
+ "7": [
+  "aira-buffer-tank-40l"
+ ],
+ "8": [
+  "aira-slimline-hot-water-cylinder-150l"
+ ],
+ "9": [
+  "aira-hot-water-cylinder-200l"
+ ],
+ "10": [
+  "aira-hot-water-cylinder-250l"
+ ],
+ "11": [
+  "aira-hot-water-cylinder-300l"
+ ],
+ "12": [
+  "aira-indoor-unit-compact-hydrobox"
+ ],
+ "13": [
+  "airwell-wellea-dhw-tank-200l"
+ ],
+ "14": [
+  "airwell-wellea-dhw-tank-200s"
+ ],
+ "15": [
+  "airwell-wellea-dhw-tank-300l"
+ ],
+ "16": [
+  "airwell-wellea-dhw-tank-300s"
+ ],
+ "17": [
+  "airwell-wellea-dhw-tank-500l"
+ ],
+ "18": [
+  "airwell-wellea-dhw-tank-500s"
+ ],
+ "19": [
+  "airwell-split-indoor-unit"
+ ],
+ "20": [
+  "airwell-split-indoor-unit-aw-whpsa0810-n91"
+ ],
+ "21": [
+  "airwell-split-indoor-unit-aw-whpsa1216-n91"
+ ],
+ "22": [
+  "airwell-split-indoor-unit-aw-whpsa1216-n93"
+ ],
+ "23": [
+  "alpha-hydro-200l-pre-plumbed-cylinder"
+ ],
+ "24": [
+  "alpha-vertical-50l-buffer-tank"
+ ],
+ "25": [
+  "alpha-vertical-50l-buffer-tank-3-027539"
+ ],
+ "26": [
+  "alpha-vertical-75l-buffer-tank-kit-4-connection"
+ ],
+ "27": [
+  "alpha-innotec-wws-202"
+ ],
+ "28": [
+  "alpha-innotec-wws-303-1"
+ ],
+ "29": [
+  "alpha-innotec-wws-303-2"
+ ],
+ "30": [
+  "alpha-innotec-wws-405-2"
+ ],
+ "31": [
+  "alpha-innotec-wws-507-2"
+ ],
+ "32": [
+  "alpha-innotec-swws-404-2"
+ ],
+ "33": [
+  "alpha-innotec-swws-506-2"
+ ],
+ "34": [
+  "alpha-innotec-swws-806"
+ ],
+ "35": [
+  "alpha-innotec-swws-1008"
+ ],
+ "36": [
+  "alpha-innotec-tpsk-200-2"
+ ],
+ "37": [
+  "alpha-innotec-tpsk-470"
+ ],
+ "38": [
+  "alpha-innotec-tpsk-500"
+ ],
+ "39": [
+  "alpha-innotec-tpsk-1000"
+ ],
+ "40": [
+  "alpha-innotec-tpsk-1500"
+ ],
+ "41": [
+  "alpha-innotec-tps-200"
+ ],
+ "42": [
+  "alpha-innotec-tps-500-1"
+ ],
+ "43": [
+  "alpha-innotec-tps-750"
+ ],
+ "44": [
+  "alpha-innotec-tps-1000"
+ ],
+ "45": [
+  "alpha-innotec-tps-1500"
+ ],
+ "46": [
+  "alpha-innotec-wtpsk-101"
+ ],
+ "47": [
+  "alpha-innotec-wps-61"
+ ],
+ "48": [
+  "alpha-innotec-mfs-600-s"
+ ],
+ "49": [
+  "alpha-innotec-mfs-830s"
+ ],
+ "50": [
+  "alpha-innotec-mfs-1000-s"
+ ],
+ "51": [
+  "alpha-innotec-wwtps-500"
+ ],
+ "52": [
+  "amitime-ecostar-pro-m-aio-indoor-tower-integrated-dhw"
+ ],
+ "53": [
+  "amitime-ecostar-heatstar-m-aio-indoor-tower-integrated-dhw"
+ ],
+ "54": [
+  "amitime-heatstar-s-aio-split-indoor-tower-integrated-dhw"
+ ],
+ "55": [
+  "amitime-ecostar-pro-m-hb-hydro-box"
+ ],
+ "56": [
+  "ares-renewables-power-apc120s"
+ ],
+ "57": [
+  "ares-renewables-power-apc150s"
+ ],
+ "58": [
+  "ares-renewables-power-apc180s"
+ ],
+ "59": [
+  "ares-renewables-power-apc210s"
+ ],
+ "60": [
+  "ares-renewables-power-apc250s"
+ ],
+ "61": [
+  "ares-renewables-power-apc300s"
+ ],
+ "62": [
+  "ares-renewables-power-apc150ppst"
+ ],
+ "63": [
+  "ares-renewables-power-apc180ppst"
+ ],
+ "64": [
+  "ares-renewables-power-apc210ppst"
+ ],
+ "65": [
+  "ares-renewables-power-apc220ppst"
+ ],
+ "66": [
+  "ares-renewables-power-apc300ppst"
+ ],
+ "67": [
+  "ares-renewables-s5iu06sv3-hydro-box"
+ ],
+ "68": [
+  "ares-renewables-s5iu10sv3-hydro-box"
+ ],
+ "69": [
+  "ariston-nimbus-compact-m-net-r32-integrated-cylinder-180l"
+ ],
+ "70": [
+  "ariston-nimbus-5-150l-indoor-unit"
+ ],
+ "71": [
+  "ariston-nimbus-5-180l-indoor-unit"
+ ],
+ "72": [
+  "ariston-nimbus-5-210l-indoor-unit"
+ ],
+ "73": [
+  "ariston-dhw-tank-for-nimbus-plus-m"
+ ],
+ "74": [
+  "as-thermal-all-in-one-indoor-unit-190l"
+ ],
+ "75": [
+  "as-thermal-all-in-one-indoor-unit-240l"
+ ],
+ "76": [
+  "as-thermal-ahb-10r1-indoor-unit"
+ ],
+ "77": [
+  "as-thermal-ahb-16r1-indoor-unit"
+ ],
+ "78": [
+  "atlantic-alfea-extensa-duo-integrated-dhw-tank-190l"
+ ],
+ "79": [
+  "atlantic-loria-duo-integrated-dhw-tank-190l"
+ ],
+ "80": [
+  "atlantic-ixtra-m-heating-and-shw"
+ ],
+ "81": [
+  "atlantic-ixtra-m-heating-only"
+ ],
+ "82": [
+  "atlantic-ixtra-m-heating-only-buffer"
+ ],
+ "83": [
+  "atlantic-extensa-excellia-hydraulic-module"
+ ],
+ "84": [
+  "axen-indoor-hydro-tower"
+ ],
+ "85": [
+  "axen-indoor-control-box"
+ ],
+ "86": [
+  "baxi-assure-ashp-cylinder-210l-7837415"
+ ],
+ "87": [
+  "baxi-assure-ashp-cylinder-250l-7837492"
+ ],
+ "88": [
+  "baxi-assure-ashp-cylinder-300l-7837563"
+ ],
+ "89": [
+  "baxi-ashp-pre-plumbed-cylinder-210l"
+ ],
+ "90": [
+  "baxi-ashp-pre-plumbed-cylinder-250l"
+ ],
+ "91": [
+  "baxi-ashp-pre-plumbed-cylinder-300l"
+ ],
+ "92": [
+  "baxi-ashp-pre-plumbed-cylinder-170l"
+ ],
+ "93": [
+  "baxi-assure-heat-pump-cylinder-210l"
+ ],
+ "94": [
+  "baxi-assure-heat-pump-cylinder-250l"
+ ],
+ "95": [
+  "baxi-assure-heat-pump-cylinder-300l"
+ ],
+ "96": [
+  "bosch-50l-buffer-tank"
+ ],
+ "97": [
+  "bosch-greenstorage-wb-range-heat-pump-150"
+ ],
+ "98": [
+  "bosch-greenstorage-wb-range-heat-pump-180"
+ ],
+ "99": [
+  "bosch-greenstorage-wb-range-heat-pump-210"
+ ],
+ "100": [
+  "bosch-greenstorage-wb-range-heat-pump-250"
+ ],
+ "101": [
+  "bosch-greenstorage-wb-range-heat-pump-300"
+ ],
+ "102": [
+  "bosch-compress-5800i-aw-pre-plumbed-cylinder-180l-slimline"
+ ],
+ "103": [
+  "bosch-compress-5800i-aw-pre-plumbed-cylinder-210l"
+ ],
+ "104": [
+  "bosch-compress-5800i-aw-pre-plumbed-cylinder-250l"
+ ],
+ "105": [
+  "carrier-pre-plumbed-dhw-cylinder-150l-with-50l-heating-buffer"
+ ],
+ "106": [
+  "carrier-pre-plumbed-dhw-cylinder-170l-with-50l-heating-buffer"
+ ],
+ "107": [
+  "carrier-pre-plumbed-dhw-cylinder-200l-with-50l-heating-buffer"
+ ],
+ "108": [
+  "carrier-pre-plumbed-dhw-cylinder-225l-with-50l-heating-buffer"
+ ],
+ "109": [
+  "carrier-pre-plumbed-dhw-cylinder-250l-with-60l-heating-buffer"
+ ],
+ "110": [
+  "carrier-pre-plumbed-dhw-cylinder-300l-with-60l-heating-buffer"
+ ],
+ "111": [
+  "carrier-heat-pump-cylinder-120l"
+ ],
+ "112": [
+  "carrier-heat-pump-cylinder-150l"
+ ],
+ "113": [
+  "carrier-heat-pump-cylinder-180l"
+ ],
+ "114": [
+  "carrier-heat-pump-cylinder-200l"
+ ],
+ "115": [
+  "carrier-heat-pump-cylinder-250l"
+ ],
+ "116": [
+  "carrier-heat-pump-cylinder-300l"
+ ],
+ "117": [
+  "carrier-heat-pump-cylinder-400l"
+ ],
+ "118": [
+  "carrier-heat-pump-cylinder-500l"
+ ],
+ "119": [
+  "carrier-heat-pump-cylinder-600l"
+ ],
+ "120": [
+  "carrier-heat-pump-cylinder-slimline-150l"
+ ],
+ "121": [
+  "carrier-heat-pump-cylinder-slimline-170l"
+ ],
+ "122": [
+  "carrier-heat-pump-cylinder-slimline-200l"
+ ],
+ "123": [
+  "carrier-heat-pump-cylinder-150l-pre-plumbed"
+ ],
+ "124": [
+  "carrier-heat-pump-cylinder-180l-pre-plumbed"
+ ],
+ "125": [
+  "carrier-heat-pump-cylinder-200l-pre-plumbed"
+ ],
+ "126": [
+  "carrier-heat-pump-cylinder-250l-pre-plumbed"
+ ],
+ "127": [
+  "carrier-heat-pump-cylinder-300l-pre-plumbed"
+ ],
+ "128": [
+  "carrier-heat-pump-cylinder-slimline-150l-pre-plumbed"
+ ],
+ "129": [
+  "carrier-heat-pump-cylinder-slimline-170l-pre-plumbed"
+ ],
+ "130": [
+  "carrier-heat-pump-cylinder-slimline-200l-pre-plumbed"
+ ],
+ "131": [
+  "clivet-acs200x-200l-dhw-tank"
+ ],
+ "132": [
+  "clivet-acs300x-300l-dhw-tank"
+ ],
+ "133": [
+  "clivet-acs500x-500l-dhw-tank"
+ ],
+ "134": [
+  "clivet-tanksx-50l-inertial-tank"
+ ],
+ "135": [
+  "clivet-tankmx-75l-inertial-tank"
+ ],
+ "136": [
+  "clivet-tanklx-100l-inertial-tank"
+ ],
+ "137": [
+  "clivet-aci40x-40l-inertial-tank"
+ ],
+ "138": [
+  "cool-energy-ce-inox200dc-200l"
+ ],
+ "139": [
+  "cool-energy-ce-inox250dc-250l"
+ ],
+ "140": [
+  "cool-energy-ce-inox300dc-300l"
+ ],
+ "141": [
+  "cool-energy-ce-b60-60l-buffer-tank"
+ ],
+ "142": [
+  "cool-energy-ce-b120-120l-buffer-tank"
+ ],
+ "143": [
+  "ctc-ecozenith-i250-indoor-module"
+ ],
+ "144": [
+  "ctc-ecozenith-i250-indoor-module-i250-l"
+ ],
+ "145": [
+  "ctc-ecozenith-i350l"
+ ],
+ "146": [
+  "ctc-ecozenith-i350-h"
+ ],
+ "147": [
+  "ctc-ecozenith-i350l-1-x-230v"
+ ],
+ "148": [
+  "ctc-ecozenith-i350l-3-x-230v"
+ ],
+ "149": [
+  "ctc-ecozenith-i550-pro-3x400v"
+ ],
+ "150": [
+  "ctc-ecozenith-i550-pro-1x230v"
+ ],
+ "151": [
+  "ctc-ecozenith-i550-pro-3x230v"
+ ],
+ "152": [
+  "daikin-ekhwsu150d3v3-150l"
+ ],
+ "153": [
+  "daikin-ekhwsu180d3v3-180l"
+ ],
+ "154": [
+  "daikin-ekhwsu200d3v3-200l"
+ ],
+ "155": [
+  "daikin-ekhwsu250d3v3-250l"
+ ],
+ "156": [
+  "daikin-ekhwsu300d3v3-300l"
+ ],
+ "157": [
+  "daikin-150l-pre-plumbed-cylinder"
+ ],
+ "158": [
+  "daikin-180l-pre-plumbed-cylinder"
+ ],
+ "159": [
+  "daikin-210l-pre-plumbed-cylinder"
+ ],
+ "160": [
+  "daikin-250l-pre-plumbed-cylinder"
+ ],
+ "161": [
+  "daikin-300l-pre-plumbed-cylinder"
+ ],
+ "162": [
+  "daikin-150l-slimline-pre-plumbed-cylinder"
+ ],
+ "163": [
+  "daikin-180l-slimline-pre-plumbed-cylinder"
+ ],
+ "164": [
+  "daikin-ekhwp300pb-300l-thermal-store"
+ ],
+ "165": [
+  "daikin-ekhwp500pb-500l-thermal-store"
+ ],
+ "166": [
+  "daikin-10l-inline-buffer-vessel"
+ ],
+ "167": [
+  "daikin-20l-inline-buffer-vessel"
+ ],
+ "168": [
+  "daikin-altherma-3-integrated-tank-180l"
+ ],
+ "169": [
+  "daikin-altherma-3-integrated-tank-230l"
+ ],
+ "170": [
+  "daikin-ekhwp300b-300l-thermal-store"
+ ],
+ "171": [
+  "dimplex-system-s-integrated-cylinder-210l"
+ ],
+ "172": [
+  "dimplex-system-m-compact-plus-integrated-cylinder-180l"
+ ],
+ "173": [
+  "dimplex-system-m-adjacent-dhw-cylinder-220l"
+ ],
+ "174": [
+  "dimplex-system-m-adjacent-dhw-cylinder-355l"
+ ],
+ "175": [
+  "dimplex-hwk-hydraulic-tower-100l-buffer-277l-dhw"
+ ],
+ "176": [
+  "dimplex-lia-indoor-unit-buffer-25l"
+ ],
+ "177": [
+  "dimplex-lia-indoor-unit-buffer-30l"
+ ],
+ "178": [
+  "dimplex-edel-edl170-520rf-170l-hot-water-heat-pump"
+ ],
+ "179": [
+  "dimplex-edel-edl200uk-630rf-200l-hot-water-heat-pump"
+ ],
+ "180": [
+  "dimplex-edel-edl270uk-630rf-270l-hot-water-heat-pump"
+ ],
+ "181": [
+  "ecoforest-t-dw-100"
+ ],
+ "182": [
+  "ecoforest-t-dw-150"
+ ],
+ "183": [
+  "ecoforest-t-dw-200"
+ ],
+ "184": [
+  "ecoforest-t-dw-200-a"
+ ],
+ "185": [
+  "ecoforest-t-dw-200c"
+ ],
+ "186": [
+  "ecoforest-t-dw-300"
+ ],
+ "187": [
+  "ecoforest-t-dw-300-a"
+ ],
+ "188": [
+  "ecoforest-t-dw-300c"
+ ],
+ "189": [
+  "ecoforest-t-dw-400"
+ ],
+ "190": [
+  "ecoforest-t-dw-500"
+ ],
+ "191": [
+  "ecoforest-t-dw-500-a"
+ ],
+ "192": [
+  "ecoforest-t-dw-750"
+ ],
+ "193": [
+  "ecoforest-t-dw-1000"
+ ],
+ "194": [
+  "ecoforest-t-dw-2000"
+ ],
+ "195": [
+  "ecoforest-t-dw-s-200"
+ ],
+ "196": [
+  "ecoforest-t-dw-s-300"
+ ],
+ "197": [
+  "ecoforest-t-dw-s-500"
+ ],
+ "198": [
+  "ecoforest-t-dw-s-800"
+ ],
+ "199": [
+  "ecoforest-t-dw-s-1000"
+ ],
+ "200": [
+  "ecoforest-t-dw-s-1500"
+ ],
+ "201": [
+  "ecoforest-t-dw-s-2000"
+ ],
+ "202": [
+  "ecoforest-t-b-80"
+ ],
+ "203": [
+  "ecoforest-t-b-100"
+ ],
+ "204": [
+  "ecoforest-t-b-200"
+ ],
+ "205": [
+  "ecoforest-t-b-300"
+ ],
+ "206": [
+  "ecoforest-t-b-500"
+ ],
+ "207": [
+  "ecoforest-t-b-750"
+ ],
+ "208": [
+  "ecoforest-t-b-1000"
+ ],
+ "209": [
+  "ecoforest-t-b-1500"
+ ],
+ "210": [
+  "ecoforest-t-b-2000"
+ ],
+ "211": [
+  "ecoforest-t-b-inox-80"
+ ],
+ "212": [
+  "ecoforest-t-b-inox-100"
+ ],
+ "213": [
+  "ecoforest-t-b-inox-200"
+ ],
+ "214": [
+  "ecoforest-t-b-inox-300"
+ ],
+ "215": [
+  "ecoforest-t-b-inox-500"
+ ],
+ "216": [
+  "ecoforest-t-b-inox-750"
+ ],
+ "217": [
+  "ecoforest-t-b-inox-1000"
+ ],
+ "218": [
+  "ecoforest-t-b-inox-1500"
+ ],
+ "219": [
+  "ecoforest-t-b-inox-2000"
+ ],
+ "220": [
+  "elco-inox-maxi-ssb-500"
+ ],
+ "221": [
+  "elco-inox-maxi-ssb-800"
+ ],
+ "222": [
+  "elco-inox-maxi-ssb-1000"
+ ],
+ "223": [
+  "elco-inox-maxi-ssb-1300"
+ ],
+ "224": [
+  "elco-inox-maxi-ssb-1500"
+ ],
+ "225": [
+  "elco-inox-maxi-ssb-2000"
+ ],
+ "226": [
+  "elco-inox-maxi-ssb-2500"
+ ],
+ "227": [
+  "elco-inox-maxi-ssb-3000"
+ ],
+ "228": [
+  "elco-polywarm-pwb-500"
+ ],
+ "229": [
+  "elco-polywarm-pwb-800"
+ ],
+ "230": [
+  "elco-polywarm-pwb-1000"
+ ],
+ "231": [
+  "elco-polywarm-pwb-1500"
+ ],
+ "232": [
+  "elco-polywarm-pwb-2000"
+ ],
+ "233": [
+  "elco-polywarm-pwb-2500"
+ ],
+ "234": [
+  "elco-polywarm-pwb-3000"
+ ],
+ "235": [
+  "elco-vistron-g-sch-n-200"
+ ],
+ "236": [
+  "elco-vistron-g-sch-n-300"
+ ],
+ "237": [
+  "elco-vistron-g-sch-n-500"
+ ],
+ "238": [
+  "elco-vistron-g-sch-n-800"
+ ],
+ "239": [
+  "elco-vistron-g-sch-n-1000"
+ ],
+ "240": [
+  "elco-vistron-g-sch-n-1500"
+ ],
+ "241": [
+  "elco-vistron-g-sch-n-2000"
+ ],
+ "242": [
+  "elco-vistron-g-sch-n-2500"
+ ],
+ "243": [
+  "elco-vistron-g-sch-n-3000"
+ ],
+ "244": [
+  "elco-vistron-g-sch-n-4000"
+ ],
+ "245": [
+  "elco-vistron-g-sch-n-5000"
+ ],
+ "246": [
+  "es-heat-pumps-awst-r32-m-indoor-unit-dhw-tank-250l"
+ ],
+ "247": [
+  "es-heat-pumps-dhw-tank-100l"
+ ],
+ "248": [
+  "es-heat-pumps-dhw-tank-250l"
+ ],
+ "249": [
+  "es-heat-pumps-mhb-hydro-box"
+ ],
+ "250": [
+  "ferroli-omnia-st-3-2-built-in-dhw-tank-190l"
+ ],
+ "251": [
+  "ferroli-omnia-st-3-2-built-in-dhw-tank-240l"
+ ],
+ "252": [
+  "ferroli-omnia-st-3-2-built-in-dhw-tank-240l-16t"
+ ],
+ "253": [
+  "ferroli-omnia-sw-t-3-2-integrated-dhw-tank-100l"
+ ],
+ "254": [
+  "ferroli-omnia-ft-model-200-integrated-dhw-tank"
+ ],
+ "255": [
+  "ferroli-omnia-ft-model-250-integrated-dhw-tank"
+ ],
+ "256": [
+  "ferroli-omnia-ft-model-250-integrated-dhw-tank-model-250t"
+ ],
+ "257": [
+  "ferroli-omnia-s-3-2-indoor-hydraulic-module"
+ ],
+ "258": [
+  "firebird-envirocyl-quick-plumb-180l"
+ ],
+ "259": [
+  "firebird-envirocyl-quick-plumb-210l"
+ ],
+ "260": [
+  "firebird-envirocyl-quick-plumb-300l"
+ ],
+ "261": [
+  "firebird-ash180tnk-180l"
+ ],
+ "262": [
+  "firebird-ash210tnk-210l"
+ ],
+ "263": [
+  "firebird-ash250tnk-250l"
+ ],
+ "264": [
+  "firebird-ash300tnk-300l"
+ ],
+ "265": [
+  "firebird-ash400tnk-400l"
+ ],
+ "266": [
+  "firebird-ash180ppc-180l"
+ ],
+ "267": [
+  "firebird-ash210ppc-210l"
+ ],
+ "268": [
+  "firebird-ash250ppc-250l"
+ ],
+ "269": [
+  "firebird-ash300ppc-300l"
+ ],
+ "270": [
+  "firebird-ash180hps-180l"
+ ],
+ "271": [
+  "firebird-ash210hps-210l"
+ ],
+ "272": [
+  "firebird-ash250hps-250l"
+ ],
+ "273": [
+  "firebird-ash300hps-300l"
+ ],
+ "274": [
+  "firebird-ash210idu-210l"
+ ],
+ "275": [
+  "firebird-ash250idu-250l"
+ ],
+ "276": [
+  "fujitsu-wgy-indoor-unit-integrated-dhw-tank-190l"
+ ],
+ "277": [
+  "fujitsu-wsy-indoor-unit-buffer-tank-25l"
+ ],
+ "278": [
+  "fujitsu-wsy-indoor-unit-buffer-tank-25l-wsyk170dj9"
+ ],
+ "279": [
+  "fujitsu-wsy-indoor-unit-integrated-dhw-tank-190l"
+ ],
+ "280": [
+  "fujitsu-wsy-indoor-unit-integrated-dhw-tank-190l-wgyk170dj9"
+ ],
+ "281": [
+  "fujitsu-wgya050ml3-wgya080ml3-wgya100ml3-indoor-unit-integrated-dhw-tank-190l"
+ ],
+ "282": [
+  "fujitsu-wgeg140mq6-19-indoor-unit-integrated-dhw-tank-190l"
+ ],
+ "283": [
+  "fujitsu-wgek140mq9-19-indoor-unit-integrated-dhw-tank-190l"
+ ],
+ "284": [
+  "fujitsu-wgyg140dg6-indoor-unit-integrated-dhw-tank-190l"
+ ],
+ "285": [
+  "fujitsu-wgyk160dg9-indoor-unit-integrated-dhw-tank-190l"
+ ],
+ "286": [
+  "fujitsu-wgyg160dj6-indoor-unit-integrated-dhw-tank-190l"
+ ],
+ "287": [
+  "fujitsu-wgep100kr3-19-indoor-unit-integrated-dhw-tank"
+ ],
+ "288": [
+  "gledhill-stainlesslite-plus-heat-pump-pluhp150"
+ ],
+ "289": [
+  "gledhill-stainlesslite-plus-heat-pump-pluhp180"
+ ],
+ "290": [
+  "gledhill-stainlesslite-plus-heat-pump-pluhp210"
+ ],
+ "291": [
+  "gledhill-stainlesslite-plus-heat-pump-pluhp250"
+ ],
+ "292": [
+  "gledhill-stainlesslite-plus-heat-pump-pluhp300"
+ ],
+ "293": [
+  "gledhill-stainlesslite-plus-heat-pump-pluhp400"
+ ],
+ "294": [
+  "gledhill-stainlesslite-plus-slimline-heat-pump-pluhp150sl"
+ ],
+ "295": [
+  "gledhill-stainlesslite-plus-slimline-heat-pump-pluhp180sl"
+ ],
+ "296": [
+  "gledhill-stainlesslite-plus-slimline-heat-pump-pluhp210sl"
+ ],
+ "297": [
+  "gledhill-stainlesslite-plus-pre-plumbed-heat-pump-pluhp180bpp"
+ ],
+ "298": [
+  "gledhill-stainlesslite-plus-pre-plumbed-heat-pump-pluhp210bpp"
+ ],
+ "299": [
+  "gledhill-stainlesslite-plus-pre-plumbed-heat-pump-pluhp150bppsl"
+ ],
+ "300": [
+  "gledhill-stainlesslite-plus-pre-plumbed-heat-pump-pluhp180bppsl"
+ ],
+ "301": [
+  "gledhill-stainlesslite-plus-heat-pump-solar-pluhp180s"
+ ],
+ "302": [
+  "gledhill-stainlesslite-plus-heat-pump-solar-pluhp210s"
+ ],
+ "303": [
+  "gledhill-stainlesslite-plus-heat-pump-solar-pluhp250s"
+ ],
+ "304": [
+  "gledhill-stainlesslite-plus-heat-pump-solar-pluhp300s"
+ ],
+ "305": [
+  "gledhill-stainlesslite-plus-heat-pump-solar-pluhp400s"
+ ],
+ "306": [
+  "gledhill-stainlesslite-plus-heat-pump-duo-pluhp200duo"
+ ],
+ "307": [
+  "gledhill-stainlesslite-plus-heat-pump-duo-pluhp200duopp"
+ ],
+ "308": [
+  "gledhill-stainlesslite-plus-heat-pump-duo-pluhp300duo"
+ ],
+ "309": [
+  "gledhill-stainlesslite-plus-heat-pump-duo-pluhp300duopp"
+ ],
+ "310": [
+  "glow-worm-hydracyl-150l"
+ ],
+ "311": [
+  "glow-worm-hydracyl-175l"
+ ],
+ "312": [
+  "glow-worm-hydracyl-210l"
+ ],
+ "313": [
+  "glow-worm-hydracyl-250l"
+ ],
+ "314": [
+  "grant-qr2sc150"
+ ],
+ "315": [
+  "grant-qr2sc180"
+ ],
+ "316": [
+  "grant-qr2sc210"
+ ],
+ "317": [
+  "grant-qr2sc250"
+ ],
+ "318": [
+  "grant-qr2sc300"
+ ],
+ "319": [
+  "grant-qr2sc150sl"
+ ],
+ "320": [
+  "grant-qr2sc180sl"
+ ],
+ "321": [
+  "grant-qr2sc210sl"
+ ],
+ "322": [
+  "grant-qr2sc210pp"
+ ],
+ "323": [
+  "grant-qr2sc250pp"
+ ],
+ "324": [
+  "grant-qr2sc300pp"
+ ],
+ "325": [
+  "grant-qr2smart180pp"
+ ],
+ "326": [
+  "grant-qr2smart210pp"
+ ],
+ "327": [
+  "grant-qr2smart250pp"
+ ],
+ "328": [
+  "grant-qr2smart300pp"
+ ],
+ "329": [
+  "grant-qr2intsc210"
+ ],
+ "330": [
+  "grant-qrtc210"
+ ],
+ "331": [
+  "grant-qrtc250"
+ ],
+ "332": [
+  "grant-qrtc300"
+ ],
+ "333": [
+  "haier-hydro-all-in-one-160l-indoor-unit"
+ ],
+ "334": [
+  "haier-hydro-all-in-one-200l-indoor-unit"
+ ],
+ "335": [
+  "haier-hydro-all-in-one-240l-indoor-unit"
+ ],
+ "336": [
+  "haier-3s-tank-an100s2st1fa-100l"
+ ],
+ "337": [
+  "haier-3s-tank-an200s2st1fa-200l"
+ ],
+ "338": [
+  "hamworthy-tyneham-buffer-tank-500-0f"
+ ],
+ "339": [
+  "hamworthy-tyneham-buffer-tank-500-3f"
+ ],
+ "340": [
+  "hamworthy-tyneham-buffer-tank-900-2f"
+ ],
+ "341": [
+  "hamworthy-tyneham-buffer-tank-1500-2f"
+ ],
+ "342": [
+  "hamworthy-halstock-hs305uv"
+ ],
+ "343": [
+  "hamworthy-halstock-hs400uv"
+ ],
+ "344": [
+  "hamworthy-halstock-hs500uv2co"
+ ],
+ "345": [
+  "hamworthy-halstock-hs810uv2co"
+ ],
+ "346": [
+  "hamworthy-halstock-hs965uv2co"
+ ],
+ "347": [
+  "hamworthy-powerstock-ps200"
+ ],
+ "348": [
+  "hamworthy-powerstock-ps300"
+ ],
+ "349": [
+  "hamworthy-powerstock-ps400"
+ ],
+ "350": [
+  "hamworthy-powerstock-ps500"
+ ],
+ "351": [
+  "hamworthy-powerstock-ps750"
+ ],
+ "352": [
+  "hamworthy-powerstock-ps1000"
+ ],
+ "353": [
+  "heliotherm-etg500f"
+ ],
+ "354": [
+  "heliotherm-etg500-duo"
+ ],
+ "355": [
+  "heliotherm-etg800-duo"
+ ],
+ "356": [
+  "heliotherm-etg500-light-duo"
+ ],
+ "357": [
+  "heliotherm-buffer-zh-s1101n-123l"
+ ],
+ "358": [
+  "heliotherm-buffer-zh-s3101n-300l"
+ ],
+ "359": [
+  "heliotherm-buffer-zh-s5101n-476l"
+ ],
+ "360": [
+  "heliotherm-buffer-zh-s9101n-805l"
+ ],
+ "361": [
+  "heliotherm-buffer-zh-s15101n-1500l"
+ ],
+ "362": [
+  "heliotherm-buffer-zh-s20101n-2000l"
+ ],
+ "363": [
+  "heliotherm-comfort-compact-integrated-hygiene-dhw-storage-185l"
+ ],
+ "364": [
+  "hisa-hpt-150l"
+ ],
+ "365": [
+  "hisa-hpt-200l"
+ ],
+ "366": [
+  "hisa-hpt-300l"
+ ],
+ "367": [
+  "hisa-hptb-150-50l"
+ ],
+ "368": [
+  "hisa-hptb-200-50l"
+ ],
+ "369": [
+  "hitachi-dhwt-200s-3-0h2e"
+ ],
+ "370": [
+  "hitachi-dhwt-300s-3-0h2e"
+ ],
+ "371": [
+  "hitachi-airh2o-600s-combi-integrated-tank-220l"
+ ],
+ "372": [
+  "hitachi-yutaki-m-hot-water-tank-190s-2-0h1e"
+ ],
+ "373": [
+  "hitachi-yutaki-m-hot-water-tank-255s-2-0h1e"
+ ],
+ "374": [
+  "hoval-duoval-e-100-300"
+ ],
+ "375": [
+  "hoval-duoval-c-100-300"
+ ],
+ "376": [
+  "hoval-enerval-100"
+ ],
+ "377": [
+  "hoval-enerval-200"
+ ],
+ "378": [
+  "hoval-enerval-300"
+ ],
+ "379": [
+  "hoval-enerval-500"
+ ],
+ "380": [
+  "hoval-enerval-800"
+ ],
+ "381": [
+  "hoval-enerval-1000"
+ ],
+ "382": [
+  "hoval-enerval-1500"
+ ],
+ "383": [
+  "hoval-enerval-2000"
+ ],
+ "384": [
+  "hoval-enerval-g-800"
+ ],
+ "385": [
+  "hoval-enerval-g-1000"
+ ],
+ "386": [
+  "hoval-enerval-g-1500"
+ ],
+ "387": [
+  "hoval-enerval-g-2500"
+ ],
+ "388": [
+  "hoval-enerval-g-4000"
+ ],
+ "389": [
+  "hoval-enerval-g-6000"
+ ],
+ "390": [
+  "hoval-multival-err-300"
+ ],
+ "391": [
+  "hoval-multival-err-400"
+ ],
+ "392": [
+  "hoval-multival-err-500"
+ ],
+ "393": [
+  "hoval-multival-esrr-500"
+ ],
+ "394": [
+  "hoval-multival-esrr-800"
+ ],
+ "395": [
+  "hoval-multival-esrr-1000"
+ ],
+ "396": [
+  "ideal-heating-heat-pump-cylinder-180l"
+ ],
+ "397": [
+  "ideal-heating-heat-pump-cylinder-210l"
+ ],
+ "398": [
+  "ideal-heating-heat-pump-cylinder-250l"
+ ],
+ "399": [
+  "ideal-heating-heat-pump-cylinder-300l"
+ ],
+ "400": [
+  "ideal-heating-heat-pump-cylinder-slimline-180l"
+ ],
+ "401": [
+  "ideal-heating-heat-pump-cylinder-slimline-210l"
+ ],
+ "402": [
+  "ideal-heating-logic-air-pre-plumbed-150l-1-zone"
+ ],
+ "403": [
+  "ideal-heating-logic-air-pre-plumbed-150l-1-zone-slimline"
+ ],
+ "404": [
+  "ideal-heating-logic-air-pre-plumbed-180l-1-zone"
+ ],
+ "405": [
+  "ideal-heating-logic-air-pre-plumbed-180l-1-zone-slimline"
+ ],
+ "406": [
+  "ideal-heating-logic-air-pre-plumbed-210l-low-loss-header-2-zone"
+ ],
+ "407": [
+  "ideal-heating-logic-air-pre-plumbed-210l-low-loss-header-2-zone-slimline"
+ ],
+ "408": [
+  "ideal-heating-logic-air-pre-plumbed-180l-buffer-1-zone"
+ ],
+ "409": [
+  "ideal-heating-logic-air-pre-plumbed-180l-buffer-2-zone"
+ ],
+ "410": [
+  "ideal-heating-logic-air-pre-plumbed-210l-buffer-1-zone"
+ ],
+ "411": [
+  "ideal-heating-logic-air-pre-plumbed-210l-buffer-2-zone"
+ ],
+ "412": [
+  "ideal-heating-logic-air-pre-plumbed-250l-buffer-1-zone"
+ ],
+ "413": [
+  "ideal-heating-logic-air-pre-plumbed-250l-buffer-2-zone"
+ ],
+ "414": [
+  "ideal-heating-logic-air-pre-plumbed-300l-buffer-1-zone"
+ ],
+ "415": [
+  "ideal-heating-logic-air-pre-plumbed-300l-buffer-2-zone"
+ ],
+ "416": [
+  "ideal-heating-hp290-pre-plumbed-150l-1-zone"
+ ],
+ "417": [
+  "ideal-heating-hp290-pre-plumbed-150l-1-zone-slimline"
+ ],
+ "418": [
+  "ideal-heating-hp290-pre-plumbed-180l-1-zone"
+ ],
+ "419": [
+  "ideal-heating-hp290-pre-plumbed-180l-1-zone-slimline"
+ ],
+ "420": [
+  "ideal-heating-hp290-pre-plumbed-210l-low-loss-header-2-zone"
+ ],
+ "421": [
+  "ideal-heating-hp290-pre-plumbed-210l-low-loss-header-2-zone-slimline"
+ ],
+ "422": [
+  "ideal-heating-hp290-pre-plumbed-250l-low-loss-header-2-zone"
+ ],
+ "423": [
+  "ideal-heating-hp290-pre-plumbed-300l-low-loss-header-2-zone"
+ ],
+ "424": [
+  "ideal-heating-hp290-pre-plumbed-180l-buffer-1-zone"
+ ],
+ "425": [
+  "ideal-heating-hp290-pre-plumbed-180l-buffer-2-zone"
+ ],
+ "426": [
+  "ideal-heating-hp290-pre-plumbed-210l-buffer-1-zone"
+ ],
+ "427": [
+  "ideal-heating-hp290-pre-plumbed-210l-buffer-2-zone"
+ ],
+ "428": [
+  "ideal-heating-hp290-pre-plumbed-250l-buffer-1-zone"
+ ],
+ "429": [
+  "ideal-heating-hp290-pre-plumbed-250l-buffer-2-zone"
+ ],
+ "430": [
+  "ideal-heating-hp290-pre-plumbed-300l-buffer-1-zone"
+ ],
+ "431": [
+  "ideal-heating-hp290-pre-plumbed-300l-buffer-2-zone"
+ ],
+ "432": [
+  "ideal-heating-pre-plumbed-hot-water-cylinder-180l-slimline"
+ ],
+ "433": [
+  "ideal-heating-pre-plumbed-hot-water-cylinder-250l"
+ ],
+ "434": [
+  "ideal-heating-pre-plumbed-hot-water-cylinder-300l"
+ ],
+ "435": [
+  "ideal-heating-pre-plumbed-hot-water-cylinder-150l-slimline"
+ ],
+ "436": [
+  "ideal-heating-pre-plumbed-hot-water-cylinder-180l"
+ ],
+ "437": [
+  "ideal-heating-pre-plumbed-hot-water-cylinder-210l"
+ ],
+ "438": [
+  "ideal-heating-logic-air-pre-plumbed-250l-low-loss-header-2-zone"
+ ],
+ "439": [
+  "ideal-heating-logic-air-pre-plumbed-300l-low-loss-header-2-zone"
+ ],
+ "440": [
+  "immergas-magis-hercules-integrated-dhw-tank-180l"
+ ],
+ "441": [
+  "immergas-magis-hercules-pro-integrated-dhw-tank-235l"
+ ],
+ "442": [
+  "immergas-50l-buffer-tank-magis-m-top"
+ ],
+ "443": [
+  "immergas-75l-buffer-tank-magis-m-top"
+ ],
+ "444": [
+  "intergas-xylinder-150l"
+ ],
+ "445": [
+  "intergas-xylinder-180l"
+ ],
+ "446": [
+  "intergas-xylinder-200l"
+ ],
+ "447": [
+  "intergas-xylinder-250l"
+ ],
+ "448": [
+  "intergas-xylinder-300l"
+ ],
+ "449": [
+  "joule-cyclone-tcimvh-0150lfb-high-gain-indirect"
+ ],
+ "450": [
+  "joule-cyclone-tcimvh-0150sfb-slim-high-gain-indirect"
+ ],
+ "451": [
+  "joule-cyclone-tcimvh-0170lfb-high-gain-indirect"
+ ],
+ "452": [
+  "joule-cyclone-tcimvh-0170sfb-slim-high-gain-indirect"
+ ],
+ "453": [
+  "joule-cyclone-tcimvh-0200nfc-high-gain-indirect-short"
+ ],
+ "454": [
+  "joule-cyclone-tcimvh-0200lfc-high-gain-indirect-std"
+ ],
+ "455": [
+  "joule-cyclone-tcimvg-0200lfc-high-gain-solar"
+ ],
+ "456": [
+  "joule-cyclone-tcimvh-0200sfc-slim-high-gain-indirect"
+ ],
+ "457": [
+  "joule-cyclone-tcimvg-0200sfc-slim-high-gain-solar"
+ ],
+ "458": [
+  "joule-cyclone-tcimvh-0250lfc-high-gain-indirect-short"
+ ],
+ "459": [
+  "joule-cyclone-tcimvh-0250nfc-high-gain-indirect-std"
+ ],
+ "460": [
+  "joule-cyclone-tcimvg-0250nfc-high-gain-solar-short"
+ ],
+ "461": [
+  "joule-cyclone-tcimvg-0250lfc-high-gain-solar-std"
+ ],
+ "462": [
+  "joule-cyclone-tcimvh-0300nfc-high-gain-indirect-short"
+ ],
+ "463": [
+  "joule-cyclone-tcimvh-0300lfc-high-gain-indirect-std"
+ ],
+ "464": [
+  "joule-cyclone-tcimvg-0300nfc-high-gain-solar"
+ ],
+ "465": [
+  "joule-cyclone-tcimvh-0400lfc-high-gain-indirect"
+ ],
+ "466": [
+  "joule-cyclone-tcimvg-0400lfc-high-gain-solar"
+ ],
+ "467": [
+  "joule-cyclone-tcimvg-0500nfc-high-gain-solar"
+ ],
+ "468": [
+  "joule-hugh-g6150-l3c-pre-plumbed-150l"
+ ],
+ "469": [
+  "joule-hugh-g6170-l3c-pre-plumbed-170l"
+ ],
+ "470": [
+  "joule-hugh-g6200-l3c-pre-plumbed-200l"
+ ],
+ "471": [
+  "joule-hugh-g6250-n3c-pre-plumbed-250l"
+ ],
+ "472": [
+  "joule-hugh-g6300-n3c-pre-plumbed-300l"
+ ],
+ "473": [
+  "joule-hugh-g6150-s3c-slimline-pre-plumbed-150l"
+ ],
+ "474": [
+  "joule-hugh-g6170-s3c-slimline-pre-plumbed-170l"
+ ],
+ "475": [
+  "joule-hugh-g6205-s3c-slimline-pre-plumbed-205l"
+ ],
+ "476": [
+  "joule-hugh-g61860-3c-smart-plumb-180-60l"
+ ],
+ "477": [
+  "joule-hugh-g62060-3c-smart-plumb-200-60l"
+ ],
+ "478": [
+  "joule-hugh-g62590-3c-smart-plumb-250-90l"
+ ],
+ "479": [
+  "joule-hugh-g63090-3c-smart-plumb-300-90l"
+ ],
+ "480": [
+  "joule-hugh-g63013-3c-smart-plumb-300-130l"
+ ],
+ "481": [
+  "joule-hugh-g64013-3c-smart-plumb-400-130l"
+ ],
+ "482": [
+  "joule-hugh-180com-3c-compact-packaged-180l"
+ ],
+ "483": [
+  "joule-hugh-230com-3c-compact-packaged-230l"
+ ],
+ "484": [
+  "joule-zenith-180l"
+ ],
+ "485": [
+  "joule-zenith-210l"
+ ],
+ "486": [
+  "joule-zenith-230l"
+ ],
+ "487": [
+  "joule-zenith-250l"
+ ],
+ "488": [
+  "joule-zenith-345l"
+ ],
+ "489": [
+  "joule-zenith-385l"
+ ],
+ "490": [
+  "joule-zenith-lite-180l"
+ ],
+ "491": [
+  "joule-zenith-lite-210l"
+ ],
+ "492": [
+  "joule-zenith-lite-230l"
+ ],
+ "493": [
+  "joule-zenith-lite-250l"
+ ],
+ "494": [
+  "joule-zenith-lite-345l"
+ ],
+ "495": [
+  "joule-zenith-lite-385l"
+ ],
+ "496": [
+  "joule-zenith-zero-180l"
+ ],
+ "497": [
+  "joule-zenith-zero-210l"
+ ],
+ "498": [
+  "joule-zenith-zero-230l"
+ ],
+ "499": [
+  "joule-zenith-zero-250l"
+ ],
+ "500": [
+  "joule-zenith-zero-345l"
+ ],
+ "501": [
+  "joule-zenith-zero-385l"
+ ],
+ "502": [
+  "keyter-independent-buffer-module-200l"
+ ],
+ "503": [
+  "keyter-independent-buffer-module-375l"
+ ],
+ "504": [
+  "keyter-independent-buffer-module-725l"
+ ],
+ "505": [
+  "lamborghini-caloreclima-idola-st-3-2-integrated-dhw-boiler-190-240l"
+ ],
+ "506": [
+  "lg-sb006saan0-60l-buffer-tank"
+ ],
+ "507": [
+  "lg-sb010saan0-100l-buffer-tank"
+ ],
+ "508": [
+  "lg-sd020sasn0-200l-dhw-tank"
+ ],
+ "509": [
+  "lg-sd025sasn0-250l-dhw-tank"
+ ],
+ "510": [
+  "lg-sd030sasn0-300l-dhw-tank"
+ ],
+ "511": [
+  "lg-sd030sssn0-300l-dhw-tank"
+ ],
+ "512": [
+  "lg-st030sasn0-300l-dhw-tank"
+ ],
+ "513": [
+  "lg-therma-v-split-integrated-indoor-unit-dhw-tank-200l"
+ ],
+ "514": [
+  "lochinvar-hsv601"
+ ],
+ "515": [
+  "lochinvar-hsv801"
+ ],
+ "516": [
+  "lochinvar-hsv1001"
+ ],
+ "517": [
+  "lochinvar-hsv1501"
+ ],
+ "518": [
+  "lochinvar-hsv2001"
+ ],
+ "519": [
+  "lochinvar-hsv602"
+ ],
+ "520": [
+  "lochinvar-hsv802"
+ ],
+ "521": [
+  "lochinvar-hsv1002"
+ ],
+ "522": [
+  "lochinvar-hsv1502"
+ ],
+ "523": [
+  "lochinvar-hsv2002"
+ ],
+ "524": [
+  "lochinvar-lbt300"
+ ],
+ "525": [
+  "lochinvar-lbt500"
+ ],
+ "526": [
+  "lochinvar-lbt800"
+ ],
+ "527": [
+  "lochinvar-lbt1000"
+ ],
+ "528": [
+  "lochinvar-lbt1500"
+ ],
+ "529": [
+  "lochinvar-lbt2000"
+ ],
+ "530": [
+  "lochinvar-lbt2500"
+ ],
+ "531": [
+  "lochinvar-lbt3000"
+ ],
+ "532": [
+  "lochinvar-lbt4000"
+ ],
+ "533": [
+  "lochinvar-lbt5000"
+ ],
+ "534": [
+  "lochinvar-lbt6000"
+ ],
+ "535": [
+  "lochinvar-lbt8000"
+ ],
+ "536": [
+  "lochinvar-lbt10000"
+ ],
+ "537": [
+  "mastertherm-boxair-inverter-split-combi-integrated-cylinder-150l"
+ ],
+ "538": [
+  "advantix-maxa-i-hpv5h-0140-0270-hydronic-kit-buffer-tank-400l"
+ ],
+ "539": [
+  "advantix-maxa-barrel-200"
+ ],
+ "540": [
+  "advantix-maxa-barrel-300"
+ ],
+ "541": [
+  "advantix-maxa-barrel-500"
+ ],
+ "542": [
+  "advantix-maxa-barrel-800"
+ ],
+ "543": [
+  "advantix-maxa-barrel-1000"
+ ],
+ "544": [
+  "mitsubishi-electric-ecodan-cylinder-erst17d-vm2d",
+  "mitsubishi-ecodan-cylinder-erst17d-vm2d"
+ ],
+ "545": [
+  "mitsubishi-electric-ecodan-cylinder-erst20c-vm2c-erst20d-vm2c",
+  "mitsubishi-ecodan-cylinder-erst20c-vm2c-erst20d-vm2c"
+ ],
+ "546": [
+  "mitsubishi-electric-ecodan-cylinder-erst30c-vm6ed",
+  "mitsubishi-ecodan-cylinder-erst30c-vm6ed"
+ ],
+ "547": [
+  "mitsubishi-electric-ecodan-ehst20c-split-cylinder-200l",
+  "mitsubishi-ecodan-ehst20c-split-cylinder-200l"
+ ],
+ "548": [
+  "mitsubishi-electric-ecodan-ehst20d-split-cylinder-200l",
+  "mitsubishi-ecodan-ehst20d-split-cylinder-200l"
+ ],
+ "549": [
+  "mitsubishi-electric-ecodan-ehpt20x-monobloc-pre-plumbed-200l",
+  "mitsubishi-ecodan-ehpt20x-monobloc-pre-plumbed-200l"
+ ],
+ "550": [
+  "mitsubishi-electric-ecodan-ftc7-pre-plumbed-cylinder-ehpt15x-ukhews",
+  "mitsubishi-ecodan-ftc7-pre-plumbed-cylinder-ehpt15x-ukhews"
+ ],
+ "551": [
+  "mitsubishi-electric-ecodan-ftc7-pre-plumbed-cylinder-ehpt17x-ukhews",
+  "mitsubishi-ecodan-ftc7-pre-plumbed-cylinder-ehpt17x-ukhews"
+ ],
+ "552": [
+  "mitsubishi-electric-ecodan-ftc7-pre-plumbed-cylinder-ehpt21x-ukhews",
+  "mitsubishi-ecodan-ftc7-pre-plumbed-cylinder-ehpt21x-ukhews"
+ ],
+ "553": [
+  "mitsubishi-electric-ecodan-ftc7-pre-plumbed-cylinder-ehpt21x-ukhewl",
+  "mitsubishi-ecodan-ftc7-pre-plumbed-cylinder-ehpt21x-ukhewl"
+ ],
+ "554": [
+  "mitsubishi-electric-ecodan-ftc7-pre-plumbed-cylinder-ehpt25x-ukhewl",
+  "mitsubishi-ecodan-ftc7-pre-plumbed-cylinder-ehpt25x-ukhewl"
+ ],
+ "555": [
+  "mitsubishi-electric-ecodan-ftc7-pre-plumbed-cylinder-ehpt30x-ukhewl",
+  "mitsubishi-ecodan-ftc7-pre-plumbed-cylinder-ehpt30x-ukhewl"
+ ],
+ "556": [
+  "mitsubishi-electric-ecodan-ftc7-pre-plumbed-slimline-cylinder-ehpt15x-ukhlew1s",
+  "mitsubishi-ecodan-ftc7-pre-plumbed-slimline-cylinder-ehpt15x-ukhlew1s"
+ ],
+ "557": [
+  "mitsubishi-electric-ecodan-ftc7-pre-plumbed-slimline-cylinder-ehpt17x-ukhlew1s",
+  "mitsubishi-ecodan-ftc7-pre-plumbed-slimline-cylinder-ehpt17x-ukhlew1s"
+ ],
+ "558": [
+  "mitsubishi-electric-ecodan-versatile-cylinder-ehpt21x-ukhdwb",
+  "mitsubishi-ecodan-versatile-cylinder-ehpt21x-ukhdwb"
+ ],
+ "559": [
+  "mitsubishi-electric-ecodan-versatile-cylinder-ehpt25x-ukhdwb",
+  "mitsubishi-ecodan-versatile-cylinder-ehpt25x-ukhdwb"
+ ],
+ "560": [
+  "mitsubishi-electric-ecodan-versatile-cylinder-ehpt30x-ukhdwb",
+  "mitsubishi-ecodan-versatile-cylinder-ehpt30x-ukhdwb"
+ ],
+ "561": [
+  "mitsubishi-electric-ecodan-versatile-slimline-cylinder-ehpt18x-ukhldwb",
+  "mitsubishi-ecodan-versatile-slimline-cylinder-ehpt18x-ukhldwb"
+ ],
+ "562": [
+  "mitsubishi-electric-ecodan-versatile-slimline-cylinder-ehpt21x-ukhldwb",
+  "mitsubishi-ecodan-versatile-slimline-cylinder-ehpt21x-ukhldwb"
+ ],
+ "563": [
+  "mitsubishi-electric-ecodan-ftc7-packaged-cylinder-ehpt20x-mehew",
+  "mitsubishi-ecodan-ftc7-packaged-cylinder-ehpt20x-mehew"
+ ],
+ "564": [
+  "mitsubishi-electric-ecodan-ftc7-packaged-cylinder-ehpt17x-vm2e",
+  "mitsubishi-ecodan-ftc7-packaged-cylinder-ehpt17x-vm2e"
+ ],
+ "565": [
+  "mitsubishi-electric-ecodan-ftc6-packaged-cylinder-ehpt20x-mhedw",
+  "mitsubishi-ecodan-ftc6-packaged-cylinder-ehpt20x-mhedw"
+ ],
+ "566": [
+  "mitsubishi-heavy-industries-hmm100-all-in-one-integrated-tank-180l",
+  "mitsubishi-hmm100-all-in-one-integrated-tank-180l"
+ ],
+ "567": [
+  "mitsubishi-heavy-industries-pt300-hot-water-tank",
+  "mitsubishi-pt300-hot-water-tank"
+ ],
+ "568": [
+  "mitsubishi-heavy-industries-pt300-v2-hot-water-tank",
+  "mitsubishi-pt300-v2-hot-water-tank"
+ ],
+ "569": [
+  "mitsubishi-heavy-industries-pt500-hot-water-tank",
+  "mitsubishi-pt500-hot-water-tank"
+ ],
+ "570": [
+  "mixergy-ihp-x-120l-mx-120-ihp-579"
+ ],
+ "571": [
+  "mixergy-ihp-x-150l-mx-150-ihp-579"
+ ],
+ "572": [
+  "mixergy-ihp-x-180l-mx-180-ihp-579"
+ ],
+ "573": [
+  "mixergy-ihp-x-210l-mx-210-ihp-579"
+ ],
+ "574": [
+  "mixergy-ihp-x-250l-mx-250-ihp-579"
+ ],
+ "575": [
+  "mixergy-x-mx-150-ind-550"
+ ],
+ "576": [
+  "mixergy-x-mx-180-ind-550"
+ ],
+ "577": [
+  "mixergy-x-mx-210-ind-550"
+ ],
+ "578": [
+  "mixergy-x-mx-250-ind-550"
+ ],
+ "579": [
+  "mixergy-x-mx-300-ind-550"
+ ],
+ "580": [
+  "mixergy-x-mx-120-ind-475"
+ ],
+ "581": [
+  "mixergy-x-mx-150-ind-475"
+ ],
+ "582": [
+  "mixergy-x-mx-180-ind-475"
+ ],
+ "583": [
+  "mixergy-x-mx-210-ind-475"
+ ],
+ "584": [
+  "modutherm-awst-dhw-tank-250l"
+ ],
+ "585": [
+  "modutherm-scimitar200"
+ ],
+ "586": [
+  "modutherm-scimitar300"
+ ],
+ "587": [
+  "modutherm-scimitar500"
+ ],
+ "588": [
+  "nibe-svm-s332-integrated-hot-water-140l-52l-buffer"
+ ],
+ "589": [
+  "nibe-ukv-40"
+ ],
+ "590": [
+  "nibe-ukv-100"
+ ],
+ "591": [
+  "nibe-ukv-200"
+ ],
+ "592": [
+  "nibe-ukv-300"
+ ],
+ "593": [
+  "nibe-vpb-s300"
+ ],
+ "594": [
+  "nibe-vvm-310-indoor-module"
+ ],
+ "595": [
+  "nibe-vvm-500-indoor-module"
+ ],
+ "596": [
+  "nibe-vvm-s320-indoor-module"
+ ],
+ "597": [
+  "nibe-vvm-225-indoor-module"
+ ],
+ "598": [
+  "nibe-vvm-s330-indoor-module"
+ ],
+ "599": [
+  "nibe-vvm-s500-indoor-module"
+ ],
+ "600": [
+  "nibe-ha-wh5-megacoil-160"
+ ],
+ "601": [
+  "nibe-ha-wh5-megacoil-200"
+ ],
+ "602": [
+  "nibe-ha-wh5-megacoil-200-solar"
+ ],
+ "603": [
+  "nibe-ha-wh5-megacoil-300"
+ ],
+ "604": [
+  "nibe-ha-wh5-megacoil-300-solar"
+ ],
+ "605": [
+  "ochsner-t200-indoor-module-dhw-tank-168l-100l-buffer"
+ ],
+ "606": [
+  "panasonic-paw-td20b7pp-uk-duo-pre-plumbed-tank"
+ ],
+ "607": [
+  "panasonic-paw-td23b6e5pp-uk-duo-pre-plumbed-tank"
+ ],
+ "608": [
+  "panasonic-paw-td30b7pp-uk-duo-pre-plumbed-tank"
+ ],
+ "609": [
+  "panasonic-paw-td20c1e5-uk-stainless-dhw-tank"
+ ],
+ "610": [
+  "panasonic-paw-td30c1e5-uk-stainless-dhw-tank"
+ ],
+ "611": [
+  "panasonic-paw-btank50l-2-buffer-tank"
+ ],
+ "612": [
+  "panasonic-paw-btank100l-buffer-tank"
+ ],
+ "613": [
+  "panasonic-paw-btank200l-buffer-tank"
+ ],
+ "614": [
+  "panasonic-paw-btank300l-buffer-tank"
+ ],
+ "615": [
+  "panasonic-paw-te18c2e3hi-uk-180l-slimline-heat-pump-tank"
+ ],
+ "616": [
+  "panasonic-paw-te18e3std-uk-180l-standard-heat-pump-tank"
+ ],
+ "617": [
+  "panasonic-paw-te30e3std-uk-300l-standard-heat-pump-tank"
+ ],
+ "618": [
+  "panasonic-aquarea-t-cap-k-gen-all-in-one"
+ ],
+ "619": [
+  "panasonic-paw-te40c2e3std-uk-400l-twin-coil-heat-pump-tank"
+ ],
+ "620": [
+  "panasonic-paw-td30c1e5uk-1-300l-twin-coil-heat-pump-tank"
+ ],
+ "621": [
+  "panasonic-paw-ta15c1e5std-150l-enamelled-tank"
+ ],
+ "622": [
+  "panasonic-paw-ta20c1e5std-200l-enamelled-tank"
+ ],
+ "623": [
+  "panasonic-paw-ta30c1e5std-300l-enamelled-tank"
+ ],
+ "624": [
+  "panasonic-paw-ta40c1e5std-400l-enamelled-tank"
+ ],
+ "625": [
+  "panasonic-paw-ta30c2e5std-350l-enamelled-tank"
+ ],
+ "626": [
+  "panasonic-paw-ta20c1e5c-200l-enamelled-tank"
+ ],
+ "627": [
+  "rhoss-electa-ecos-t-integrated-dhw-tank-185l"
+ ],
+ "628": [
+  "rhoss-electa-ecos-t-integrated-dhw-tank-185l-iut-10"
+ ],
+ "629": [
+  "rhoss-kacsi-dhw-tank-150l"
+ ],
+ "630": [
+  "rhoss-kacsi2-dhw-tank-150l"
+ ],
+ "631": [
+  "rhoss-kai-70-inertial-tank"
+ ],
+ "632": [
+  "rhoss-kai-100-inertial-tank"
+ ],
+ "633": [
+  "rhoss-kai-110-inertial-tank"
+ ],
+ "634": [
+  "rhoss-kai-midipack-pi-inertial-tank"
+ ],
+ "635": [
+  "riello-domus-m-integrated-cylinder-190l"
+ ],
+ "636": [
+  "riello-domus-m-integrated-cylinder-240l"
+ ],
+ "637": [
+  "riello-domus-m-integrated-cylinder-240l-l93"
+ ],
+ "638": [
+  "riello-7200-300-hp"
+ ],
+ "639": [
+  "riello-7200-500-hp"
+ ],
+ "640": [
+  "riello-7200-800-hp"
+ ],
+ "641": [
+  "riello-rbc-hp-150-1s"
+ ],
+ "642": [
+  "riello-rbc-hp-200-1s"
+ ],
+ "643": [
+  "riello-rbc-hp-300-1s"
+ ],
+ "644": [
+  "riello-rbc-hp-500-1s"
+ ],
+ "645": [
+  "riello-rbc-hp-800-1s"
+ ],
+ "646": [
+  "riello-rbc-hp-1000-1s"
+ ],
+ "647": [
+  "riello-7200-kombi-plus-550"
+ ],
+ "648": [
+  "riello-7200-kombi-plus-800"
+ ],
+ "649": [
+  "riello-7200-kombi-plus-1000"
+ ],
+ "650": [
+  "riello-7200-kombisolar-430-2s"
+ ],
+ "651": [
+  "riello-7200-kombisolar-550-2s"
+ ],
+ "652": [
+  "riello-7200-kombisolar-750-2s"
+ ],
+ "653": [
+  "riello-7200-kombisolar-1000-2s"
+ ],
+ "654": [
+  "riello-rbs-200-2s"
+ ],
+ "655": [
+  "riello-rbs-300-2s"
+ ],
+ "656": [
+  "riello-rbs-430-2s"
+ ],
+ "657": [
+  "riello-rbs-550-2s"
+ ],
+ "658": [
+  "riello-rbs-800-2s"
+ ],
+ "659": [
+  "riello-rbs-1000-2s"
+ ],
+ "660": [
+  "samsung-climatehub-split-indoor-unit-dhw-tank-200l"
+ ],
+ "661": [
+  "samsung-standalone-150l-slimline-heat-pump-cylinder"
+ ],
+ "662": [
+  "samsung-standalone-150l-heat-pump-cylinder"
+ ],
+ "663": [
+  "samsung-standalone-180l-heat-pump-cylinder"
+ ],
+ "664": [
+  "samsung-standalone-210l-heat-pump-cylinder"
+ ],
+ "665": [
+  "samsung-standalone-250l-heat-pump-cylinder"
+ ],
+ "666": [
+  "samsung-standalone-300l-heat-pump-cylinder"
+ ],
+ "667": [
+  "samsung-standalone-180l-slimline-heat-pump-cylinder"
+ ],
+ "668": [
+  "samsung-standalone-210l-slimline-heat-pump-cylinder"
+ ],
+ "669": [
+  "samsung-pre-plumbed-150l-slimline-heat-pump-cylinder"
+ ],
+ "670": [
+  "samsung-pre-plumbed-180l-slimline-heat-pump-cylinder"
+ ],
+ "671": [
+  "samsung-pre-plumbed-180l-heat-pump-cylinder"
+ ],
+ "672": [
+  "samsung-pre-plumbed-210l-heat-pump-cylinder"
+ ],
+ "673": [
+  "samsung-pre-plumbed-250l-heat-pump-cylinder"
+ ],
+ "674": [
+  "samsung-pre-plumbed-300l-heat-pump-cylinder"
+ ],
+ "675": [
+  "solarfocus-hydrotower"
+ ],
+ "676": [
+  "solax-r290-indoor-unit-hot-water-tank-190l"
+ ],
+ "677": [
+  "stiebel-eltron-hsbc-200-s-integral-cylinder"
+ ],
+ "678": [
+  "stiebel-eltron-sbb-200-hp-trend"
+ ],
+ "679": [
+  "stiebel-eltron-sbb-300-hp-trend"
+ ],
+ "680": [
+  "stiebel-eltron-sth-210-c-plus"
+ ],
+ "681": [
+  "stiebel-eltron-sth-415-c-plus"
+ ],
+ "682": [
+  "stiebel-eltron-sth-720-plus"
+ ],
+ "683": [
+  "stiebel-eltron-sth-720-1-plus"
+ ],
+ "684": [
+  "stiebel-eltron-sbp-100-classic"
+ ],
+ "685": [
+  "stiebel-eltron-sbp-1000-e"
+ ],
+ "686": [
+  "stiebel-eltron-sbp-1000-e-sol"
+ ],
+ "687": [
+  "stiebel-eltron-sbp-1500-e"
+ ],
+ "688": [
+  "stiebel-eltron-sbp-1500-e-sol"
+ ],
+ "689": [
+  "stiebel-eltron-hsbc-220"
+ ],
+ "690": [
+  "stiebel-eltron-hsbc-225-s-1"
+ ],
+ "691": [
+  "stiebel-eltron-hsbc-300-cool-gb-set"
+ ],
+ "692": [
+  "stiebel-eltron-sbb-401-wp-sol-gb"
+ ],
+ "693": [
+  "stiebel-eltron-sbb-501-wp-sol-gb"
+ ],
+ "694": [
+  "stiebel-eltron-sbs-601-w-set"
+ ],
+ "695": [
+  "stiebel-eltron-sbs-801-w-set"
+ ],
+ "696": [
+  "stiebel-eltron-sbs-1001-w-set"
+ ],
+ "697": [
+  "stiebel-eltron-sbs-1501-w-set"
+ ],
+ "698": [
+  "telford-tempest-high-gain-tsmi125-hg"
+ ],
+ "699": [
+  "telford-tempest-high-gain-tsmi150-hg"
+ ],
+ "700": [
+  "telford-tempest-high-gain-tsmi170-hg"
+ ],
+ "701": [
+  "telford-tempest-high-gain-tsmi200-hg"
+ ],
+ "702": [
+  "telford-tempest-high-gain-tsmi250-hg"
+ ],
+ "703": [
+  "telford-tempest-high-gain-tsmi300-hg"
+ ],
+ "704": [
+  "telford-tempest-high-gain-tsmi400-hg"
+ ],
+ "705": [
+  "telford-tempest-high-gain-tsmi500-hg"
+ ],
+ "706": [
+  "thermia-mbh-calibra-200l"
+ ],
+ "707": [
+  "thermia-mbh-legend-200l"
+ ],
+ "708": [
+  "thermia-mbh-calibra-300l"
+ ],
+ "709": [
+  "thermia-mbh-legend-300l"
+ ],
+ "710": [
+  "thermia-total-compact-180l"
+ ],
+ "711": [
+  "thermia-total-eq-180l-60l-eq"
+ ],
+ "712": [
+  "thermia-total-300l"
+ ],
+ "713": [
+  "thermia-mbh-g-200"
+ ],
+ "714": [
+  "thermia-mbh-g-300"
+ ],
+ "715": [
+  "thermia-wt-t-300"
+ ],
+ "716": [
+  "thermia-wt-t-500"
+ ],
+ "717": [
+  "thermia-wt-s-500"
+ ],
+ "718": [
+  "thermia-wt-s-1000"
+ ],
+ "719": [
+  "thermia-wt-c-500-fc-3-bar"
+ ],
+ "720": [
+  "thermia-wt-c-500-fc-6-bar"
+ ],
+ "721": [
+  "thermia-wt-c-750-fc-3-bar"
+ ],
+ "722": [
+  "thermia-wt-c-750-fc-6-bar"
+ ],
+ "723": [
+  "thermia-wt-c-1000-fc-3-bar"
+ ],
+ "724": [
+  "thermia-wt-c-1000-fc-6-bar"
+ ],
+ "725": [
+  "thermia-wt-v-100"
+ ],
+ "726": [
+  "thermia-wt-v-200"
+ ],
+ "727": [
+  "thermia-wt-v-300"
+ ],
+ "728": [
+  "thermia-wt-v-500-fc"
+ ],
+ "729": [
+  "thermia-wt-v-750-fc"
+ ],
+ "730": [
+  "thermia-wt-v-1000-fc"
+ ],
+ "731": [
+  "toshiba-estia-all-in-one-s2-integrated-tank-210l"
+ ],
+ "732": [
+  "toshiba-estia-bibloc-r290-all-in-one-integrated-tank-190l"
+ ],
+ "733": [
+  "vaillant-unitower-plus-vih-qw-190-6"
+ ],
+ "734": [
+  "vaillant-geotherm-unistor-500l"
+ ],
+ "735": [
+  "vaillant-geotherm-unistor-800l"
+ ],
+ "736": [
+  "vaillant-unistor-pure-150l-vih-rw-150-5-b-es"
+ ],
+ "737": [
+  "vaillant-unistor-pure-175l-vih-rw-175-5-b-es"
+ ],
+ "738": [
+  "vaillant-unistor-pure-210l-vih-rw-210-5-c-es"
+ ],
+ "739": [
+  "vaillant-unistor-pure-250l-vih-rw-250-5-c-es"
+ ],
+ "740": [
+  "vaillant-unistor-pure-300l-vih-rw-300-5-c-es"
+ ],
+ "741": [
+  "vaillant-unistor-pure-150l-pre-plumbed"
+ ],
+ "742": [
+  "vaillant-unistor-pure-175l-pre-plumbed"
+ ],
+ "743": [
+  "vaillant-unistor-pure-210l-pre-plumbed"
+ ],
+ "744": [
+  "vaillant-unistor-pure-250l-pre-plumbed"
+ ],
+ "745": [
+  "vaillant-unistor-pure-300l-pre-plumbed"
+ ],
+ "746": [
+  "vaillant-unistor-plus-heat-pump-cylinder-150l"
+ ],
+ "747": [
+  "vaillant-unistor-plus-heat-pump-cylinder-175l"
+ ],
+ "748": [
+  "vaillant-unistor-plus-heat-pump-cylinder-210l"
+ ],
+ "749": [
+  "vaillant-unistor-plus-heat-pump-cylinder-250l"
+ ],
+ "750": [
+  "vaillant-unistor-plus-heat-pump-cylinder-300l"
+ ],
+ "751": [
+  "vaillant-unistor-plus-pre-plumbed-heat-pump-cylinder-150l"
+ ],
+ "752": [
+  "vaillant-unistor-plus-pre-plumbed-heat-pump-cylinder-175l"
+ ],
+ "753": [
+  "vaillant-unistor-plus-pre-plumbed-heat-pump-cylinder-210l"
+ ],
+ "754": [
+  "vaillant-unistor-plus-pre-plumbed-heat-pump-cylinder-250l"
+ ],
+ "755": [
+  "vaillant-unistor-plus-pre-plumbed-heat-pump-cylinder-300l"
+ ],
+ "756": [
+  "vaillant-unistor-pure-slimline-cylinder-90l"
+ ],
+ "757": [
+  "vaillant-unistor-pure-slimline-cylinder-150l"
+ ],
+ "758": [
+  "vaillant-unistor-pure-slimline-cylinder-175l"
+ ],
+ "759": [
+  "vaillant-unistor-pure-slimline-cylinder-210l"
+ ],
+ "760": [
+  "vaillant-unistor-pure-slimline-pre-plumbed-cylinder-150l"
+ ],
+ "761": [
+  "vaillant-unistor-pure-slimline-pre-plumbed-cylinder-175l"
+ ],
+ "762": [
+  "vaillant-unistor-pure-slimline-pre-plumbed-cylinder-210l"
+ ],
+ "763": [
+  "vaillant-unistor-plus-slimline-cylinder-150l"
+ ],
+ "764": [
+  "vaillant-unistor-plus-slimline-cylinder-175l"
+ ],
+ "765": [
+  "vaillant-unistor-plus-slimline-cylinder-210l"
+ ],
+ "766": [
+  "vaillant-unistor-plus-slimline-pre-plumbed-cylinder-150l"
+ ],
+ "767": [
+  "vaillant-unistor-plus-slimline-pre-plumbed-cylinder-175l"
+ ],
+ "768": [
+  "vaillant-unistor-plus-slimline-pre-plumbed-cylinder-210l"
+ ],
+ "769": [
+  "vaillant-unistor-pure-slimline-pre-plumbed-cylinder-90l"
+ ],
+ "770": [
+  "vaillant-unistor-pre-plumbed-200l-0020237130"
+ ],
+ "771": [
+  "vaillant-unistor-pre-plumbed-300l-0020237132"
+ ],
+ "772": [
+  "vaillant-unistor-non-plumbed-150l-0020235271"
+ ],
+ "773": [
+  "vaillant-unistor-non-plumbed-200l-0020235272"
+ ],
+ "774": [
+  "vaillant-unistor-non-plumbed-250l-0020235273"
+ ],
+ "775": [
+  "vaillant-unistor-non-plumbed-300l-0020235274"
+ ],
+ "776": [
+  "vaillant-buffer-cylinder-100l"
+ ],
+ "777": [
+  "vaillant-compact-buffer-cylinder-200l"
+ ],
+ "778": [
+  "vaillant-unistor-pre-plumbed-heat-pump-cylinder-250l-previous-range"
+ ],
+ "779": [
+  "vaillant-unistor-slimline-heat-pump-cylinder-150l-previous-range"
+ ],
+ "780": [
+  "viessmann-vitocal-222-a-integrated-dhw-cylinder-220l"
+ ],
+ "781": [
+  "viessmann-vitocal-151-a-integrated-hot-water-tank-190l"
+ ],
+ "782": [
+  "viessmann-vitocal-heat-pump-cylinder-120l"
+ ],
+ "783": [
+  "viessmann-vitocal-heat-pump-cylinder-150l"
+ ],
+ "784": [
+  "viessmann-vitocal-heat-pump-cylinder-170l"
+ ],
+ "785": [
+  "viessmann-vitocal-heat-pump-cylinder-200l"
+ ],
+ "786": [
+  "viessmann-vitocal-heat-pump-cylinder-250l"
+ ],
+ "787": [
+  "viessmann-vitocal-heat-pump-cylinder-300l"
+ ],
+ "788": [
+  "viessmann-vitocal-heat-pump-cylinder-400l"
+ ],
+ "789": [
+  "viessmann-vitocal-heat-pump-cylinder-500l"
+ ],
+ "790": [
+  "viessmann-vitocal-heat-pump-cylinder-600l"
+ ],
+ "791": [
+  "viessmann-vitocal-heat-pump-cylinder-150l-pre-plumbed"
+ ],
+ "792": [
+  "viessmann-vitocal-heat-pump-cylinder-180l-pre-plumbed"
+ ],
+ "793": [
+  "viessmann-vitocal-heat-pump-cylinder-200l-pre-plumbed"
+ ],
+ "794": [
+  "viessmann-vitocal-heat-pump-cylinder-250l-pre-plumbed"
+ ],
+ "795": [
+  "viessmann-vitocal-heat-pump-cylinder-300l-pre-plumbed"
+ ],
+ "796": [
+  "viessmann-vitocal-heat-pump-combi-cylinder-150-50l"
+ ],
+ "797": [
+  "viessmann-vitocal-heat-pump-combi-cylinder-170-50l"
+ ],
+ "798": [
+  "viessmann-vitocal-heat-pump-combi-cylinder-200-50l"
+ ],
+ "799": [
+  "viessmann-vitocal-heat-pump-combi-cylinder-225-50l"
+ ],
+ "800": [
+  "viessmann-vitocal-heat-pump-combi-cylinder-250-60l"
+ ],
+ "801": [
+  "viessmann-vitocal-heat-pump-combi-cylinder-300-60l"
+ ],
+ "802": [
+  "viessmann-vitocell-300-v-evib-160-s4"
+ ],
+ "803": [
+  "viessmann-vitocell-300-v-evib-200-s4"
+ ],
+ "804": [
+  "viessmann-vitocell-300-v-evib-160-s3"
+ ],
+ "805": [
+  "viessmann-vitocell-300-v-evib-200-s3"
+ ],
+ "806": [
+  "viessmann-vitocell-300-v-evic-300-s3"
+ ],
+ "807": [
+  "viessmann-vitocell-300-v-evia-500-s2"
+ ],
+ "808": [
+  "viessmann-vitocell-300-b-evbc-300-s3"
+ ],
+ "809": [
+  "viessmann-vitocell-300-b-evba-500-s2"
+ ],
+ "810": [
+  "viessmann-vitocell-100-e-svw-200"
+ ],
+ "811": [
+  "viessmann-vitocell-100-e-400"
+ ],
+ "812": [
+  "viessmann-vitocell-100-e-750"
+ ],
+ "813": [
+  "viessmann-vitocell-100-e-950"
+ ],
+ "814": [
+  "viessmann-vitocell-140-e-750"
+ ],
+ "815": [
+  "viessmann-vitocell-140-e-950"
+ ],
+ "816": [
+  "viessmann-vitocell-160-e-750"
+ ],
+ "817": [
+  "viessmann-vitocell-160-e-950"
+ ],
+ "818": [
+  "viessmann-vitocal-heat-pump-cylinder-slimline-150l"
+ ],
+ "819": [
+  "viessmann-vitocal-heat-pump-cylinder-slimline-170l"
+ ],
+ "820": [
+  "viessmann-vitocal-heat-pump-cylinder-slimline-200l"
+ ],
+ "821": [
+  "warmflow-nero-hp170uv"
+ ],
+ "822": [
+  "warmflow-nero-hp200uv"
+ ],
+ "823": [
+  "warmflow-nero-hp240uv"
+ ],
+ "824": [
+  "warmflow-nero-hp290uv"
+ ],
+ "825": [
+  "warmflow-nero-bt110"
+ ],
+ "826": [
+  "warmflow-nero-bt200"
+ ]
+}

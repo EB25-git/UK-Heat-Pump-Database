@@ -93,7 +93,7 @@ html .news-card h3{color:#083F35}
 html .news-card p{color:#5A6A65}
 html .news-row{border:1px solid #CFDDD7}
 html .news-row:hover{border-color:#22C79A;box-shadow:0 6px 22px rgba(8,63,53,.07)}
-html .news-row h3{color:#083F35}
+html .news-row h3,html .news-row h2{color:#083F35}
 html .news-row p{color:#5A6A65}
 html .notes h2{color:#083F35}
 html .verified-box{border:1px solid #BFE3D2;background:#E4F6EC}

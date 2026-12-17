@@ -28937,7 +28937,7 @@
  },
  {
   "id": 544,
-  "manufacturer": "Mitsubishi Electric",
+  "manufacturer": "Mitsubishi",
   "model": "Ecodan Cylinder ERST17D-VM2D",
   "product_code": "ERST17D-VM2D",
   "cylinder_type": "Unvented",
@@ -28969,11 +28969,12 @@
   "price_sources": null,
   "product_url": null,
   "manufacturer_url": "https://les.mitsubishielectric.co.uk/products/residential-heating/cylinder",
-  "retailer_urls": []
+  "retailer_urls": [],
+  "manufacturer_company": "Mitsubishi Electric"
  },
  {
   "id": 545,
-  "manufacturer": "Mitsubishi Electric",
+  "manufacturer": "Mitsubishi",
   "model": "Ecodan Cylinder ERST20C-VM2C / ERST20D-VM2C",
   "product_code": "ERST20C-VM2C / ERST20D-VM2C",
   "cylinder_type": "Unvented",
@@ -29005,11 +29006,12 @@
   "price_sources": null,
   "product_url": null,
   "manufacturer_url": "https://les.mitsubishielectric.co.uk/products/residential-heating/cylinder",
-  "retailer_urls": []
+  "retailer_urls": [],
+  "manufacturer_company": "Mitsubishi Electric"
  },
  {
   "id": 546,
-  "manufacturer": "Mitsubishi Electric",
+  "manufacturer": "Mitsubishi",
   "model": "Ecodan Cylinder ERST30C-VM6ED",
   "product_code": "ERST30C-VM6ED",
   "cylinder_type": "Unvented",
@@ -29041,11 +29043,12 @@
   "price_sources": null,
   "product_url": null,
   "manufacturer_url": "https://les.mitsubishielectric.co.uk/products/residential-heating/cylinder",
-  "retailer_urls": []
+  "retailer_urls": [],
+  "manufacturer_company": "Mitsubishi Electric"
  },
  {
   "id": 547,
-  "manufacturer": "Mitsubishi Electric",
+  "manufacturer": "Mitsubishi",
   "model": "Ecodan EHST20C (split cylinder) 200L",
   "product_code": "EHST20C-VM2C/VM6C/YM9C/TM9C/VM2EC/VM6EC/YM9EC/MEC/MHCW",
   "cylinder_type": "Unvented",
@@ -29077,11 +29080,12 @@
   "price_sources": null,
   "product_url": null,
   "manufacturer_url": "https://les.mitsubishielectric.co.uk/products/residential-heating/cylinder",
-  "retailer_urls": []
+  "retailer_urls": [],
+  "manufacturer_company": "Mitsubishi Electric"
  },
  {
   "id": 548,
-  "manufacturer": "Mitsubishi Electric",
+  "manufacturer": "Mitsubishi",
   "model": "Ecodan EHST20D (split cylinder) 200L",
   "product_code": "EHST20D-VM2C/MEC/MHC/MHCW/VM2EC/YM9C",
   "cylinder_type": "Unvented",
@@ -29113,11 +29117,12 @@
   "price_sources": null,
   "product_url": null,
   "manufacturer_url": "https://les.mitsubishielectric.co.uk/products/residential-heating/cylinder",
-  "retailer_urls": []
+  "retailer_urls": [],
+  "manufacturer_company": "Mitsubishi Electric"
  },
  {
   "id": 549,
-  "manufacturer": "Mitsubishi Electric",
+  "manufacturer": "Mitsubishi",
   "model": "Ecodan EHPT20X (monobloc pre-plumbed) 200L",
   "product_code": "EHPT20X-VM2C/VM6C/YM9C/TM9C/MHCW/MEHEW",
   "cylinder_type": "Unvented",
@@ -29184,11 +29189,12 @@
     "name": "Quality Heating",
     "url": "https://qualityheating.co.uk/collections/heat-pumps-cylinders"
    }
-  ]
+  ],
+  "manufacturer_company": "Mitsubishi Electric"
  },
  {
   "id": 550,
-  "manufacturer": "Mitsubishi Electric",
+  "manufacturer": "Mitsubishi",
   "model": "Ecodan FTC7 pre-plumbed cylinder EHPT15X-UKHEWS",
   "product_code": "EHPT15X-UKHEWS",
   "cylinder_type": "Unvented",
@@ -29259,11 +29265,12 @@
     "name": "City Plumbing",
     "url": "https://www.cityplumbing.co.uk/search?text=EHPT15X-UKHEWS"
    }
-  ]
+  ],
+  "manufacturer_company": "Mitsubishi Electric"
  },
  {
   "id": 551,
-  "manufacturer": "Mitsubishi Electric",
+  "manufacturer": "Mitsubishi",
   "model": "Ecodan FTC7 pre-plumbed cylinder EHPT17X-UKHEWS",
   "product_code": "EHPT17X-UKHEWS",
   "cylinder_type": "Unvented",
@@ -29334,11 +29341,12 @@
     "name": "City Plumbing",
     "url": "https://www.cityplumbing.co.uk/search?text=EHPT17X-UKHEWS"
    }
-  ]
+  ],
+  "manufacturer_company": "Mitsubishi Electric"
  },
  {
   "id": 552,
-  "manufacturer": "Mitsubishi Electric",
+  "manufacturer": "Mitsubishi",
   "model": "Ecodan FTC7 pre-plumbed cylinder EHPT21X-UKHEWS",
   "product_code": "EHPT21X-UKHEWS",
   "cylinder_type": "Unvented",
@@ -29409,11 +29417,12 @@
     "name": "City Plumbing",
     "url": "https://www.cityplumbing.co.uk/search?text=EHPT21X-UKHEWS"
    }
-  ]
+  ],
+  "manufacturer_company": "Mitsubishi Electric"
  },
  {
   "id": 553,
-  "manufacturer": "Mitsubishi Electric",
+  "manufacturer": "Mitsubishi",
   "model": "Ecodan FTC7 pre-plumbed cylinder EHPT21X-UKHEWL",
   "product_code": "EHPT21X-UKHEWL",
   "cylinder_type": "Unvented",
@@ -29484,11 +29493,12 @@
     "name": "City Plumbing",
     "url": "https://www.cityplumbing.co.uk/search?text=EHPT21X-UKHEWL"
    }
-  ]
+  ],
+  "manufacturer_company": "Mitsubishi Electric"
  },
  {
   "id": 554,
-  "manufacturer": "Mitsubishi Electric",
+  "manufacturer": "Mitsubishi",
   "model": "Ecodan FTC7 pre-plumbed cylinder EHPT25X-UKHEWL",
   "product_code": "EHPT25X-UKHEWL",
   "cylinder_type": "Unvented",
@@ -29559,11 +29569,12 @@
     "name": "City Plumbing",
     "url": "https://www.cityplumbing.co.uk/search?text=EHPT25X-UKHEWL"
    }
-  ]
+  ],
+  "manufacturer_company": "Mitsubishi Electric"
  },
  {
   "id": 555,
-  "manufacturer": "Mitsubishi Electric",
+  "manufacturer": "Mitsubishi",
   "model": "Ecodan FTC7 pre-plumbed cylinder EHPT30X-UKHEWL",
   "product_code": "EHPT30X-UKHEWL",
   "cylinder_type": "Unvented",
@@ -29634,11 +29645,12 @@
     "name": "City Plumbing",
     "url": "https://www.cityplumbing.co.uk/search?text=EHPT30X-UKHEWL"
    }
-  ]
+  ],
+  "manufacturer_company": "Mitsubishi Electric"
  },
  {
   "id": 556,
-  "manufacturer": "Mitsubishi Electric",
+  "manufacturer": "Mitsubishi",
   "model": "Ecodan FTC7 pre-plumbed slimline cylinder EHPT15X-UKHLEW1S",
   "product_code": "EHPT15X-UKHLEW1S",
   "cylinder_type": "Unvented",
@@ -29705,11 +29717,12 @@
     "name": "City Plumbing",
     "url": "https://www.cityplumbing.co.uk/search?text=EHPT15X-UKHLEW1S"
    }
-  ]
+  ],
+  "manufacturer_company": "Mitsubishi Electric"
  },
  {
   "id": 557,
-  "manufacturer": "Mitsubishi Electric",
+  "manufacturer": "Mitsubishi",
   "model": "Ecodan FTC7 pre-plumbed slimline cylinder EHPT17X-UKHLEW1S",
   "product_code": "EHPT17X-UKHLEW1S",
   "cylinder_type": "Unvented",
@@ -29776,11 +29789,12 @@
     "name": "City Plumbing",
     "url": "https://www.cityplumbing.co.uk/search?text=EHPT17X-UKHLEW1S"
    }
-  ]
+  ],
+  "manufacturer_company": "Mitsubishi Electric"
  },
  {
   "id": 558,
-  "manufacturer": "Mitsubishi Electric",
+  "manufacturer": "Mitsubishi",
   "model": "Ecodan Versatile cylinder EHPT21X-UKHDWB",
   "product_code": "EHPT21X-UKHDWB",
   "cylinder_type": "Unvented",
@@ -29836,11 +29850,12 @@
   "price_sources": null,
   "product_url": "https://library.mitsubishielectric.co.uk/pdf/download_full/4848",
   "manufacturer_url": "https://library.mitsubishielectric.co.uk/pdf/download_full/4848",
-  "retailer_urls": []
+  "retailer_urls": [],
+  "manufacturer_company": "Mitsubishi Electric"
  },
  {
   "id": 559,
-  "manufacturer": "Mitsubishi Electric",
+  "manufacturer": "Mitsubishi",
   "model": "Ecodan Versatile cylinder EHPT25X-UKHDWB",
   "product_code": "EHPT25X-UKHDWB",
   "cylinder_type": "Unvented",
@@ -29896,11 +29911,12 @@
   "price_sources": null,
   "product_url": "https://library.mitsubishielectric.co.uk/pdf/download_full/4848",
   "manufacturer_url": "https://library.mitsubishielectric.co.uk/pdf/download_full/4848",
-  "retailer_urls": []
+  "retailer_urls": [],
+  "manufacturer_company": "Mitsubishi Electric"
  },
  {
   "id": 560,
-  "manufacturer": "Mitsubishi Electric",
+  "manufacturer": "Mitsubishi",
   "model": "Ecodan Versatile cylinder EHPT30X-UKHDWB",
   "product_code": "EHPT30X-UKHDWB",
   "cylinder_type": "Unvented",
@@ -29956,11 +29972,12 @@
   "price_sources": null,
   "product_url": "https://library.mitsubishielectric.co.uk/pdf/download_full/4848",
   "manufacturer_url": "https://library.mitsubishielectric.co.uk/pdf/download_full/4848",
-  "retailer_urls": []
+  "retailer_urls": [],
+  "manufacturer_company": "Mitsubishi Electric"
  },
  {
   "id": 561,
-  "manufacturer": "Mitsubishi Electric",
+  "manufacturer": "Mitsubishi",
   "model": "Ecodan Versatile slimline cylinder EHPT18X-UKHLDWB",
   "product_code": "EHPT18X-UKHLDWB",
   "cylinder_type": "Unvented",
@@ -30016,11 +30033,12 @@
   "price_sources": null,
   "product_url": "https://library.mitsubishielectric.co.uk/pdf/download_full/4847",
   "manufacturer_url": "https://library.mitsubishielectric.co.uk/pdf/download_full/4847",
-  "retailer_urls": []
+  "retailer_urls": [],
+  "manufacturer_company": "Mitsubishi Electric"
  },
  {
   "id": 562,
-  "manufacturer": "Mitsubishi Electric",
+  "manufacturer": "Mitsubishi",
   "model": "Ecodan Versatile slimline cylinder EHPT21X-UKHLDWB",
   "product_code": "EHPT21X-UKHLDWB",
   "cylinder_type": "Unvented",
@@ -30076,11 +30094,12 @@
   "price_sources": null,
   "product_url": "https://library.mitsubishielectric.co.uk/pdf/download_full/4847",
   "manufacturer_url": "https://library.mitsubishielectric.co.uk/pdf/download_full/4847",
-  "retailer_urls": []
+  "retailer_urls": [],
+  "manufacturer_company": "Mitsubishi Electric"
  },
  {
   "id": 563,
-  "manufacturer": "Mitsubishi Electric",
+  "manufacturer": "Mitsubishi",
   "model": "Ecodan FTC7 packaged cylinder EHPT20X-MEHEW",
   "product_code": "EHPT20X-MEHEW",
   "cylinder_type": "Unvented",
@@ -30136,11 +30155,12 @@
   "price_sources": null,
   "product_url": null,
   "manufacturer_url": "https://les.mitsubishielectric.co.uk/products/residential-heating/cylinder",
-  "retailer_urls": []
+  "retailer_urls": [],
+  "manufacturer_company": "Mitsubishi Electric"
  },
  {
   "id": 564,
-  "manufacturer": "Mitsubishi Electric",
+  "manufacturer": "Mitsubishi",
   "model": "Ecodan FTC7 packaged cylinder EHPT17X-VM2E",
   "product_code": "EHPT17X-VM2E",
   "cylinder_type": "Unvented",
@@ -30196,11 +30216,12 @@
   "price_sources": null,
   "product_url": null,
   "manufacturer_url": "https://les.mitsubishielectric.co.uk/products/residential-heating/cylinder",
-  "retailer_urls": []
+  "retailer_urls": [],
+  "manufacturer_company": "Mitsubishi Electric"
  },
  {
   "id": 565,
-  "manufacturer": "Mitsubishi Electric",
+  "manufacturer": "Mitsubishi",
   "model": "Ecodan FTC6 packaged cylinder EHPT20X-MHEDW",
   "product_code": "EHPT20X-MHEDW",
   "cylinder_type": "Unvented",
@@ -30256,11 +30277,12 @@
   "price_sources": null,
   "product_url": null,
   "manufacturer_url": "https://les.mitsubishielectric.co.uk/products/residential-heating/cylinder",
-  "retailer_urls": []
+  "retailer_urls": [],
+  "manufacturer_company": "Mitsubishi Electric"
  },
  {
   "id": 566,
-  "manufacturer": "Mitsubishi Heavy Industries",
+  "manufacturer": "Mitsubishi",
   "model": "HMM100 all-in-one integrated tank 180L",
   "product_code": "HMM100",
   "cylinder_type": "Integrated (all-in-one)",
@@ -30299,11 +30321,12 @@
   "price_sources": null,
   "product_url": null,
   "manufacturer_url": null,
-  "retailer_urls": []
+  "retailer_urls": [],
+  "manufacturer_company": "Mitsubishi Heavy Industries"
  },
  {
   "id": 567,
-  "manufacturer": "Mitsubishi Heavy Industries",
+  "manufacturer": "Mitsubishi",
   "model": "PT300 hot water tank",
   "product_code": "PT300",
   "cylinder_type": "Unvented",
@@ -30342,11 +30365,12 @@
   "price_sources": null,
   "product_url": null,
   "manufacturer_url": null,
-  "retailer_urls": []
+  "retailer_urls": [],
+  "manufacturer_company": "Mitsubishi Heavy Industries"
  },
  {
   "id": 568,
-  "manufacturer": "Mitsubishi Heavy Industries",
+  "manufacturer": "Mitsubishi",
   "model": "PT300-V2 hot water tank",
   "product_code": "PT300-V2",
   "cylinder_type": "Unvented",
@@ -30385,11 +30409,12 @@
   "price_sources": null,
   "product_url": null,
   "manufacturer_url": null,
-  "retailer_urls": []
+  "retailer_urls": [],
+  "manufacturer_company": "Mitsubishi Heavy Industries"
  },
  {
   "id": 569,
-  "manufacturer": "Mitsubishi Heavy Industries",
+  "manufacturer": "Mitsubishi",
   "model": "PT500 hot water tank",
   "product_code": "PT500",
   "cylinder_type": "Unvented",
@@ -30428,7 +30453,8 @@
   "price_sources": null,
   "product_url": null,
   "manufacturer_url": null,
-  "retailer_urls": []
+  "retailer_urls": [],
+  "manufacturer_company": "Mitsubishi Heavy Industries"
  },
  {
   "id": 570,
