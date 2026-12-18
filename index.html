@@ -538,34 +538,40 @@ td.acc{color:var(--accent);font-weight:500}
 .guide-card table tr:last-child td{border-bottom:none}
 </style>
 <script>
-function loadGA(){
-  if(document.getElementById('ga-script'))return;
-  var s=document.createElement('script');s.id='ga-script';s.async=true;
-  s.src='https://www.googletagmanager.com/gtag/js?id=G-3XMG9G84HQ';
-  document.head.appendChild(s);
-  window.dataLayer=window.dataLayer||[];
-  window.gtag=function(){dataLayer.push(arguments);};
-  /* Google Consent Mode v2 (basic): everything denied by default; analytics
-     granted only because the visitor accepted. Ad signals stay denied. */
-  gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied'});
-  gtag('consent','update',{analytics_storage:'granted'});
-  gtag('js',new Date());
-  gtag('config','G-3XMG9G84HQ');
-}
-if(localStorage.getItem('cookie_consent')==='accepted')loadGA();
+window.dataLayer=window.dataLayer||[];
+window.gtag=function(){dataLayer.push(arguments);};
+/* Google Consent Mode v2: Google's consent message (AdSense Privacy & messaging) updates these.
+   UK/EEA/Swiss visitors start denied; elsewhere granted (no consent message is shown there). */
+gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH'],wait_for_update:500});
+gtag('consent','default',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'});
+(function(){var s=document.createElement('script');s.id='ga-script';s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-3XMG9G84HQ';document.head.appendChild(s);})();
+gtag('js',new Date());
+gtag('config','G-3XMG9G84HQ');
+function loadGA(){}
+/* Cookie settings link: reopens Google's consent message so visitors can change their choice */
+function cookieSettings(){window.googlefc=window.googlefc||{};googlefc.callbackQueue=googlefc.callbackQueue||[];googlefc.callbackQueue.push(function(){if(googlefc.showRevocationMessage)googlefc.showRevocationMessage();});}
+window.cookieSettings=cookieSettings;
 </script>
 <script src="units.js?v=1" defer></script>
 <link rel="stylesheet" href="theme.css?v=9">
 <style>.hp-skel{height:260px;border-radius:12px;background:linear-gradient(90deg,#eef3f1 25%,#e3ebe8 37%,#eef3f1 63%);background-size:400% 100%;animation:hpsk 1.4s ease infinite}.hp-skel-msg{grid-column:1/-1;text-align:center;color:#5b6b66;font-size:14px;margin:8px 0}@keyframes hpsk{0%{background-position:100% 50%}100%{background-position:0 50%}}@media (prefers-reduced-motion:reduce){.hp-skel{animation:none}}</style>
 <!-- ads:start -->
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3304219927558845" crossorigin="anonymous"></script>
-<style>.hpd-ad{margin:26px auto;max-width:970px;min-height:130px;text-align:center;clear:both}.hpd-ad-label{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#7C8C87;margin:0 0 6px}.hpd-ad ins{display:block}.hpd-ad:has(ins[data-ad-status=unfilled]){display:none}.hpd-ad-tile{margin:0;max-width:none;min-height:0;border:1px solid #E3EDE8;border-radius:12px;background:#fff;padding:10px;display:flex;flex-direction:column;justify-content:center}@media(max-width:640px){.hpd-ad{min-height:280px}.hpd-ad-tile{min-height:0}}</style>
+<style>.hpd-ad{margin:26px auto;max-width:970px;min-height:130px;text-align:center;clear:both}.hpd-ad-label{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#7C8C87;margin:0 0 6px}.hpd-ad ins{display:block}.hpd-ad:has(ins[data-ad-status=unfilled]){display:none}.hpd-ad-tile{margin:0;max-width:none;min-height:0;border:1px solid #E3EDE8;border-radius:12px;background:#fff;padding:10px;display:flex;flex-direction:column;justify-content:center;align-items:center}.hpd-ad-tile ins{display:inline-block}@media(max-width:640px){.hpd-ad{min-height:280px}.hpd-ad-tile{min-height:0}}</style>
 <script>window.HPD_AD_CLIENT="ca-pub-3304219927558845";window.HPD_AD_SLOTS={"product": "8092217080", "home": "7928565556", "article": "1913821545", "best": "4312608384", "gallery": "8307693713", "tools": "4121036692", "listings": "8858503848"};
 window.hpdAdNode=function(key){var s=(window.HPD_AD_SLOTS||{})[key];if(!s)return null;window.__hpdAds=window.__hpdAds||{};
 if(!window.__hpdAds[key]){var d=document.createElement('div');d.className='hpd-ad hpd-ad-tile';d.id='hpd-ad-'+key;
-d.innerHTML='<div class="hpd-ad-label">Advertisement</div><ins class="adsbygoogle" style="display:block" data-ad-client="'+window.HPD_AD_CLIENT+'" data-ad-slot="'+s+'" data-ad-format="auto" data-full-width-responsive="true"></ins>';window.__hpdAds[key]=d;}
+d.innerHTML='<div class="hpd-ad-label">Advertisement</div><ins class="adsbygoogle" style="display:inline-block" data-ad-client="'+window.HPD_AD_CLIENT+'" data-ad-slot="'+s+'"></ins>';window.__hpdAds[key]=d;}
 return window.__hpdAds[key];};
-window.hpdAdPush=function(node){if(!node||node.__pushed||!node.offsetWidth)return;node.__pushed=true;try{(window.adsbygoogle=window.adsbygoogle||[]).push({});}catch(e){}};</script>
+/* Grid tiles use a fixed ad size (largest of 300x250 / 250x250 / 200x200 that fits the tile when it first
+   shows), because AdSense sizes an ad once and never resizes it. If the window is later narrowed so the
+   ad no longer fits its column, the tile spans two columns instead of the ad spilling out of it. */
+window.hpdAdFit=function(node){if(!node||!node.__adw||!node.parentNode)return;node.style.gridColumn='';var g=node.parentNode,cols=getComputedStyle(g).gridTemplateColumns.split(' ').length;
+var gap=parseFloat(getComputedStyle(g).columnGap)||0,col=(g.clientWidth-gap*(cols-1))/cols;node.style.gridColumn=(col-22<node.__adw&&cols>1)?'span 2':'';};
+window.hpdAdPush=function(node){if(!node||node.__pushed||!node.offsetWidth)return;var ins=node.querySelector('ins.adsbygoogle'),w=node.clientWidth-22;
+var sz=w>=300?[300,250]:w>=250?[250,250]:[200,200];ins.style.width=sz[0]+'px';ins.style.height=sz[1]+'px';node.__adw=sz[0];node.__pushed=true;
+try{(window.adsbygoogle=window.adsbygoogle||[]).push({});}catch(e){}
+if(!window.__hpdFitOn){window.__hpdFitOn=1;var t;window.addEventListener('resize',function(){clearTimeout(t);t=setTimeout(function(){for(var k in (window.__hpdAds||{}))window.hpdAdFit(window.__hpdAds[k]);},150);});}};</script>
 <!-- ads:end -->
 </head>
 <body>
@@ -1053,7 +1059,7 @@ window.hpdAdPush=function(node){if(!node||node.__pushed||!node.offsetWidth)retur
       <h3>8. Limitation of Liability</h3>
       <p>The operators of this website accept no liability for any loss, damage, or expense arising from the use of, or reliance upon, any information provided on this site. This includes but is not limited to errors or omissions in product data, decisions made based on comparison results, or any consequential losses arising from equipment selection or installation. Use of this website is entirely at your own risk.</p>
       <h3>9. Privacy and Cookies</h3>
-      <p>This website uses Google Analytics to understand how visitors use the site. Analytics cookies are only loaded after the visitor provides explicit consent via the cookie banner. No personal data is shared with third parties for marketing purposes. Product comparison selections and filter preferences are stored locally in your browser and are not transmitted to any server.</p>
+      <p>This website uses Google Analytics to understand how visitors use the site. Analytics cookies are only set after the visitor gives consent in the cookie message. No personal data is shared with third parties for marketing purposes. Product comparison selections and filter preferences are stored locally in your browser and are not transmitted to any server.</p>
       <h3>10. Changes to Terms</h3>
       <p>These Terms of Use may be updated periodically. Continued use of this website following any changes constitutes acceptance of the revised terms. The date of the most recent update is noted below.</p>
       <h3>11. Contact</h3>
@@ -1130,15 +1136,6 @@ window.hpdAdPush=function(node){if(!node||node.__pushed||!node.offsetWidth)retur
       </div>
     </div>
     <div id="onboard-body"></div>
-  </div>
-</div>
-<div class="cookie-banner" id="cookie-banner">
-  <div class="cookie-inner">
-    <p class="cookie-text">We use cookies for analytics only if you accept, to see how the site is used. See our <a href="/privacy-policy/" style="color:inherit;text-decoration:underline">privacy policy</a>.</p>
-    <div class="cookie-btns">
-      <button class="cookie-btn cookie-accept" onclick="acceptCookies()">Accept</button>
-      <button class="cookie-btn cookie-decline" onclick="declineCookies()">Decline</button>
-    </div>
   </div>
 </div>
 <div class="toast-container" id="toast-container"></div>
@@ -3573,11 +3570,6 @@ function maybeOnboard(){
     maybeAutoGuide();
   }
 }
-function acceptCookies(){localStorage.setItem('cookie_consent','accepted');document.getElementById('cookie-banner').classList.remove('show');loadGA();}
-function cookieSettings(){try{localStorage.removeItem('cookie_consent');}catch(e){}var b=document.getElementById('cookie-banner');if(b){b.style.display='';b.classList.add('show');}}
-window.cookieSettings=cookieSettings;
-function declineCookies(){localStorage.setItem('cookie_consent','declined');document.getElementById('cookie-banner').classList.remove('show');}
-if(!localStorage.getItem('cookie_consent'))document.getElementById('cookie-banner').classList.add('show');
 // Quick start / how-to-use onboarding fires independently of cookie consent, whenever and however that gets resolved
 
 
@@ -3793,7 +3785,6 @@ window.galReset = galReset;
 window.galStep = galStep;
 window.galSetFilter = galSetFilter;
 window.renderGallery = renderGallery;
-window.acceptCookies = acceptCookies;
 window.addCompare = addCompare;
 window.anRangeToggle = anRangeToggle;
 window.anSetFilter = anSetFilter;
@@ -3806,7 +3797,6 @@ window.copyCompareLink = copyCompareLink;
 window.copyProductLink = copyProductLink;
 window.productSheetUrl = productSheetUrl;
 window.productPageUrl = productPageUrl;
-window.declineCookies = declineCookies;
 window.exportCompareCSV = exportCompareCSV;
 window.exportComparePDF = exportComparePDF;
 window.guideNav = guideNav;

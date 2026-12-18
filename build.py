@@ -1190,24 +1190,19 @@ def page(title, description, canonical, body, jsonld_list, og_type="website", ac
 <script>
 window.dataLayer=window.dataLayer||[];
 window.gtag=function(){{dataLayer.push(arguments);}};
-function loadGA(){{
-  if(document.getElementById('ga-script'))return;
-  /* Google Consent Mode v2 (basic): everything denied by default; analytics
-     granted only because the visitor accepted. Ad signals stay denied. */
-  gtag('consent','default',{{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied'}});
-  gtag('consent','update',{{analytics_storage:'granted'}});
-  var s=document.createElement('script');s.id='ga-script';s.async=true;
-  s.src='https://www.googletagmanager.com/gtag/js?id={GA_MEASUREMENT_ID}';
-  document.head.appendChild(s);
-  gtag('js',new Date());
-  gtag('config','{GA_MEASUREMENT_ID}');
-}}
-if(localStorage.getItem('cookie_consent')==='accepted')loadGA();
-function acceptCookies(){{localStorage.setItem('cookie_consent','accepted');var b=document.getElementById('cookie-banner');if(b)b.style.display='none';loadGA();}}
-function declineCookies(){{localStorage.setItem('cookie_consent','declined');var b=document.getElementById('cookie-banner');if(b)b.style.display='none';}}
-function cookieSettings(){{localStorage.removeItem('cookie_consent');var b=document.getElementById('cookie-banner');if(b)b.style.display='block';}}
+/* Google Consent Mode v2: Google's consent message (AdSense Privacy & messaging) updates these.
+   UK/EEA/Swiss visitors start denied; elsewhere granted (no consent message is shown there). */
+gtag('consent','default',{{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH'],wait_for_update:500}});
+gtag('consent','default',{{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'}});
+(function(){{var s=document.createElement('script');s.id='ga-script';s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id={GA_MEASUREMENT_ID}';document.head.appendChild(s);}})();
+gtag('js',new Date());
+gtag('config','{GA_MEASUREMENT_ID}');
+function loadGA(){{}}
+/* Cookie settings link: reopens Google's consent message so visitors can change their choice */
+function cookieSettings(){{window.googlefc=window.googlefc||{{}};googlefc.callbackQueue=googlefc.callbackQueue||[];googlefc.callbackQueue.push(function(){{if(googlefc.showRevocationMessage)googlefc.showRevocationMessage();}});}}
+window.cookieSettings=cookieSettings;
 function trackOut(){{
-  if(typeof window.gtag!=='function'||localStorage.getItem('cookie_consent')!=='accepted')return;
+  if(typeof window.gtag!=='function')return;
   var a=Array.prototype.slice.call(arguments);
   window.gtag('event','outbound_click',{{link_type:a[0]||'unknown',product_id:a[1],manufacturer:a[2],model:a[3],retailer_name:a[4]||null,click_origin:'static_page'}});
 }}
@@ -1229,16 +1224,7 @@ function trackOut(){{
 <p style="margin-top:6px"><a href="{BASE_URL}/">Search the full database</a> &middot; <a href="{BASE_URL}/manufacturers/">All manufacturers</a> &middot; <a href="{BASE_URL}/knowledge/what-is-a-heat-pump/">What is a heat pump?</a> &middot; <a href="{BASE_URL}/knowledge/installation-costs/">Installation costs</a> &middot; <a href="{BASE_URL}/knowledge/refrigerants/">Refrigerant guide</a> &middot; <a href="{BASE_URL}/knowledge/cop-scop/">COP &amp; SCOP</a> &middot; <a href="{BASE_URL}/knowledge/flow-temperature/">Flow temperature</a> &middot; <a href="{BASE_URL}/knowledge/smart-tariffs/">Smart tariffs</a> &middot; <a href="{BASE_URL}/heat-pump-size-calculator/">Size calculator</a> &middot; <a href="{BASE_URL}/heat-pump-noise-calculator/">Noise calculator</a> &middot; <a href="{BASE_URL}/news/">News &amp; Insight</a></p>
 <p style="margin-top:6px"><a href="{BASE_URL}/about/">About</a> &middot; <a href="{BASE_URL}/contact/">Contact</a> &middot; <a href="{BASE_URL}/privacy-policy/">Privacy policy</a> &middot; <a href="{BASE_URL}/terms/">Terms of use</a> &middot; <a href="#" onclick="cookieSettings();return false">Cookie settings</a></p>
 </div></footer>
-<div id="cookie-banner" style="display:none;position:fixed;bottom:0;left:0;right:0;background:#083F35;color:#fff;padding:14px 24px;z-index:200;font-size:13px;line-height:1.5">
-<div class="wrap" style="display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap">
-<span>We use cookies for analytics only if you accept, to see how the site is used. See our <a href="{BASE_URL}/privacy-policy/" style="color:#22C79A">privacy policy</a>.</span>
-<span style="display:flex;gap:8px;flex-shrink:0">
-<button onclick="acceptCookies()" style="background:#22C79A;color:#083F35;border:none;padding:8px 16px;border-radius:6px;font-weight:600;cursor:pointer">Accept</button>
-<button onclick="declineCookies()" style="background:transparent;color:#fff;border:1px solid #3B4D47;padding:8px 16px;border-radius:6px;cursor:pointer">Decline</button>
-</span>
-</div>
-</div>
-<script>function tB(){{['bbtn','bmenu','bov'].forEach(function(i){{document.getElementById(i).classList.toggle('open')}})}}function cB(){{['bbtn','bmenu','bov'].forEach(function(i){{document.getElementById(i).classList.remove('open')}})}}function toggleKnowledge(){{var t=document.getElementById('k-toggle'),g=document.getElementById('k-group');var open=!g.classList.contains('open');t.classList.toggle('open',open);g.classList.toggle('open',open);t.setAttribute('aria-expanded',open);}}function toggleCalc(){{var t=document.getElementById('s-toggle'),g=document.getElementById('s-group');var open=!g.classList.contains('open');t.classList.toggle('open',open);g.classList.toggle('open',open);t.setAttribute('aria-expanded',open);}}function toggleCompare(){{var t=document.getElementById('c-toggle'),g=document.getElementById('c-group');var open=!g.classList.contains('open');t.classList.toggle('open',open);g.classList.toggle('open',open);t.setAttribute('aria-expanded',open);}}if(!localStorage.getItem('cookie_consent')){{var cb=document.getElementById('cookie-banner');if(cb)cb.style.display='block';}}function openPhotoLightbox(src,alt){{var lb=document.getElementById('photo-lightbox');var img=document.getElementById('photo-lightbox-img');img.src=src;img.alt=alt||'';lb.classList.add('open');document.body.style.overflow='hidden';}}function closePhotoLightbox(){{var lb=document.getElementById('photo-lightbox');lb.classList.remove('open');document.getElementById('photo-lightbox-img').removeAttribute('src');document.body.style.overflow='';}}document.addEventListener('keydown',function(e){{if(e.key==='Escape')closePhotoLightbox();}});</script>
+<script>function tB(){{['bbtn','bmenu','bov'].forEach(function(i){{document.getElementById(i).classList.toggle('open')}})}}function cB(){{['bbtn','bmenu','bov'].forEach(function(i){{document.getElementById(i).classList.remove('open')}})}}function toggleKnowledge(){{var t=document.getElementById('k-toggle'),g=document.getElementById('k-group');var open=!g.classList.contains('open');t.classList.toggle('open',open);g.classList.toggle('open',open);t.setAttribute('aria-expanded',open);}}function toggleCalc(){{var t=document.getElementById('s-toggle'),g=document.getElementById('s-group');var open=!g.classList.contains('open');t.classList.toggle('open',open);g.classList.toggle('open',open);t.setAttribute('aria-expanded',open);}}function toggleCompare(){{var t=document.getElementById('c-toggle'),g=document.getElementById('c-group');var open=!g.classList.contains('open');t.classList.toggle('open',open);g.classList.toggle('open',open);t.setAttribute('aria-expanded',open);}}function openPhotoLightbox(src,alt){{var lb=document.getElementById('photo-lightbox');var img=document.getElementById('photo-lightbox-img');img.src=src;img.alt=alt||'';lb.classList.add('open');document.body.style.overflow='hidden';}}function closePhotoLightbox(){{var lb=document.getElementById('photo-lightbox');lb.classList.remove('open');document.getElementById('photo-lightbox-img').removeAttribute('src');document.body.style.overflow='';}}document.addEventListener('keydown',function(e){{if(e.key==='Escape')closePhotoLightbox();}});</script>
 <script src="/theme.js?v=5"></script>
 </body>
 </html>
@@ -6645,7 +6631,7 @@ def render_terms_page():
 
 def render_privacy_page():
     if ADS_PROVIDER:
-        ads = (f'<p>We show adverts provided by {esc(ADS_PROVIDER)} and its advertising partners. With your consent, they use cookies and similar technologies to show adverts that may be relevant to you, measure how adverts perform and prevent fraud. If you do not consent, you may still see adverts, but they will not be personalised using cookies. You can change your choice at any time with the <a href="#" onclick="cookieSettings();return false">cookie settings</a> link.</p>'
+        ads = (f'<p>We show adverts provided by {esc(ADS_PROVIDER)} and its advertising partners. With your consent, they use cookies and similar technologies to show adverts that may be relevant to you, measure how adverts perform and prevent fraud. If you do not consent, you may still see adverts, but they will not be personalised. Your choice is collected by Google&rsquo;s consent message, which appears when you first visit, and you can change it at any time with the <a href="#" onclick="cookieSettings();return false">cookie settings</a> link.</p>'
                f'<p>{esc(ADS_PROVIDER)} acts as an independent controller for the data it processes. '
                + (f'<a href="{ADS_PROVIDER_POLICY_URL}" rel="nofollow noopener" target="_blank">How Google uses data from sites that use its advertising services</a> explains this in more detail and how to opt out.</p>' if "Google" in ADS_PROVIDER else 'Its own privacy policy explains how it uses personal data and how to opt out.</p>'))
     else:
@@ -6657,22 +6643,23 @@ def render_privacy_page():
 <h2>The short version</h2>
 <ul>
 <li>There are no accounts, sign-ups or forms that collect your details on this site.</li>
-<li>Analytics cookies are only set if you click &ldquo;Accept&rdquo; on the cookie banner.</li>
+<li>Analytics and advertising cookies are only set if you consent in the cookie message shown on your first visit.</li>
 <li>Your comparisons, filters and unit choices are stored only in your own browser.</li>
 <li>We never sell your personal data.</li>
 </ul>
 <h2>What we collect and why</h2>
-<p><strong>Analytics (only with your consent).</strong> If you accept cookies, we use Google Analytics 4 to understand how the site is used: which pages are visited, how people arrive, roughly where they are (country or city level), the type of device and browser, and which links are clicked, including links to manufacturers and retailers. This helps us improve the site. Google Analytics does not give us your name or contact details. Lawful basis: your consent.</p>
-<p><strong>Information stored in your browser.</strong> The site saves some settings in your browser&rsquo;s local storage so they work as you expect: your cookie choice, your unit preference (metric or imperial), products you add to compare, and filter settings. This information stays on your device and is not sent to us. Lawful basis: it is strictly necessary to provide features you ask for.</p>
+<p><strong>Analytics (only with your consent).</strong> If you consent, we use Google Analytics 4 to understand how the site is used: which pages are visited, how people arrive, roughly where they are (country or city level), the type of device and browser, and which links are clicked, including links to manufacturers and retailers. This helps us improve the site. Google Analytics does not give us your name or contact details. If you do not consent, Google Analytics sets no cookies and receives only basic, cookieless signals (such as a page view) that cannot identify you. Lawful basis: your consent.</p>
+<p><strong>Information stored in your browser.</strong> The site saves some settings in your browser&rsquo;s local storage so they work as you expect: your unit preference (metric or imperial), products you add to compare, and filter settings. This information stays on your device and is not sent to us. Lawful basis: it is strictly necessary to provide features you ask for.</p>
 <p><strong>Hosting.</strong> The site is hosted on GitHub Pages. Like any web host, GitHub processes technical data such as your IP address to deliver pages and keep the service secure. Lawful basis: our legitimate interest in running a secure, working website.</p>
 <p><strong>Emails.</strong> If you email us, we use your email address and message only to reply and, where relevant, to update listings. We keep correspondence only as long as needed for that purpose.</p>
 <h2>Advertising</h2>
 {ads}
 <h2>Cookies we use</h2>
 <table><thead><tr><th>Name</th><th>Provider</th><th>Purpose</th><th>Duration</th></tr></thead><tbody>
-<tr><td>cookie_consent (local storage)</td><td>Heat Pump Database</td><td>Remembers your cookie choice</td><td>Until you clear it</td></tr>
+<tr><td>FCCDCF, FCNEC</td><td>Google (consent message)</td><td>Remember your cookie choice</td><td>Up to 13 months</td></tr>
 <tr><td>Unit, compare and filter settings (local storage)</td><td>Heat Pump Database</td><td>Remember your preferences</td><td>Until you clear them</td></tr>
 <tr><td>_ga, _ga_*</td><td>Google Analytics</td><td>Distinguish visitors and sessions (only after consent)</td><td>Up to 2 years</td></tr>
+<tr><td>__gads, __gpi, __eoi, IDE and similar</td><td>Google AdSense</td><td>Show, measure and personalise adverts and prevent fraud (personalisation only after consent)</td><td>Up to 13 months</td></tr>
 </tbody></table>
 <h2>Sharing and international transfers</h2>
 <p>We share data only with the service providers named in this policy. Google may process analytics data outside the UK, including in the United States, under safeguards recognised by UK data protection law. We do not sell personal data.</p>
@@ -6681,7 +6668,7 @@ def render_privacy_page():
 <h2>Your rights</h2>
 <p>Under UK data protection law you have the right to access, correct or delete your personal data, to object to or restrict its use, and to withdraw consent at any time. To exercise these rights, email <a href="mailto:{SITE_EMAIL}">{SITE_EMAIL}</a>. If you are unhappy with how we handle your data, you can complain to the Information Commissioner&rsquo;s Office at <a href="https://ico.org.uk/make-a-complaint/" rel="nofollow noopener" target="_blank">ico.org.uk</a>.</p>
 <h2>Changing your cookie choice</h2>
-<p>You can change or withdraw your consent at any time: <a href="#" onclick="cookieSettings();return false">open cookie settings</a>. This clears your saved choice and shows the cookie banner again.</p>
+<p>You can change or withdraw your consent at any time: <a href="#" onclick="cookieSettings();return false">open cookie settings</a>. This reopens the consent message so you can update your choice.</p>
 <h2>Children</h2>
 <p>This site is intended for adults researching heating systems and is not directed at children.</p>
 <h2>Changes to this policy</h2>
@@ -6720,14 +6707,22 @@ AD_CSS = (".hpd-ad{margin:26px auto;max-width:970px;min-height:130px;text-align:
           ".hpd-ad-label{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#7C8C87;margin:0 0 6px}"
           ".hpd-ad ins{display:block}"
           ".hpd-ad:has(ins[data-ad-status=unfilled]){display:none}"
-          ".hpd-ad-tile{margin:0;max-width:none;min-height:0;border:1px solid #E3EDE8;border-radius:12px;background:#fff;padding:10px;display:flex;flex-direction:column;justify-content:center}"
+          ".hpd-ad-tile{margin:0;max-width:none;min-height:0;border:1px solid #E3EDE8;border-radius:12px;background:#fff;padding:10px;display:flex;flex-direction:column;justify-content:center;align-items:center}.hpd-ad-tile ins{display:inline-block}"
           "@media(max-width:640px){.hpd-ad{min-height:280px}.hpd-ad-tile{min-height:0}}")
 AD_JS = """window.HPD_AD_CLIENT=%(client)s;window.HPD_AD_SLOTS=%(slots)s;
 window.hpdAdNode=function(key){var s=(window.HPD_AD_SLOTS||{})[key];if(!s)return null;window.__hpdAds=window.__hpdAds||{};
 if(!window.__hpdAds[key]){var d=document.createElement('div');d.className='hpd-ad hpd-ad-tile';d.id='hpd-ad-'+key;
-d.innerHTML='<div class="hpd-ad-label">Advertisement</div><ins class="adsbygoogle" style="display:block" data-ad-client="'+window.HPD_AD_CLIENT+'" data-ad-slot="'+s+'" data-ad-format="auto" data-full-width-responsive="true"></ins>';window.__hpdAds[key]=d;}
+d.innerHTML='<div class="hpd-ad-label">Advertisement</div><ins class="adsbygoogle" style="display:inline-block" data-ad-client="'+window.HPD_AD_CLIENT+'" data-ad-slot="'+s+'"></ins>';window.__hpdAds[key]=d;}
 return window.__hpdAds[key];};
-window.hpdAdPush=function(node){if(!node||node.__pushed||!node.offsetWidth)return;node.__pushed=true;try{(window.adsbygoogle=window.adsbygoogle||[]).push({});}catch(e){}};"""
+/* Grid tiles use a fixed ad size (largest of 300x250 / 250x250 / 200x200 that fits the tile when it first
+   shows), because AdSense sizes an ad once and never resizes it. If the window is later narrowed so the
+   ad no longer fits its column, the tile spans two columns instead of the ad spilling out of it. */
+window.hpdAdFit=function(node){if(!node||!node.__adw||!node.parentNode)return;node.style.gridColumn='';var g=node.parentNode,cols=getComputedStyle(g).gridTemplateColumns.split(' ').length;
+var gap=parseFloat(getComputedStyle(g).columnGap)||0,col=(g.clientWidth-gap*(cols-1))/cols;node.style.gridColumn=(col-22<node.__adw&&cols>1)?'span 2':'';};
+window.hpdAdPush=function(node){if(!node||node.__pushed||!node.offsetWidth)return;var ins=node.querySelector('ins.adsbygoogle'),w=node.clientWidth-22;
+var sz=w>=300?[300,250]:w>=250?[250,250]:[200,200];ins.style.width=sz[0]+'px';ins.style.height=sz[1]+'px';node.__adw=sz[0];node.__pushed=true;
+try{(window.adsbygoogle=window.adsbygoogle||[]).push({});}catch(e){}
+if(!window.__hpdFitOn){window.__hpdFitOn=1;var t;window.addEventListener('resize',function(){clearTimeout(t);t=setTimeout(function(){for(var k in (window.__hpdAds||{}))window.hpdAdFit(window.__hpdAds[k]);},150);});}};"""
 
 def ad_unit_html(key):
     slot = AD_SLOTS.get(key)
